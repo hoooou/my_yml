@@ -189,6 +189,28 @@ def recheck_summary(records, diagnostic=None, previous=None):
     return info
 
 
+# 直连上传对照失败后的重试间隔；3 轮都不过才判定环境异常。
+CONTROL_RETRY_DELAYS = (5, 15)
+
+
+def check_with_retry(directory=None, checker=None, sleeper=None):
+    """直连对照：失败就重试几次，取第一次通过的结果，都不过就返回最后一次。"""
+    checker = checker or check
+    sleeper = sleeper or time.sleep
+    result = None
+    for attempt, delay in enumerate((0,) + tuple(CONTROL_RETRY_DELAYS)):
+        if attempt:
+            sleeper(delay)
+        try:
+            result = checker(None, directory)
+        except Exception:  # 对照本身抛异常（连接错误等）也算一次失败，继续重试
+            result = {'version': VERSION, 'status': 'failed'}
+            continue
+        if passed(result):
+            break
+    return result
+
+
 def check(port, directory=None, precheck=None, stability_first=False):
     if precheck is None:
         precheck = sample(port, PRECHECK_BYTES, PRECHECK_BUDGET, directory)
@@ -308,7 +330,9 @@ def recheck(records, mapping, binary, root, reuse_precheck=False):
                 for job in futures.as_completed(jobs):
                     row = jobs[job]; row['upload'], row['post_upload_tls'] = job.result()
                     print('上传复测完成 ' + row['id'] + '：' + row['upload']['status'], flush=True)
-        control_after = check(None, root)
+        # 直连对照只是环境体检（runner 到 Cloudflare 的上行是否正常），偶发一两秒的拥塞
+        # 不该让整轮不发布：失败就隔几秒重试，取第一次通过的结果。
+        control_after = check_with_retry(root)
         import stability
         health = stability.core_health(core, root)
     diagnostic = {'updated_at': s.datetime.now(s.TZ).isoformat(timespec='seconds'),

@@ -69,7 +69,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 检查并行与分类逻辑
         run: python -m unittest discover -s scripts/tests -v
@@ -128,7 +128,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 读取本轮共同输入
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -181,7 +181,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 读取本轮共同输入
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -233,7 +233,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 读取本轮共同输入
         if: inputs.source_run_id == ''
@@ -300,7 +300,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 读取本轮共同输入
         if: inputs.source_run_id == ''
@@ -368,7 +368,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 读取本轮共同输入
         if: inputs.source_run_id == ''
@@ -466,7 +466,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 验证恢复发布逻辑
         run: python -m unittest discover -s scripts/tests -q
@@ -598,7 +598,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 安装依赖与内核
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
       - name: 检查手机兼容性逻辑
         run: python -m unittest discover -s scripts/tests -v
@@ -669,7 +669,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 准备内核并检查逻辑
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
           python -m unittest discover -s scripts/tests -v
       - name: 当前候选上传和负载后复测
@@ -707,7 +707,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 准备内核并检查逻辑
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python scripts/install_tools.py --mihomo-only
           python -m unittest discover -s scripts/tests -v
       - name: 读取指定全量批次的输入和结果
@@ -755,7 +755,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 准备诊断环境
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python -m pip install playwright==1.55.0
           python scripts/install_tools.py --mihomo-only
           if ! command -v google-chrome >/dev/null; then
@@ -813,7 +813,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: 准备诊断环境
         run: |
-          python -m pip install -r scripts/requirements.txt
+          python -m pip install --retries 5 --timeout 60 -r scripts/requirements.txt
           python -m pip install playwright==1.55.0
           python scripts/install_tools.py --mihomo-only
           if ! command -v google-chrome >/dev/null; then

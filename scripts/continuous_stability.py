@@ -175,6 +175,11 @@ def control_passed(control):
             and 0 <= page['elapsed_ms'] <= 5000 and legacy.tls_passed(control.get('android_tls')))
 
 
+# GitHub API 偶发读超时：每次查询最多试 3 轮（间隔 2/5/10 秒），连续 5 次查询都失败才放弃。
+PEER_RETRY_DELAYS = (2, 5, 10)
+PEER_MAX_FAILURES = 5
+
+
 class PeerJob:
     """Read this attempt's upstream jobs, never a cached/historical run."""
     def __init__(self):
@@ -185,12 +190,30 @@ class PeerJob:
             raise ValueError('无效运行标识')
 
     def __call__(self):
-        response = s.requests.get(
-            f'https://api.github.com/repos/{self.repo}/actions/runs/{self.run}/attempts/{self.attempt}/jobs',
-            headers={'Authorization': 'Bearer ' + self.token, 'Accept': 'application/vnd.github+json'},
-            params={'per_page': 100}, timeout=(5, 10))
-        response.raise_for_status()
-        jobs = response.json()['jobs']
+        # GitHub 的 API 偶发读超时；一次抖动就退出会白跑几十个节点的观察，所以重试几次，
+        # 仍然失败就当作「上游还没完成」，交给 schedule 下一轮再问。
+        jobs = None
+        error = None
+        for delay in PEER_RETRY_DELAYS:
+            try:
+                response = s.requests.get(
+                    f'https://api.github.com/repos/{self.repo}/actions/runs/{self.run}/attempts/{self.attempt}/jobs',
+                    headers={'Authorization': 'Bearer ' + self.token, 'Accept': 'application/vnd.github+json'},
+                    params={'per_page': 100}, timeout=(5, 20))
+                response.raise_for_status()
+                jobs = response.json()['jobs']
+                break
+            except (s.requests.RequestException, ValueError, KeyError) as failure:
+                error = failure
+                time.sleep(delay)
+        if jobs is None:
+            failures = getattr(self, 'failures', 0) + 1
+            self.failures = failures
+            if failures < PEER_MAX_FAILURES:
+                print(f'读取上游作业状态失败（{type(error).__name__}），第 {failures} 次；按未完成继续观察', flush=True)
+                return False
+            raise RuntimeError('连续读取上游作业状态失败，停止观察并保留原订阅')
+        self.failures = 0
         # An upstream failure must terminate observers even if the final job is not yet created.
         for job in jobs:
             if (job['name'].startswith('网站、TLS与下载') or job['name'].startswith(PEER_JOB)) \

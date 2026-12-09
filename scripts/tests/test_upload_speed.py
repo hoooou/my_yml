@@ -192,10 +192,14 @@ class UploadTests(unittest.TestCase):
     def test_bad_runner_control_aborts_before_any_publication(self):
         for control_ok in (True, False):
             records = [{'id': 'n-a'}]
-            checks = [evidence(), evidence(), evidence() if control_ok else {'status': 'failed'}]
+            # 结束后对照现在会重试两次；一直失败时三次都是失败，仍应中止发布。
+            checks = [evidence(), evidence(), evidence() if control_ok else {'status': 'failed'},
+                      evidence() if control_ok else {'status': 'failed'},
+                      evidence() if control_ok else {'status': 'failed'}]
             with tempfile.TemporaryDirectory() as root, patch.object(up.s, 'Core'), \
                  patch.object(up.s, 'make_listeners', return_value=([], {'n-a': 1234})), \
                  patch.object(up, 'check', side_effect=checks), \
+                 patch.object(up.time, 'sleep'), \
                  patch.object(up.app_tls, 'check', return_value=verified_tls()), \
                  patch('stability.core_health', return_value={'process_alive': True, 'api_available': True, 'file_limit_errors': 0}):
                 if control_ok:
