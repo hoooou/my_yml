@@ -1,4 +1,4 @@
-# 前置配置；2026-12-11T15:53:28+08:00；56 个
+# 前置配置；2026-12-13T02:07:29+08:00；53 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -552,45 +552,105 @@ sniffer:
   - Mijia Cloud
   - +.push.apple.com
 proxies:
-- type: trojan
-  server: sclass-c2.catcat321.com
+- password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27312
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+  name: 🛫 01|62ms|12Mbps
+- password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27110
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+  name: 🛫 02|66ms|14Mbps
+- server: f01.fzvip1.com
+  port: 27160
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+  name: 🛫 03|67ms|13Mbps
+- server: f01.fzvip1.com
+  port: 27240
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+  name: 🛫 04|69ms|11Mbps
+- password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  servername: hk.catxstar.com
+  server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
-  skip-cert-verify: false
-  name: 🛫 01|114ms|2Mbps
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-it5734.shopingggg.ir
-  type: ss
-  udp: true
-  name: 🛫 02|260ms|23Mbps
+  type: trojan
+  name: 🛫 05|112ms|19Mbps
 - type: http
   server: brd.superproxy.io
   port: 44445
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
-  password: 8h8yiwjh7k1k
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-158.46.131.99
+  password: pxcq0elxyl75
   tls: true
-  name: 🛫 03|300ms|32Mbps
-- type: socks5
-  server: 103.18.230.167
-  port: 42000
-  username: upnti4lz
-  password: 1ivrel5u
-  name: 🛫 04|88ms|13Mbps
-- port: 443
-  server: 185.246.153.28
-  skip-cert-verify: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
-  sub_tag: R002-260618
+  name: 🛫 06|264ms|5Mbps
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 25330
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  server: 35752dr.es1.hopnode.icu
+  servername: 35752dr.es1.hopnode.icu
   tls: true
-  type: http
+  type: vless
   udp: true
-  name: 🛫 05|167ms|5Mbps
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  name: 🛫 07|288ms|?Mbps
+- network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  tls: false
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
+  name: 🛫 08|398ms|11Mbps
+- server: ssnddns.aether-runet.top
+  port: 443
+  type: vless
+  uuid: dcfea4d8-ba1b-42b3-974f-431e5baee237
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: nordway.superbuba.top
+  reality-opts:
+    public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
+    short-id: 4fa44664f6a566d3
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 09|562ms|3Mbps
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 25360
+  reality-opts:
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+  server: bd09cbr.nl10.hopnode.icu
+  servername: ''
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  name: 🛫 10|820ms|9Mbps
 - password: 'null'
   port: 443
   server: 185.140.209.235
@@ -600,240 +660,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-  name: 🛫 06|174ms|10Mbps
-- port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 🛫 07|175ms|16Mbps
-- server: 95.129.236.149
-  port: 443
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  udp: true
-  tls: true
-  servername: d.nehtar.ru
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357?ed#Telegram---mehrosaboran
-    headers:
-      Host: d.nehtar.ru
-  name: 🛫 08|187ms|17Mbps
-- port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🛫 09|192ms|133Mbps
-- type: http
-  server: 82.64.255.151
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 10|198ms|12Mbps
-- type: http
-  server: 185.219.159.16
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 11|200ms|16Mbps
-- server: 104.17.70.206
-  port: 8443
-  type: vless
-  uuid: 72de9536-2e59-4574-beef-212601d11748
-  udp: true
-  tls: true
-  servername: premium.sahanwickramasinghedev.me
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: premium.sahanwickramasinghedev.me
-  name: 🛫 12|202ms|12Mbps
-- port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 🛫 13|204ms|35Mbps
-- password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
-  type: socks5
-  username: uqywawrz
-  name: 🛫 14|207ms|4Mbps
-- server: 172.66.40.229
-  port: 2096
-  type: vless
-  uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
-  udp: true
-  tls: true
-  servername: premium.sahanwickramasinghedev.me
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: premium.sahanwickramasinghedev.me
-  name: 🛫 15|214ms|14Mbps
-- password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: testuser1
-  name: 🛫 16|241ms|18Mbps
-- port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 🛫 17|245ms|17Mbps
-- type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  sni: 162.217.114.50
-  skip-cert-verify: true
-  name: 🛫 18|248ms|20Mbps
-- type: socks5
-  server: 87.84.49.206
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  name: 🛫 19|248ms|11Mbps
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  name: 🛫 20|249ms|4Mbps
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 21|250ms|20Mbps
-- type: ss
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 22|252ms|23Mbps
-- type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 23|252ms|12Mbps
-- type: ss
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 24|253ms|20Mbps
-- type: socks5
-  server: 45.201.36.125
-  port: 62000
-  username: y2stTQnf
-  password: wj2sNvDu
-  name: 🛫 25|254ms|13Mbps
-- port: 443
-  server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🛫 26|254ms|9Mbps
-- password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-  name: 🛫 27|255ms|19Mbps
-- password: wj2sNvDu
-  port: 62000
-  server: 45.201.39.74
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: y2stTQnf
-  udp: true
-  name: 🛫 28|255ms|14Mbps
-- type: ss
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 29|260ms|20Mbps
-- password: KsPAxZGn
-  port: 42000
-  server: 94.194.166.52
-  skip-cert-verify: true
-  type: socks5
-  username: userLRgK
-  name: 🛫 30|260ms|15Mbps
-- type: ss
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 31|261ms|22Mbps
-- type: ss
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 32|262ms|17Mbps
-- type: http
-  server: 130.17.13.234
-  port: 8443
-  tls: true
-  sni: 130.17.13.234
-  skip-cert-verify: true
-  name: 🛫 33|262ms|16Mbps
-- type: http
-  server: 176.94.74.21
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 34|263ms|13Mbps
-- type: http
-  server: 167.172.172.190
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a7acacbe.acsnet.co
-  name: 🛫 35|265ms|4Mbps
+  name: 🛫 11|152ms|14Mbps
 - port: 443
   server: 185.246.153.42
   skip-cert-verify: true
@@ -842,23 +669,170 @@ proxies:
   tls: true
   type: http
   udp: true
-  name: 🛫 36|268ms|18Mbps
+  name: 🛫 12|158ms|20Mbps
+- port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 13|168ms|18Mbps
+- type: http
+  server: 193.233.75.115
+  port: 443
+  tls: true
+  sni: 193.233.75.115
+  skip-cert-verify: true
+  name: 🛫 14|194ms|22Mbps
+- port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🛫 15|197ms|56Mbps
+- type: http
+  server: 185.219.159.16
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 16|198ms|17Mbps
+- type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+  name: 🛫 17|204ms|13Mbps
+- port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 18|210ms|174Mbps
+- port: 443
+  server: 91.92.250.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🛫 19|210ms|17Mbps
+- type: http
+  server: 82.64.255.151
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 20|214ms|20Mbps
+- password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+  name: 🛫 21|231ms|3Mbps
+- type: socks5
+  server: 94.194.166.52
+  port: 42000
+  username: userLRgK
+  password: KsPAxZGn
+  name: 🛫 22|238ms|21Mbps
+- port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 23|245ms|17Mbps
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: testuser1
+  name: 🛫 24|252ms|21Mbps
 - type: ss
-  server: 202.50.253.36
+  server: 202.50.253.72
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-  name: 🛫 37|274ms|20Mbps
+  name: 🛫 25|255ms|25Mbps
+- type: ss
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 26|255ms|16Mbps
+- type: ss
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 27|256ms|?Mbps
+- type: ss
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 28|261ms|18Mbps
+- password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: y2stTQnf
+  udp: true
+  name: 🛫 29|262ms|11Mbps
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+  name: 🛫 30|263ms|18Mbps
+- password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
+  skip-cert-verify: true
+  type: socks5
+  username: ks878449260d
+  name: 🛫 31|263ms|10Mbps
 - type: http
   server: 107.91.88.70
   port: 8443
   tls: true
   sni: 107.91.88.70
   skip-cert-verify: true
-  name: 🛫 38|274ms|8Mbps
+  name: 🛫 32|264ms|8Mbps
+- type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  sni: 62.90.77.30
+  skip-cert-verify: true
+  name: 🛫 33|267ms|12Mbps
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 34|269ms|23Mbps
 - type: ss
   server: 202.50.253.81
   port: 19999
@@ -867,7 +841,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-  name: 🛫 39|277ms|18Mbps
+  name: 🛫 35|277ms|19Mbps
+- type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 36|278ms|44Mbps
 - type: ss
   server: 202.50.253.90
   port: 19999
@@ -876,77 +856,94 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-  name: 🛫 40|279ms|21Mbps
-- type: http
-  server: 193.35.104.196
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 41|299ms|7Mbps
-- type: socks5
-  server: 103.184.113.164
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-  name: 🛫 42|306ms|6Mbps
-- type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-  name: 🛫 43|308ms|12Mbps
-- type: vless
-  server: 212.2.36.103
-  port: 443
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  flow: xtls-rprx-vision
+  name: 🛫 37|278ms|19Mbps
+- type: ss
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  sni: e9cc2et.se-p1.hopnode.icu
+  tls: false
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  name: 🛫 44|311ms|2Mbps
-- password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
+  name: 🛫 38|279ms|19Mbps
+- type: http
+  server: 130.17.13.234
+  port: 8443
+  tls: true
+  sni: 130.17.13.234
+  skip-cert-verify: true
+  name: 🛫 39|286ms|16Mbps
+- password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
   skip-cert-verify: true
   type: socks5
-  username: socks
-  name: 🛫 45|315ms|17Mbps
-- type: socks5
-  server: 221.133.22.51
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-  name: 🛫 46|329ms|12Mbps
-- type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
+  username: UBXich0K
+  name: 🛫 40|314ms|66Mbps
+- server: 169.40.37.218
+  port: 25330
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🛫 47|342ms|7Mbps
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🛫 41|319ms|6Mbps
+- port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  sni: 176.94.74.21
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 42|329ms|6Mbps
 - password: APJ7RmY9
   port: 62000
   server: 202.155.99.222
   skip-cert-verify: true
   type: socks5
   username: gebHTLF6
-  name: 🛫 48|344ms|14Mbps
+  name: 🛫 43|330ms|14Mbps
+- type: socks5
+  server: 221.133.22.51
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+  name: 🛫 44|333ms|13Mbps
+- password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
+  name: 🛫 45|334ms|15Mbps
+- type: socks5
+  server: 151.246.109.86
+  port: 42000
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+  name: 🛫 46|337ms|11Mbps
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 25360
+  reality-opts:
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+  server: 109.66.98.222
+  servername: bd09cbr.nl10.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  name: 🛫 47|344ms|6Mbps
 - password: fAgE2jqK
   port: 42000
   server: 151.246.108.69
@@ -954,47 +951,20 @@ proxies:
   type: socks5
   username: h87527jJ
   udp: true
-  name: 🛫 49|355ms|10Mbps
-- password: VvUAFi2E
+  name: 🛫 48|351ms|13Mbps
+- type: socks5
+  server: 221.133.22.195
   port: 62000
-  server: 72.57.228.30
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  name: 🛫 50|362ms|31Mbps
-- type: http
-  server: 154.26.139.14
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 51|366ms|12Mbps
-- type: vless
-  server: 136.148.219.215
-  port: 443
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: samtalsrum.mooo.com
-  sni: samtalsrum.mooo.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
-  name: 🛫 52|371ms|28Mbps
+  username: KUs4xRXd
+  password: 480w0Yy4
+  name: 🛫 49|379ms|13Mbps
 - password: VvUAFi2E
   port: 62000
   server: 72.57.228.87
   skip-cert-verify: true
   type: socks5
   username: UBXich0K
-  name: 🛫 53|386ms|30Mbps
-- type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-  name: 🛫 54|405ms|19Mbps
+  name: 🛫 50|387ms|36Mbps
 - password: EGJDy5Kg
   port: 42000
   server: 103.248.150.50
@@ -1003,14 +973,20 @@ proxies:
   type: socks5
   username: paZFN3JA
   udp: true
-  name: 🛫 55|412ms|23Mbps
+  name: 🛫 51|405ms|18Mbps
 - password: J5rM2xL9
   port: 42000
   server: 103.248.150.238
   skip-cert-verify: true
   type: socks5
   username: tB4vN7qP
-  name: 🛫 56|1423ms|15Mbps
+  name: 🛫 52|463ms|21Mbps
+- type: socks5
+  server: 103.248.150.166
+  port: 42000
+  username: x0dM1dTw
+  password: ZWCdC3C1
+  name: 🛫 53|463ms|15Mbps
 proxy-groups:
 - name: 🚀 全局选择
   type: select
@@ -1026,59 +1002,56 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|114ms|2Mbps
-  - 🛫 02|260ms|23Mbps
-  - 🛫 03|300ms|32Mbps
-  - 🛫 04|88ms|13Mbps
-  - 🛫 05|167ms|5Mbps
-  - 🛫 06|174ms|10Mbps
-  - 🛫 07|175ms|16Mbps
-  - 🛫 08|187ms|17Mbps
-  - 🛫 09|192ms|133Mbps
-  - 🛫 10|198ms|12Mbps
-  - 🛫 11|200ms|16Mbps
-  - 🛫 12|202ms|12Mbps
-  - 🛫 13|204ms|35Mbps
-  - 🛫 14|207ms|4Mbps
-  - 🛫 15|214ms|14Mbps
-  - 🛫 16|241ms|18Mbps
-  - 🛫 17|245ms|17Mbps
-  - 🛫 18|248ms|20Mbps
-  - 🛫 19|248ms|11Mbps
-  - 🛫 20|249ms|4Mbps
-  - 🛫 21|250ms|20Mbps
-  - 🛫 22|252ms|23Mbps
-  - 🛫 23|252ms|12Mbps
-  - 🛫 24|253ms|20Mbps
-  - 🛫 25|254ms|13Mbps
-  - 🛫 26|254ms|9Mbps
-  - 🛫 27|255ms|19Mbps
-  - 🛫 28|255ms|14Mbps
-  - 🛫 29|260ms|20Mbps
-  - 🛫 30|260ms|15Mbps
-  - 🛫 31|261ms|22Mbps
-  - 🛫 32|262ms|17Mbps
-  - 🛫 33|262ms|16Mbps
-  - 🛫 34|263ms|13Mbps
-  - 🛫 35|265ms|4Mbps
-  - 🛫 36|268ms|18Mbps
-  - 🛫 37|274ms|20Mbps
-  - 🛫 38|274ms|8Mbps
-  - 🛫 39|277ms|18Mbps
-  - 🛫 40|279ms|21Mbps
-  - 🛫 41|299ms|7Mbps
-  - 🛫 42|306ms|6Mbps
-  - 🛫 43|308ms|12Mbps
-  - 🛫 44|311ms|2Mbps
-  - 🛫 45|315ms|17Mbps
-  - 🛫 46|329ms|12Mbps
-  - 🛫 47|342ms|7Mbps
-  - 🛫 48|344ms|14Mbps
-  - 🛫 49|355ms|10Mbps
-  - 🛫 50|362ms|31Mbps
-  - 🛫 51|366ms|12Mbps
-  - 🛫 52|371ms|28Mbps
-  - 🛫 53|386ms|30Mbps
-  - 🛫 54|405ms|19Mbps
-  - 🛫 55|412ms|23Mbps
-  - 🛫 56|1423ms|15Mbps
+  - 🛫 01|62ms|12Mbps
+  - 🛫 02|66ms|14Mbps
+  - 🛫 03|67ms|13Mbps
+  - 🛫 04|69ms|11Mbps
+  - 🛫 05|112ms|19Mbps
+  - 🛫 06|264ms|5Mbps
+  - 🛫 07|288ms|?Mbps
+  - 🛫 08|398ms|11Mbps
+  - 🛫 09|562ms|3Mbps
+  - 🛫 10|820ms|9Mbps
+  - 🛫 11|152ms|14Mbps
+  - 🛫 12|158ms|20Mbps
+  - 🛫 13|168ms|18Mbps
+  - 🛫 14|194ms|22Mbps
+  - 🛫 15|197ms|56Mbps
+  - 🛫 16|198ms|17Mbps
+  - 🛫 17|204ms|13Mbps
+  - 🛫 18|210ms|174Mbps
+  - 🛫 19|210ms|17Mbps
+  - 🛫 20|214ms|20Mbps
+  - 🛫 21|231ms|3Mbps
+  - 🛫 22|238ms|21Mbps
+  - 🛫 23|245ms|17Mbps
+  - 🛫 24|252ms|21Mbps
+  - 🛫 25|255ms|25Mbps
+  - 🛫 26|255ms|16Mbps
+  - 🛫 27|256ms|?Mbps
+  - 🛫 28|261ms|18Mbps
+  - 🛫 29|262ms|11Mbps
+  - 🛫 30|263ms|18Mbps
+  - 🛫 31|263ms|10Mbps
+  - 🛫 32|264ms|8Mbps
+  - 🛫 33|267ms|12Mbps
+  - 🛫 34|269ms|23Mbps
+  - 🛫 35|277ms|19Mbps
+  - 🛫 36|278ms|44Mbps
+  - 🛫 37|278ms|19Mbps
+  - 🛫 38|279ms|19Mbps
+  - 🛫 39|286ms|16Mbps
+  - 🛫 40|314ms|66Mbps
+  - 🛫 41|319ms|6Mbps
+  - 🛫 42|329ms|6Mbps
+  - 🛫 43|330ms|14Mbps
+  - 🛫 44|333ms|13Mbps
+  - 🛫 45|334ms|15Mbps
+  - 🛫 46|337ms|11Mbps
+  - 🛫 47|344ms|6Mbps
+  - 🛫 48|351ms|13Mbps
+  - 🛫 49|379ms|13Mbps
+  - 🛫 50|387ms|36Mbps
+  - 🛫 51|405ms|18Mbps
+  - 🛫 52|463ms|21Mbps
+  - 🛫 53|463ms|15Mbps
