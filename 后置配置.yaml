@@ -1,4 +1,4 @@
-# 后置配置；2026-12-13T02:07:29+08:00；53 个
+# 后置配置；2026-12-13T17:24:24+08:00；62 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -553,25 +553,74 @@ sniffer:
   - +.push.apple.com
 proxies:
 - cipher: aes-256-gcm
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B007-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
   type: ss
-  udp: true
-  name: 加拿大01|406ms|896Mbps|机房|纯净度100.0%
-- network: ws
-  port: 30016
-  server: uspanel.unixzone.us
-  servername: uspanel.unixzone.us
-  tls: false
+  name: 美国01|162ms|880Mbps|机房|纯净度98.4%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  server: 185.95.231.156
+  servername: www.apple.com
+  tls: true
   type: vless
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  ws-opts:
-    headers:
-      Host: uspanel.unixzone.us
-    path: /usserver
-  name: 美国01|309ms|817Mbps|机房|纯净度99.8%
+  udp: true
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  name: 美国02|253ms|707Mbps|机房|纯净度99.2%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: VmW98Kp-1hor3whgMc3txhLEXq12pSBe_Zz-Put3llo
+    short-id: d466a9
+  server: vl.030.node-for-bigairport.com
+  servername: us-west-2.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  name: 美国03|154ms|703Mbps|机房|纯净度100.0%
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  server: 82.148.230.249
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  name: 美国04|201ms|652Mbps|机房|纯净度99.2%
+- server: 16.216.65.71
+  port: 2096
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+  udp: true
+  name: 美国05|217ms|554Mbps|机房|纯净度100.0%
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw
+    short-id: d0de44
+  server: vl.005.node-for-bigairport.com
+  servername: us-west-2.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  name: 美国06|268ms|540Mbps|机房|纯净度100.0%
 - alterId: 0
   cipher: auto
   network: tcp
@@ -580,50 +629,116 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  name: 美国02|297ms|714Mbps|机房|纯净度98.4%
-- cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
+  name: 美国07|199ms|537Mbps|机房|纯净度98.4%
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
   port: 443
-  server: 108.181.9.202
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 45.144.112.55
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  name: 美国08|245ms|531Mbps|机房|纯净度99.6%
+- cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
   type: ss
   udp: true
-  name: 美国03|184ms|669Mbps|机房|纯净度99.9%
-- type: vless
-  network: ws
-  server: 38.107.236.166
-  port: 8443
-  uuid: 48572af1-d091-457b-a86e-4a457e99927f
-  servername: 3h-unitedstates3.09vpn.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates3.09vpn.com
-    path: /vless/
-  name: 美国04|292ms|580Mbps|机房|纯净度100.0%
-- port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 美国05|407ms|519Mbps|机房|纯净度100.0%
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 加拿大01|119ms|529Mbps|机房|纯净度98.5%
+- cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 82.38.31.186
-  type: ss
-  name: 荷兰01|1170ms|512Mbps|机房|纯净度84.0%
-- cipher: aes-128-gcm
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.6
+  server: 107.155.57.11
   type: ss
   udp: true
-  name: 美国06|146ms|503Mbps|机房|纯净度99.9%
+  name: 美国09|221ms|526Mbps|机房|纯净度98.8%
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  server: 18.144.176.31
+  servername: www.amd.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  name: 美国10|195ms|522Mbps|机房|纯净度99.9%
+- server: 108.181.88.2
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+  name: 美国11|143ms|510Mbps|机房|纯净度100.0%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  server: 194.122.84.180
+  servername: fr3.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  name: 法国01|406ms|486Mbps|机房|纯净度100.0%
+- server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 美国12|155ms|473Mbps|机房|纯净度99.9%
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 188.166.81.135
+  servername: ekb.eg
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 荷兰01|483ms|441Mbps|机房|纯净度99.4%
+- cipher: aes-256-gcm
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+  name: 加拿大02|160ms|439Mbps|机房|纯净度100.0%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: OjiGuFFOimNdEBGpaOCCeA5lFbjiu7hYlYDn0yMFshw
+    short-id: ''
+  server: 135.126.12.228
+  servername: ners1.white-aist.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 455cb695-7ba2-4e31-9b18-ab5574960110
+  name: 荷兰02|574ms|432Mbps|机房|纯净度99.7%
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+  name: 荷兰03|508ms|408Mbps|机房|纯净度99.2%
 - server: 154.9.249.77
   port: 20244
   type: vmess
@@ -638,69 +753,35 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-  name: 美国07|215ms|469Mbps|未知|纯净度99.9%
-- client-fingerprint: chrome
-  network: tcp
-  port: 27393
-  reality-opts:
-    public-key: QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w
-    short-id: a827c5c49e9bcf48
-  server: 199.195.254.136
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a3d18bab-1760-4002-8d81-41cb3b9fa77a
-  name: 美国08|119ms|433Mbps|机房|纯净度99.1%
-- cipher: aes-128-gcm
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.9
-  type: ss
-  udp: true
-  name: 美国09|440ms|431Mbps|机房|纯净度99.9%
-- client-fingerprint: random
+  name: 美国13|150ms|407Mbps|未知|纯净度99.9%
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  server: 18.144.176.31
-  servername: www.amd.com
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  server: 216.57.105.110
+  servername: nl2.nfnpx.online
   tls: true
   type: vless
   udp: true
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-  name: 美国10|223ms|423Mbps|机房|纯净度99.9%
-- client-fingerprint: chrome
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  name: 荷兰04|521ms|407Mbps|未知|纯净度100.0%
+- server: 15.204.97.219
+  port: 23576
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
   flow: xtls-rprx-vision
-  network: tcp
-  port: 443
+  servername: fuck.rkn
   reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: 19d8c94b5d362b3c
-  server: 182.255.94.9
-  servername: gateway.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  name: 美国11|932ms|383Mbps|机房|纯净度99.9%
-- client-fingerprint: random
-  flow: xtls-rprx-vision
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: chrome
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  server: 82.148.230.249
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  name: 美国12|261ms|370Mbps|机房|纯净度99.2%
+  name: 美国14|231ms|386Mbps|机房|纯净度100.0%
 - server: 38.76.150.25
   port: 443
   type: vless
@@ -714,49 +795,227 @@ proxies:
     short-id: b55cf7eaff554a3d
   client-fingerprint: chrome
   network: tcp
-  name: 美国13|218ms|368Mbps|未知|纯净度99.9%
-- cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
+  name: 美国15|186ms|384Mbps|未知|纯净度99.9%
+- cipher: aes-128-gcm
+  password: shadowsocks
   port: 443
-  server: 134.195.198.163
+  server: 173.244.56.9
   type: ss
   udp: true
-  name: 加拿大02|127ms|321Mbps|机房|纯净度98.5%
-- cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
+  name: 美国16|184ms|367Mbps|机房|纯净度99.9%
+- server: 108.181.9.202
   port: 443
-  server: 108.181.133.138
   type: ss
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
   udp: true
-  name: 美国14|208ms|312Mbps|机房|纯净度99.9%
+  name: 美国17|184ms|344Mbps|机房|纯净度99.9%
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 18000
+  server: 23.162.200.198
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  name: 加拿大03|113ms|340Mbps|机房|纯净度98.8%
+- type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 美国18|98ms|324Mbps|机房|纯净度100.0%
+- type: vless
+  server: 51.158.206.26
+  port: 23576
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  skip-cert-verify: false
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  name: 荷兰05|491ms|322Mbps|机房|纯净度99.7%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  server: 179.254.148.55
+  servername: ger4.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  name: 德国01|433ms|322Mbps|未知|纯净度99.6%
+- type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 美国19|177ms|316Mbps|机房|纯净度100.0%
 - password: VvUAFi2E
   port: 62000
-  server: 72.57.228.87
+  server: 72.57.228.30
   skip-cert-verify: true
   type: socks5
   username: UBXich0K
-  name: MX01|595ms|274Mbps|机房|纯净度100.0%
-- server: 69.48.201.136
-  port: 30016
-  type: vless
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  name: MX01|412ms|309Mbps|机房|纯净度100.0%
+- type: vless
+  server: 51.158.206.34
+  port: 23576
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  skip-cert-verify: false
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  name: 荷兰06|483ms|307Mbps|机房|纯净度99.7%
+- cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.151.182.197
+  type: ss
   udp: true
-  tls: false
-  servername: 69.48.201.136
-  network: ws
-  ws-opts:
-    path: /usserver
-    headers:
-      Host: 69.48.201.136
-  name: 美国15|307ms|271Mbps|机房|纯净度99.8%
+  name: 美国20|352ms|282Mbps|机房|纯净度99.6%
 - port: 443
-  server: 129.153.93.183
+  server: purposebydesig.club
+  sni: purposebydesig.club
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 美国21|171ms|270Mbps|住宅|纯净度100.0%
+- password: 'null'
+  port: 443
+  server: 51.158.243.91
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  name: 美国16|376ms|267Mbps|机房|纯净度100.0%
+  username: 'null'
+  x-toolall-mihomo: true
+  name: 荷兰07|431ms|250Mbps|机房|纯净度99.7%
+- server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+  name: 荷兰08|412ms|249Mbps|机房|纯净度87.5%
+- password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 荷兰09|474ms|246Mbps|机房|纯净度97.3%
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  server: 38.180.192.162
+  servername: usa2.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  name: 美国22|670ms|245Mbps|机房|纯净度100.0%
+- client-fingerprint: firefox
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
+  server: 66.70.179.198
+  servername: www.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  name: 加拿大04|227ms|220Mbps|机房|纯净度100.0%
+- server: 45.137.203.227
+  port: 443
+  type: vless
+  uuid: 1417c21b-00f4-4fa3-93f6-dc519b7179bc
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fajube.hagrid-connected.com
+  client-fingerprint: chrome
+  network: tcp
+  name: 荷兰10|389ms|213Mbps|机房|纯净度100.0%
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  server: 38.125.120.177
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  name: 美国23|357ms|211Mbps|未知|纯净度100.0%
+- server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: 134.195.196.211
+  network: tcp
+  name: 加拿大05|410ms|209Mbps|机房|纯净度98.5%
+- type: http
+  server: 35.233.232.48
+  port: 443
+  tls: true
+  sni: 35.233.232.48
+  skip-cert-verify: true
+  name: 美国24|445ms|205Mbps|机房|纯净度75.0%
+- server: 62.210.24.143
+  port: 32202
+  type: vless
+  uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
+  udp: true
+  tls: true
+  servername: www.amazon.com
+  reality-opts:
+    public-key: bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc
+    short-id: f57d8f26
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /G3EEoH63
+    host: www.amazon.com
+    mode: auto
+  name: 法国02|560ms|198Mbps|机房|纯净度100.0%
+- port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  name: 德国02|381ms|189Mbps|机房|纯净度99.7%
 - server: 31.58.182.10
   port: 443
   type: vless
@@ -771,203 +1030,73 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-  name: 荷兰02|607ms|265Mbps|机房|纯净度100.0%
-- type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
+  name: 荷兰11|341ms|170Mbps|机房|纯净度100.0%
+- port: 443
+  server: 129.153.93.183
   skip-cert-verify: true
-  name: 美国17|130ms|255Mbps|机房|纯净度100.0%
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 美国25|301ms|161Mbps|机房|纯净度100.0%
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  server: 185.95.231.156
-  servername: www.apple.com
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  server: 85.192.48.101
+  servername: fin1.nfnpx.online
   tls: true
   type: vless
   udp: true
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  name: 美国18|209ms|242Mbps|机房|纯净度99.2%
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  network: tcp
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  name: 波兰01|443ms|81Mbps|未知|纯净度100.0%
+- password: UX82473651
   port: 443
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
-  tls: true
-  type: vless
+  server: 94.177.131.173
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  type: trojan
   udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  name: 美国19|298ms|236Mbps|未知|纯净度100.0%
-- port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  name: 英国01|488ms|223Mbps|机房|纯净度99.6%
-- client-fingerprint: random
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  server: 66.70.179.198
-  servername: www.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-  name: 加拿大03|396ms|214Mbps|机房|纯净度100.0%
-- network: tcp
-  port: 443
-  server: 66.163.113.9
-  servername: kuruish.org
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  name: 加拿大04|308ms|214Mbps|机房|纯净度99.0%
-- server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-  name: 美国20|916ms|199Mbps|机房|纯净度99.9%
-- password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  name: MX02|558ms|187Mbps|机房|纯净度100.0%
-- server: 31.59.169.173
-  port: 443
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  udp: true
-  tls: true
-  servername: 31-59-169-173.sslip.io
-  reality-opts:
-    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-    short-id: f3893dce87b95694
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 荷兰03|426ms|176Mbps|机房|纯净度100.0%
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  server: 201.4.100.9
-  servername: betmenvpn.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  name: 德国01|619ms|141Mbps|机房|纯净度100.0%
-- cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
-  type: ss
-  udp: true
-  name: 加拿大05|342ms|90Mbps|机房|纯净度98.4%
-- server: 134.195.196.211
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  servername: 134.195.196.211
-  network: tcp
-  name: 加拿大06|203ms|45Mbps|机房|纯净度98.5%
-- cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
-  port: 443
-  server: leviko-us0525.shopingggg.ir
-  type: ss
-  udp: true
-  name: 美国21|340ms|41Mbps|机房|纯净度100.0%
-- server: 38.84.201.53
-  port: 32080
-  type: vmess
-  uuid: 2d8f4b86-93e5-449d-834e-fd026ad38579
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /QQqun-737805443
-  name: 美国22|281ms|41Mbps|未知|纯净度100.0%
+  name: 日本01|552ms|32Mbps|机房|纯净度96.9%
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-  server: 23.175.24.62
-  servername: www.apple.com
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
   tls: true
   type: vless
   udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  name: 日本01|459ms|32Mbps|机房|纯净度99.2%
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  name: 日本02|628ms|23Mbps|机房|纯净度100.0%
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  name: 日本02|462ms|32Mbps|机房|纯净度98.0%
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  name: 日本03|634ms|22Mbps|机房|纯净度99.9%
+- password: UX82473651
   port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  type: trojan
   udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  name: 日本03|445ms|31Mbps|机房|纯净度99.6%
+  name: 日本04|640ms|21Mbps|机房|纯净度96.9%
 - server: 161.33.20.255
   port: 8880
   type: vmess
@@ -982,80 +1111,82 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-  name: 日本04|467ms|31Mbps|机房|纯净度100.0%
+  name: 日本05|584ms|18Mbps|机房|纯净度100.0%
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  server: 23.175.24.62
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  name: 日本05|528ms|24Mbps|机房|纯净度100.0%
-- type: vless
-  server: 116.206.93.33
-  port: 443
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  name: 日本06|558ms|17Mbps|机房|纯净度99.2%
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: safari
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  name: 日本06|537ms|24Mbps|机房|纯净度99.9%
-- type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
-  name: 日本07|960ms|21Mbps|机房|纯净度98.8%
-- password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  type: socks5
-  username: paZFN3JA
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  name: 日本08|1429ms|19Mbps|机房|纯净度100.0%
-- server: 168.110.63.247
-  port: 8081
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  servername: 168.110.63.247
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-  name: 日本09|621ms|18Mbps|机房|纯净度100.0%
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  name: 日本07|556ms|15Mbps|机房|纯净度98.0%
 - cipher: aes-256-cfb
   password: 1234!@#$
   port: 1774
   server: 49.254.204.133
   type: ss
   udp: true
-  name: 韩国01|724ms|17Mbps|住宅|纯净度100.0%
-- type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-  name: 日本10|1338ms|16Mbps|机房|纯净度100.0%
-- name: 土耳其01|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
+  name: 韩国01|745ms|14Mbps|住宅|纯净度100.0%
+- server: 129.154.61.196
+  port: 800
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: 129.154.61.196
+  network: tcp
+  name: 韩国02|671ms|8Mbps|机房|纯净度100.0%
+- name: 土耳其01|ProxyIP|201.50.115.20|CF站点出口|纯净度未知
+  type: vless
+  server: 172.67.72.145
+  port: 443
+  uuid: 9c16b478-aa02-41a1-859f-872f6d1ccf1a
+  tls: true
+  servername: worker.happybot.space
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /proxyip=201.50.115.20
+    headers:
+      Host: worker.happybot.space
+- name: 土耳其02|ProxyIP|178.157.15.73|CF站点出口|纯净度未知
+  type: vless
+  server: 172.67.72.145
+  port: 443
+  uuid: 9c16b478-aa02-41a1-859f-872f6d1ccf1a
+  tls: true
+  servername: worker.happybot.space
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /proxyip=178.157.15.73
+    headers:
+      Host: worker.happybot.space
+- name: 土耳其03|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
   type: vless
   server: 172.67.72.145
   port: 443
@@ -1069,7 +1200,7 @@ proxies:
     path: /proxyip=212.115.103.222:8443
     headers:
       Host: worker.happybot.space
-- name: 土耳其02|ProxyIP|185.113.223.183:8443|CF站点出口|纯净度未知
+- name: 土耳其04|ProxyIP|155.103.69.91:8443|CF站点出口|纯净度未知
   type: vless
   server: 172.67.72.145
   port: 443
@@ -1080,10 +1211,10 @@ proxies:
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /proxyip=185.113.223.183:8443
+    path: /proxyip=155.103.69.91:8443
     headers:
       Host: worker.happybot.space
-- name: 土耳其03|ProxyIP|38.180.113.155:8443|CF站点出口|纯净度未知
+- name: 土耳其05|ProxyIP|5.180.32.101|CF站点出口|纯净度未知
   type: vless
   server: 172.67.72.145
   port: 443
@@ -1094,10 +1225,10 @@ proxies:
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /proxyip=38.180.113.155:8443
+    path: /proxyip=5.180.32.101
     headers:
       Host: worker.happybot.space
-- name: 土耳其04|ProxyIP|185.255.93.189|CF站点出口|纯净度未知
+- name: 土耳其06|ProxyIP|87.120.106.70:8443|CF站点出口|纯净度未知
   type: vless
   server: 172.67.72.145
   port: 443
@@ -1108,49 +1239,7 @@ proxies:
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /proxyip=185.255.93.189
-    headers:
-      Host: worker.happybot.space
-- name: 土耳其05|ProxyIP|194.87.39.224:8443|CF站点出口|纯净度未知
-  type: vless
-  server: 172.67.72.145
-  port: 443
-  uuid: 9c16b478-aa02-41a1-859f-872f6d1ccf1a
-  tls: true
-  servername: worker.happybot.space
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /proxyip=194.87.39.224:8443
-    headers:
-      Host: worker.happybot.space
-- name: 土耳其06|ProxyIP|203.202.232.154|CF站点出口|纯净度未知
-  type: vless
-  server: 172.67.72.145
-  port: 443
-  uuid: 9c16b478-aa02-41a1-859f-872f6d1ccf1a
-  tls: true
-  servername: worker.happybot.space
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /proxyip=203.202.232.154
-    headers:
-      Host: worker.happybot.space
-- name: 土耳其07|ProxyIP|188.132.215.32:2053|CF站点出口|纯净度未知
-  type: vless
-  server: 172.67.72.145
-  port: 443
-  uuid: 9c16b478-aa02-41a1-859f-872f6d1ccf1a
-  tls: true
-  servername: worker.happybot.space
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /proxyip=188.132.215.32:2053
+    path: /proxyip=87.120.106.70:8443
     headers:
       Host: worker.happybot.space
 proxy-groups:
@@ -1159,6 +1248,7 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国节点
   - 🏢 美国机房
+  - 🏠 美国住宅
   - 🇯🇵 日本
   - 🇰🇷 韩国
   - 🇹🇷 土耳其
@@ -1174,28 +1264,31 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 美国01|309ms|817Mbps|机房|纯净度99.8%
-  - 美国02|297ms|714Mbps|机房|纯净度98.4%
-  - 美国03|184ms|669Mbps|机房|纯净度99.9%
-  - 美国04|292ms|580Mbps|机房|纯净度100.0%
-  - 美国05|407ms|519Mbps|机房|纯净度100.0%
-  - 美国06|146ms|503Mbps|机房|纯净度99.9%
-  - 美国07|215ms|469Mbps|未知|纯净度99.9%
-  - 美国08|119ms|433Mbps|机房|纯净度99.1%
-  - 美国09|440ms|431Mbps|机房|纯净度99.9%
-  - 美国10|223ms|423Mbps|机房|纯净度99.9%
-  - 美国11|932ms|383Mbps|机房|纯净度99.9%
-  - 美国12|261ms|370Mbps|机房|纯净度99.2%
-  - 美国13|218ms|368Mbps|未知|纯净度99.9%
-  - 美国14|208ms|312Mbps|机房|纯净度99.9%
-  - 美国15|307ms|271Mbps|机房|纯净度99.8%
-  - 美国16|376ms|267Mbps|机房|纯净度100.0%
-  - 美国17|130ms|255Mbps|机房|纯净度100.0%
-  - 美国18|209ms|242Mbps|机房|纯净度99.2%
-  - 美国19|298ms|236Mbps|未知|纯净度100.0%
-  - 美国20|916ms|199Mbps|机房|纯净度99.9%
-  - 美国21|340ms|41Mbps|机房|纯净度100.0%
-  - 美国22|281ms|41Mbps|未知|纯净度100.0%
+  - 美国01|162ms|880Mbps|机房|纯净度98.4%
+  - 美国02|253ms|707Mbps|机房|纯净度99.2%
+  - 美国03|154ms|703Mbps|机房|纯净度100.0%
+  - 美国04|201ms|652Mbps|机房|纯净度99.2%
+  - 美国05|217ms|554Mbps|机房|纯净度100.0%
+  - 美国06|268ms|540Mbps|机房|纯净度100.0%
+  - 美国07|199ms|537Mbps|机房|纯净度98.4%
+  - 美国08|245ms|531Mbps|机房|纯净度99.6%
+  - 美国09|221ms|526Mbps|机房|纯净度98.8%
+  - 美国10|195ms|522Mbps|机房|纯净度99.9%
+  - 美国11|143ms|510Mbps|机房|纯净度100.0%
+  - 美国12|155ms|473Mbps|机房|纯净度99.9%
+  - 美国13|150ms|407Mbps|未知|纯净度99.9%
+  - 美国14|231ms|386Mbps|机房|纯净度100.0%
+  - 美国15|186ms|384Mbps|未知|纯净度99.9%
+  - 美国16|184ms|367Mbps|机房|纯净度99.9%
+  - 美国17|184ms|344Mbps|机房|纯净度99.9%
+  - 美国18|98ms|324Mbps|机房|纯净度100.0%
+  - 美国19|177ms|316Mbps|机房|纯净度100.0%
+  - 美国20|352ms|282Mbps|机房|纯净度99.6%
+  - 美国21|171ms|270Mbps|住宅|纯净度100.0%
+  - 美国22|670ms|245Mbps|机房|纯净度100.0%
+  - 美国23|357ms|211Mbps|未知|纯净度100.0%
+  - 美国24|445ms|205Mbps|机房|纯净度75.0%
+  - 美国25|301ms|161Mbps|机房|纯净度100.0%
 - name: 🏢 美国机房
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1205,24 +1298,37 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 美国01|309ms|817Mbps|机房|纯净度99.8%
-  - 美国02|297ms|714Mbps|机房|纯净度98.4%
-  - 美国03|184ms|669Mbps|机房|纯净度99.9%
-  - 美国04|292ms|580Mbps|机房|纯净度100.0%
-  - 美国05|407ms|519Mbps|机房|纯净度100.0%
-  - 美国06|146ms|503Mbps|机房|纯净度99.9%
-  - 美国08|119ms|433Mbps|机房|纯净度99.1%
-  - 美国09|440ms|431Mbps|机房|纯净度99.9%
-  - 美国10|223ms|423Mbps|机房|纯净度99.9%
-  - 美国11|932ms|383Mbps|机房|纯净度99.9%
-  - 美国12|261ms|370Mbps|机房|纯净度99.2%
-  - 美国14|208ms|312Mbps|机房|纯净度99.9%
-  - 美国15|307ms|271Mbps|机房|纯净度99.8%
-  - 美国16|376ms|267Mbps|机房|纯净度100.0%
-  - 美国17|130ms|255Mbps|机房|纯净度100.0%
-  - 美国18|209ms|242Mbps|机房|纯净度99.2%
-  - 美国20|916ms|199Mbps|机房|纯净度99.9%
-  - 美国21|340ms|41Mbps|机房|纯净度100.0%
+  - 美国01|162ms|880Mbps|机房|纯净度98.4%
+  - 美国02|253ms|707Mbps|机房|纯净度99.2%
+  - 美国03|154ms|703Mbps|机房|纯净度100.0%
+  - 美国04|201ms|652Mbps|机房|纯净度99.2%
+  - 美国05|217ms|554Mbps|机房|纯净度100.0%
+  - 美国06|268ms|540Mbps|机房|纯净度100.0%
+  - 美国07|199ms|537Mbps|机房|纯净度98.4%
+  - 美国08|245ms|531Mbps|机房|纯净度99.6%
+  - 美国09|221ms|526Mbps|机房|纯净度98.8%
+  - 美国10|195ms|522Mbps|机房|纯净度99.9%
+  - 美国11|143ms|510Mbps|机房|纯净度100.0%
+  - 美国12|155ms|473Mbps|机房|纯净度99.9%
+  - 美国14|231ms|386Mbps|机房|纯净度100.0%
+  - 美国16|184ms|367Mbps|机房|纯净度99.9%
+  - 美国17|184ms|344Mbps|机房|纯净度99.9%
+  - 美国18|98ms|324Mbps|机房|纯净度100.0%
+  - 美国19|177ms|316Mbps|机房|纯净度100.0%
+  - 美国20|352ms|282Mbps|机房|纯净度99.6%
+  - 美国22|670ms|245Mbps|机房|纯净度100.0%
+  - 美国24|445ms|205Mbps|机房|纯净度75.0%
+  - 美国25|301ms|161Mbps|机房|纯净度100.0%
+- name: 🏠 美国住宅
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 120
+  timeout: 3000
+  expected-status: 204
+  tolerance: 100
+  lazy: false
+  proxies:
+  - 美国21|171ms|270Mbps|住宅|纯净度100.0%
 - name: 🇯🇵 日本
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1232,16 +1338,13 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 日本01|459ms|32Mbps|机房|纯净度99.2%
-  - 日本02|462ms|32Mbps|机房|纯净度98.0%
-  - 日本03|445ms|31Mbps|机房|纯净度99.6%
-  - 日本04|467ms|31Mbps|机房|纯净度100.0%
-  - 日本05|528ms|24Mbps|机房|纯净度100.0%
-  - 日本06|537ms|24Mbps|机房|纯净度99.9%
-  - 日本07|960ms|21Mbps|机房|纯净度98.8%
-  - 日本08|1429ms|19Mbps|机房|纯净度100.0%
-  - 日本09|621ms|18Mbps|机房|纯净度100.0%
-  - 日本10|1338ms|16Mbps|机房|纯净度100.0%
+  - 日本01|552ms|32Mbps|机房|纯净度96.9%
+  - 日本02|628ms|23Mbps|机房|纯净度100.0%
+  - 日本03|634ms|22Mbps|机房|纯净度99.9%
+  - 日本04|640ms|21Mbps|机房|纯净度96.9%
+  - 日本05|584ms|18Mbps|机房|纯净度100.0%
+  - 日本06|558ms|17Mbps|机房|纯净度99.2%
+  - 日本07|556ms|15Mbps|机房|纯净度98.0%
 - name: 🇰🇷 韩国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1251,7 +1354,8 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 韩国01|724ms|17Mbps|住宅|纯净度100.0%
+  - 韩国01|745ms|14Mbps|住宅|纯净度100.0%
+  - 韩国02|671ms|8Mbps|机房|纯净度100.0%
 - name: 🇹🇷 土耳其
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1261,13 +1365,12 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 土耳其01|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
-  - 土耳其02|ProxyIP|185.113.223.183:8443|CF站点出口|纯净度未知
-  - 土耳其03|ProxyIP|38.180.113.155:8443|CF站点出口|纯净度未知
-  - 土耳其04|ProxyIP|185.255.93.189|CF站点出口|纯净度未知
-  - 土耳其05|ProxyIP|194.87.39.224:8443|CF站点出口|纯净度未知
-  - 土耳其06|ProxyIP|203.202.232.154|CF站点出口|纯净度未知
-  - 土耳其07|ProxyIP|188.132.215.32:2053|CF站点出口|纯净度未知
+  - 土耳其01|ProxyIP|201.50.115.20|CF站点出口|纯净度未知
+  - 土耳其02|ProxyIP|178.157.15.73|CF站点出口|纯净度未知
+  - 土耳其03|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
+  - 土耳其04|ProxyIP|155.103.69.91:8443|CF站点出口|纯净度未知
+  - 土耳其05|ProxyIP|5.180.32.101|CF站点出口|纯净度未知
+  - 土耳其06|ProxyIP|87.120.106.70:8443|CF站点出口|纯净度未知
 - name: 🇪🇺 欧洲
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1277,11 +1380,22 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 荷兰01|1170ms|512Mbps|机房|纯净度84.0%
-  - 荷兰02|607ms|265Mbps|机房|纯净度100.0%
-  - 英国01|488ms|223Mbps|机房|纯净度99.6%
-  - 荷兰03|426ms|176Mbps|机房|纯净度100.0%
-  - 德国01|619ms|141Mbps|机房|纯净度100.0%
+  - 法国01|406ms|486Mbps|机房|纯净度100.0%
+  - 荷兰01|483ms|441Mbps|机房|纯净度99.4%
+  - 荷兰02|574ms|432Mbps|机房|纯净度99.7%
+  - 荷兰03|508ms|408Mbps|机房|纯净度99.2%
+  - 荷兰04|521ms|407Mbps|未知|纯净度100.0%
+  - 荷兰05|491ms|322Mbps|机房|纯净度99.7%
+  - 德国01|433ms|322Mbps|未知|纯净度99.6%
+  - 荷兰06|483ms|307Mbps|机房|纯净度99.7%
+  - 荷兰07|431ms|250Mbps|机房|纯净度99.7%
+  - 荷兰08|412ms|249Mbps|机房|纯净度87.5%
+  - 荷兰09|474ms|246Mbps|机房|纯净度97.3%
+  - 荷兰10|389ms|213Mbps|机房|纯净度100.0%
+  - 法国02|560ms|198Mbps|机房|纯净度100.0%
+  - 德国02|381ms|189Mbps|机房|纯净度99.7%
+  - 荷兰11|341ms|170Mbps|机房|纯净度100.0%
+  - 波兰01|443ms|81Mbps|未知|纯净度100.0%
 - name: 🌐 全部节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1291,56 +1405,65 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 加拿大01|406ms|896Mbps|机房|纯净度100.0%
-  - 美国01|309ms|817Mbps|机房|纯净度99.8%
-  - 美国02|297ms|714Mbps|机房|纯净度98.4%
-  - 美国03|184ms|669Mbps|机房|纯净度99.9%
-  - 美国04|292ms|580Mbps|机房|纯净度100.0%
-  - 美国05|407ms|519Mbps|机房|纯净度100.0%
-  - 荷兰01|1170ms|512Mbps|机房|纯净度84.0%
-  - 美国06|146ms|503Mbps|机房|纯净度99.9%
-  - 美国07|215ms|469Mbps|未知|纯净度99.9%
-  - 美国08|119ms|433Mbps|机房|纯净度99.1%
-  - 美国09|440ms|431Mbps|机房|纯净度99.9%
-  - 美国10|223ms|423Mbps|机房|纯净度99.9%
-  - 美国11|932ms|383Mbps|机房|纯净度99.9%
-  - 美国12|261ms|370Mbps|机房|纯净度99.2%
-  - 美国13|218ms|368Mbps|未知|纯净度99.9%
-  - 加拿大02|127ms|321Mbps|机房|纯净度98.5%
-  - 美国14|208ms|312Mbps|机房|纯净度99.9%
-  - MX01|595ms|274Mbps|机房|纯净度100.0%
-  - 美国15|307ms|271Mbps|机房|纯净度99.8%
-  - 美国16|376ms|267Mbps|机房|纯净度100.0%
-  - 荷兰02|607ms|265Mbps|机房|纯净度100.0%
-  - 美国17|130ms|255Mbps|机房|纯净度100.0%
-  - 美国18|209ms|242Mbps|机房|纯净度99.2%
-  - 美国19|298ms|236Mbps|未知|纯净度100.0%
-  - 英国01|488ms|223Mbps|机房|纯净度99.6%
-  - 加拿大03|396ms|214Mbps|机房|纯净度100.0%
-  - 加拿大04|308ms|214Mbps|机房|纯净度99.0%
-  - 美国20|916ms|199Mbps|机房|纯净度99.9%
-  - MX02|558ms|187Mbps|机房|纯净度100.0%
-  - 荷兰03|426ms|176Mbps|机房|纯净度100.0%
-  - 德国01|619ms|141Mbps|机房|纯净度100.0%
-  - 加拿大05|342ms|90Mbps|机房|纯净度98.4%
-  - 加拿大06|203ms|45Mbps|机房|纯净度98.5%
-  - 美国21|340ms|41Mbps|机房|纯净度100.0%
-  - 美国22|281ms|41Mbps|未知|纯净度100.0%
-  - 日本01|459ms|32Mbps|机房|纯净度99.2%
-  - 日本02|462ms|32Mbps|机房|纯净度98.0%
-  - 日本03|445ms|31Mbps|机房|纯净度99.6%
-  - 日本04|467ms|31Mbps|机房|纯净度100.0%
-  - 日本05|528ms|24Mbps|机房|纯净度100.0%
-  - 日本06|537ms|24Mbps|机房|纯净度99.9%
-  - 日本07|960ms|21Mbps|机房|纯净度98.8%
-  - 日本08|1429ms|19Mbps|机房|纯净度100.0%
-  - 日本09|621ms|18Mbps|机房|纯净度100.0%
-  - 韩国01|724ms|17Mbps|住宅|纯净度100.0%
-  - 日本10|1338ms|16Mbps|机房|纯净度100.0%
-  - 土耳其01|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
-  - 土耳其02|ProxyIP|185.113.223.183:8443|CF站点出口|纯净度未知
-  - 土耳其03|ProxyIP|38.180.113.155:8443|CF站点出口|纯净度未知
-  - 土耳其04|ProxyIP|185.255.93.189|CF站点出口|纯净度未知
-  - 土耳其05|ProxyIP|194.87.39.224:8443|CF站点出口|纯净度未知
-  - 土耳其06|ProxyIP|203.202.232.154|CF站点出口|纯净度未知
-  - 土耳其07|ProxyIP|188.132.215.32:2053|CF站点出口|纯净度未知
+  - 美国01|162ms|880Mbps|机房|纯净度98.4%
+  - 美国02|253ms|707Mbps|机房|纯净度99.2%
+  - 美国03|154ms|703Mbps|机房|纯净度100.0%
+  - 美国04|201ms|652Mbps|机房|纯净度99.2%
+  - 美国05|217ms|554Mbps|机房|纯净度100.0%
+  - 美国06|268ms|540Mbps|机房|纯净度100.0%
+  - 美国07|199ms|537Mbps|机房|纯净度98.4%
+  - 美国08|245ms|531Mbps|机房|纯净度99.6%
+  - 加拿大01|119ms|529Mbps|机房|纯净度98.5%
+  - 美国09|221ms|526Mbps|机房|纯净度98.8%
+  - 美国10|195ms|522Mbps|机房|纯净度99.9%
+  - 美国11|143ms|510Mbps|机房|纯净度100.0%
+  - 法国01|406ms|486Mbps|机房|纯净度100.0%
+  - 美国12|155ms|473Mbps|机房|纯净度99.9%
+  - 荷兰01|483ms|441Mbps|机房|纯净度99.4%
+  - 加拿大02|160ms|439Mbps|机房|纯净度100.0%
+  - 荷兰02|574ms|432Mbps|机房|纯净度99.7%
+  - 荷兰03|508ms|408Mbps|机房|纯净度99.2%
+  - 美国13|150ms|407Mbps|未知|纯净度99.9%
+  - 荷兰04|521ms|407Mbps|未知|纯净度100.0%
+  - 美国14|231ms|386Mbps|机房|纯净度100.0%
+  - 美国15|186ms|384Mbps|未知|纯净度99.9%
+  - 美国16|184ms|367Mbps|机房|纯净度99.9%
+  - 美国17|184ms|344Mbps|机房|纯净度99.9%
+  - 加拿大03|113ms|340Mbps|机房|纯净度98.8%
+  - 美国18|98ms|324Mbps|机房|纯净度100.0%
+  - 荷兰05|491ms|322Mbps|机房|纯净度99.7%
+  - 德国01|433ms|322Mbps|未知|纯净度99.6%
+  - 美国19|177ms|316Mbps|机房|纯净度100.0%
+  - MX01|412ms|309Mbps|机房|纯净度100.0%
+  - 荷兰06|483ms|307Mbps|机房|纯净度99.7%
+  - 美国20|352ms|282Mbps|机房|纯净度99.6%
+  - 美国21|171ms|270Mbps|住宅|纯净度100.0%
+  - 荷兰07|431ms|250Mbps|机房|纯净度99.7%
+  - 荷兰08|412ms|249Mbps|机房|纯净度87.5%
+  - 荷兰09|474ms|246Mbps|机房|纯净度97.3%
+  - 美国22|670ms|245Mbps|机房|纯净度100.0%
+  - 加拿大04|227ms|220Mbps|机房|纯净度100.0%
+  - 荷兰10|389ms|213Mbps|机房|纯净度100.0%
+  - 美国23|357ms|211Mbps|未知|纯净度100.0%
+  - 加拿大05|410ms|209Mbps|机房|纯净度98.5%
+  - 美国24|445ms|205Mbps|机房|纯净度75.0%
+  - 法国02|560ms|198Mbps|机房|纯净度100.0%
+  - 德国02|381ms|189Mbps|机房|纯净度99.7%
+  - 荷兰11|341ms|170Mbps|机房|纯净度100.0%
+  - 美国25|301ms|161Mbps|机房|纯净度100.0%
+  - 波兰01|443ms|81Mbps|未知|纯净度100.0%
+  - 日本01|552ms|32Mbps|机房|纯净度96.9%
+  - 日本02|628ms|23Mbps|机房|纯净度100.0%
+  - 日本03|634ms|22Mbps|机房|纯净度99.9%
+  - 日本04|640ms|21Mbps|机房|纯净度96.9%
+  - 日本05|584ms|18Mbps|机房|纯净度100.0%
+  - 日本06|558ms|17Mbps|机房|纯净度99.2%
+  - 日本07|556ms|15Mbps|机房|纯净度98.0%
+  - 韩国01|745ms|14Mbps|住宅|纯净度100.0%
+  - 韩国02|671ms|8Mbps|机房|纯净度100.0%
+  - 土耳其01|ProxyIP|201.50.115.20|CF站点出口|纯净度未知
+  - 土耳其02|ProxyIP|178.157.15.73|CF站点出口|纯净度未知
+  - 土耳其03|ProxyIP|212.115.103.222:8443|CF站点出口|纯净度未知
+  - 土耳其04|ProxyIP|155.103.69.91:8443|CF站点出口|纯净度未知
+  - 土耳其05|ProxyIP|5.180.32.101|CF站点出口|纯净度未知
+  - 土耳其06|ProxyIP|87.120.106.70:8443|CF站点出口|纯净度未知
