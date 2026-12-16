@@ -1,4 +1,4 @@
-# 链式配置；2026-12-15T23:41:33+08:00；规则复用优选配置，节点已内联
+# 链式配置；2026-12-16T17:53:59+08:00；规则复用优选配置，节点已内联
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -553,73 +553,80 @@ sniffer:
   - +.push.apple.com
 proxies:
 - client-fingerprint: chrome
-  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  sub_tag: A004-260618
+  sub_tag: M003-260806
   type: trojan
   udp: true
+  network: tcp
   sni: sclass-c2.catcat321.com
-  name: 🛫 01|116ms|?Mbps
-- password: jxheu7wm7uyi
-  port: 44445
-  server: brd.superproxy.io
-  sub_tag: R002-260618
-  type: http
-  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-185.97.1.79
-  udp: true
-  name: 🛫 02|143ms|38Mbps
-- server: aisplay.ais.co.th
-  port: 80
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  servername: aisplay.ais.co.th
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-  name: 🛫 03|198ms|12Mbps
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-it0342.shopingggg.ir
-  type: ss
-  udp: true
-  name: 🛫 04|271ms|18Mbps
-- password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  name: 🛫 05|1216ms|?Mbps
-- server: 15b171g.nl7.h1clayd.click
+  name: 🛫 01|114ms|4Mbps
+- server: brookhaven.moltex.click
   port: 443
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  udp: true
   tls: true
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
+  servername: brookhaven.moltex.click
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 5b79e8a94241
+    grpc-service-name: glush.wifi.v1
+  name: 🛫 02|261ms|15Mbps
+- server: usir.vgs.net.tr
+  port: 443
+  type: vless
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  servername: digikala.vgs.net.tr
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /requestdatasources
+    host: usir.vgs.net.tr
+    mode: auto
+    x-padding-bytes: 100-1000
   udp: true
-  name: 🛫 06|1362ms|53Mbps
-- type: socks5
-  server: disp.oxylabs.io
+  name: 🛫 03|315ms|39Mbps
+- network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /zaya
+  xudp: true
+  packet-encoding: xudp
+  servername: aisplay.ais.co.th
+  name: 🛫 04|378ms|13Mbps
+- password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
+  port: 49999
+  server: jpaws.5560721.xyz
+  skip-cert-verify: true
+  sni: hkan.5560721.xyz
+  type: anytls
+  udp: true
+  name: 🛫 05|1164ms|11Mbps
+- password: Elysia20009=
   port: 8001
+  server: disp.oxylabs.io
+  sub_tag: R002-260618
+  type: socks5
   username: user-disp_7bfce1e5
-  password: Elysia20009=
-  name: 🛫 07|2247ms|60Mbps
+  udp: true
+  name: 🛫 06|2244ms|30Mbps
 - password: 1ivrel5u
   port: 42000
   server: 103.18.230.167
@@ -627,51 +634,17 @@ proxies:
   type: socks5
   username: upnti4lz
   udp: true
-  name: 🛫 08|92ms|13Mbps
-- type: socks5
-  server: 103.18.230.166
-  port: 42000
-  username: um3v8zkl
-  password: jpmqsctc
-  name: 🛫 09|98ms|11Mbps
-- type: http
-  server: 154.26.139.24
+  name: 🛫 07|89ms|13Mbps
+- password: 'null'
   port: 443
-  tls: true
+  server: 185.140.209.235
   skip-cert-verify: true
-  name: 🛫 10|118ms|12Mbps
-- password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: usereb7d
-  udp: true
-  name: 🛫 11|120ms|14Mbps
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.153.62.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  sub_tag: P002-260618
   tls: true
-  type: vmess
+  type: http
+  username: 'null'
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 12|162ms|29Mbps
-- server: 186.241.190.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 13|164ms|33Mbps
+  name: 🛫 08|147ms|13Mbps
 - server: 201.34.142.108
   port: 443
   type: vless
@@ -683,75 +656,7 @@ proxies:
     path: /assets/nlrelay01/
     mode: auto
   udp: true
-  name: 🛫 14|164ms|22Mbps
-- server: 104.17.145.145
-  port: 443
-  type: vless
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
-  udp: true
-  tls: true
-  servername: youtube-user1980ai.894565.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /youtube-user1980ai
-    headers:
-      Host: youtube-user1980ai.894565.xyz
-  name: 🛫 15|166ms|54Mbps
-- server: 158.173.196.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🛫 16|168ms|27Mbps
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.153.62.71
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 17|168ms|27Mbps
-- server: 87.82.206.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 18|169ms|33Mbps
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.153.62.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 19|169ms|29Mbps
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 82.153.62.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 20|169ms|25Mbps
+  name: 🛫 09|159ms|2Mbps
 - password: ''
   port: 6103
   server: 87.98.174.157
@@ -761,156 +666,131 @@ proxies:
   type: http
   username: ''
   udp: true
-  name: 🛫 21|170ms|27Mbps
-- server: 158.173.198.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  network: tcp
-  name: 🛫 22|172ms|18Mbps
-- server: 161.104.106.131
+  name: 🛫 10|173ms|1Mbps
+- password: None
   port: 443
-  type: vless
-  uuid: 79a7fdb0-0897-4319-978b-c782620e45ef
-  udp: true
+  server: 82.66.235.221
+  skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
-  servername: brookhaven.moltex.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.wifi.v1
-  name: 🛫 23|173ms|6Mbps
-- server: 186.241.190.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: http
+  username: ''
   udp: true
+  name: 🛫 11|198ms|21Mbps
+- port: 443
+  server: 185.246.153.42
+  skip-cert-verify: true
+  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  sub_tag: R002-260618
   tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  network: tcp
-  name: 🛫 24|176ms|31Mbps
-- server: 87.82.206.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: http
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 25|179ms|28Mbps
-- server: 172.67.188.1
+  name: 🛫 12|202ms|22Mbps
+- type: http
+  server: 185.219.159.16
   port: 443
-  type: vless
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
-  udp: true
+  username: 'null'
+  password: 'null'
   tls: true
-  servername: youtube-user1980ai.894565.xyz
+  skip-cert-verify: true
+  name: 🛫 13|205ms|13Mbps
+- client-fingerprint: chrome
   network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   ws-opts:
-    path: /youtube-user1980ai
     headers:
-      Host: youtube-user1980ai.894565.xyz
-  name: 🛫 26|190ms|64Mbps
+      Host: ws.holograms.media
+    path: /ws
+  name: 🛫 14|205ms|8Mbps
+- port: 443
+  server: 91.92.250.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🛫 15|207ms|13Mbps
+- port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🛫 16|213ms|256Mbps
+- server: 95.129.236.5
+  port: 443
+  type: vless
+  uuid: 5725fb87-4e27-4bf8-ac59-38dec279b9ef
+  udp: true
+  tls: true
+  servername: mediajets.ru
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /xhttp
+    host: mediajets.ru
+    mode: packet-up
+  name: 🛫 17|214ms|21Mbps
 - port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 27|196ms|115Mbps
-- port: 443
-  server: 91.92.250.33
+  name: 🛫 18|216ms|32Mbps
+- password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
   skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🛫 28|201ms|23Mbps
-- server: 188.114.98.0
-  port: 443
+  sub_tag: K001-260618
+  type: socks5
+  username: uqywawrz
+  udp: true
+  name: 🛫 19|217ms|10Mbps
+- server: 142.214.215.218
+  port: 52014
   type: vless
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
-  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  servername: youtube-user1980ai.894565.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /youtube-user1980ai
-    headers:
-      Host: youtube-user1980ai.894565.xyz
-  name: 🛫 29|202ms|54Mbps
-- server: 188.164.248.143
-  port: 443
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  name: 🛫 20|232ms|43Mbps
+- network: ws
+  port: 80
+  server: 99.86.77.60
+  sub_tag: M003-260806
   type: vless
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
   udp: true
-  tls: true
-  servername: youtube-user1980ai.894565.xyz
-  client-fingerprint: firefox
-  network: ws
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   ws-opts:
-    path: /youtube-user1980ai
     headers:
-      Host: youtube-user1980ai.894565.xyz
-  name: 🛫 30|204ms|59Mbps
-- server: 45.152.167.40
-  port: 43
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: fn4qmSkSUL64wA26yeKRaA
-  udp: true
-  name: 🛫 31|205ms|?Mbps
-- server: 217.119.143.10
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 32|209ms|15Mbps
-- port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🛫 33|212ms|118Mbps
-- server: 147.136.86.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 34|215ms|13Mbps
-- server: 136.176.200.9
+      Host: d18hybc8il36ui.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: /zaya
+  xudp: true
+  packet-encoding: xudp
+  servername: d18hybc8il36ui.cloudfront.net
+  name: 🛫 21|233ms|11Mbps
+- type: ss
+  server: 142.214.215.218
   port: 19999
-  type: ss
-  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
-  name: 🛫 35|219ms|21Mbps
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 22|234ms|129Mbps
 - type: vmess
-  server: 178.93.212.231
+  server: 178.93.212.222
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -920,34 +800,194 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-  name: 🛫 36|237ms|41Mbps
-- server: 64.50.179.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🛫 23|237ms|62Mbps
+- type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 24|237ms|52Mbps
+- type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 25|237ms|28Mbps
+- type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 26|239ms|34Mbps
+- type: ss
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 27|239ms|18Mbps
+- password: KsPAxZGn
+  port: 42000
+  server: 94.194.166.52
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: userLRgK
+  udp: true
+  name: 🛫 28|240ms|17Mbps
+- type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 29|241ms|109Mbps
+- type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 30|242ms|119Mbps
+- alterId: 0
+  cipher: auto
   network: tcp
-  name: 🛫 37|237ms|12Mbps
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 31|242ms|41Mbps
+- password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: y2stTQnf
+  udp: true
+  name: 🛫 32|242ms|11Mbps
+- type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 33|243ms|66Mbps
+- type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 34|243ms|37Mbps
+- network: ws
+  port: 80
+  server: 13.227.65.121
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
+    path: /zaya
+  xudp: true
+  packet-encoding: xudp
+  servername: d18hybc8il36ui.cloudfront.net
+  name: 🛫 35|243ms|11Mbps
+- type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 36|247ms|94Mbps
+- type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 37|247ms|69Mbps
+- server: 38.86.135.210
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  name: 🛫 38|247ms|46Mbps
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.99
+  server: 79.176.255.9
   type: ss
-  name: 🛫 38|245ms|31Mbps
-- password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
+  name: 🛫 39|247ms|18Mbps
+- type: http
+  server: 35.233.232.48
+  port: 443
+  tls: true
+  sni: 35.233.232.48
   skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-  name: 🛫 39|246ms|37Mbps
+  name: 🛫 40|247ms|15Mbps
 - type: ss
   server: 202.50.253.27
   port: 19999
@@ -956,190 +996,19 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-  name: 🛫 40|246ms|24Mbps
-- type: ss
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 41|247ms|5Mbps
-- type: http
-  server: 206.189.118.214
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: cebd76d6.acsnet.co
-  name: 🛫 42|248ms|26Mbps
-- password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.82
-  sub_tag: R002-260618
-  type: socks5
-  username: Tek2x6av
-  udp: true
-  name: 🛫 43|251ms|18Mbps
-- password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.206
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-  name: 🛫 44|253ms|11Mbps
-- server: 99.86.77.60
-  port: 80
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  udp: true
-  tls: false
-  servername: d18hybc8il36ui.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-  name: 🛫 45|256ms|2Mbps
-- type: http
-  server: 35.233.232.48
-  port: 443
-  tls: true
-  sni: 35.233.232.48
-  skip-cert-verify: true
-  name: 🛫 46|260ms|22Mbps
-- server: 45.159.13.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🛫 47|260ms|18Mbps
-- type: socks5
-  server: 94.194.166.52
-  port: 42000
-  username: userLRgK
-  password: KsPAxZGn
-  name: 🛫 48|262ms|14Mbps
-- type: ss
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 49|264ms|24Mbps
-- type: http
-  server: 62.90.77.30
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 62.90.77.30
-  skip-cert-verify: true
-  name: 🛫 50|265ms|16Mbps
-- type: ss
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 51|267ms|23Mbps
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 52|267ms|21Mbps
-- server: 188.208.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🛫 53|268ms|43Mbps
-- type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 54|274ms|50Mbps
-- type: http
-  server: 82.196.9.7
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 55|274ms|22Mbps
-- port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 🛫 56|276ms|23Mbps
-- type: ss
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🛫 57|279ms|28Mbps
-- password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  name: 🛫 58|281ms|40Mbps
-- server: 178.95.224.8
-  port: 1270
-  type: vmess
+  name: 🛫 41|248ms|21Mbps
+- type: vmess
+  server: 178.93.212.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
   cipher: auto
+  alterId: 0
   udp: true
   tls: true
   servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 59|284ms|18Mbps
-- type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
+  sni: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🛫 60|286ms|12Mbps
-- port: 443
-  server: 176.94.74.21
-  skip-cert-verify: true
-  sni: 176.94.74.21
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 🛫 61|291ms|14Mbps
+  name: 🛫 42|253ms|45Mbps
 - type: ss
   server: 202.50.253.18
   port: 19999
@@ -1148,61 +1017,276 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-  name: 🛫 62|293ms|28Mbps
-- server: 92.113.194.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🛫 43|253ms|20Mbps
+- type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-  name: 🛫 63|295ms|58Mbps
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 44|254ms|40Mbps
+- type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 45|254ms|14Mbps
+- type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 46|256ms|39Mbps
+- type: ss
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 47|259ms|27Mbps
+- port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 48|259ms|13Mbps
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 49|260ms|79Mbps
+- type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 50|261ms|23Mbps
+- type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 51|263ms|15Mbps
+- network: ws
+  port: 80
+  server: 99.86.77.14
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /zaya
+  xudp: true
+  packet-encoding: xudp
+  servername: d18hybc8il36ui.cloudfront.net
+  name: 🛫 52|263ms|9Mbps
+- type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 53|264ms|31Mbps
+- password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: ks878449260d
+  udp: true
+  name: 🛫 54|265ms|14Mbps
+- type: ss
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 55|268ms|28Mbps
+- type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 56|269ms|41Mbps
+- type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 57|270ms|43Mbps
+- type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 🛫 58|274ms|30Mbps
+- type: ss
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 59|274ms|19Mbps
+- type: ss
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 60|275ms|19Mbps
+- type: ss
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 🛫 61|278ms|20Mbps
+- port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  sni: 176.94.74.21
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 62|289ms|5Mbps
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 78.105.114.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 63|291ms|29Mbps
+- type: http
+  server: 206.189.118.214
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: cebd76d6.acsnet.co
+  name: 🛫 64|291ms|18Mbps
+- type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+  name: 🛫 65|303ms|13Mbps
 - type: socks5
   server: 221.133.22.51
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-  name: 🛫 64|299ms|11Mbps
-- server: 178.95.224.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: 🛫 66|319ms|3Mbps
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 65|301ms|26Mbps
+  name: 🛫 67|334ms|22Mbps
 - password: VvUAFi2E
   port: 62000
   server: 72.57.228.30
   skip-cert-verify: true
+  sub_tag: K001-260618
   type: socks5
   username: UBXich0K
-  name: 🛫 66|306ms|51Mbps
-- server: 168.222.66.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 67|306ms|23Mbps
-- type: socks5
-  server: 151.246.109.86
-  port: 42000
-  username: AJ3d9gJw
-  password: 1pB7HV6u
-  name: 🛫 68|344ms|11Mbps
+  name: 🛫 68|337ms|40Mbps
+- password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+  name: 🛫 69|349ms|37Mbps
 - type: socks5
   server: 2.26.204.46
   port: 31003
   username: socks
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  name: 🛫 69|354ms|15Mbps
+  name: 🛫 70|350ms|18Mbps
+- type: socks5
+  server: 151.246.109.86
+  port: 42000
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+  name: 🛫 71|350ms|6Mbps
 - password: fAgE2jqK
   port: 42000
   server: 151.246.108.69
@@ -1210,64 +1294,9 @@ proxies:
   type: socks5
   username: h87527jJ
   udp: true
-  name: 🛫 70|358ms|9Mbps
-- type: http
-  server: 167.172.172.190
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a7acacbe.acsnet.co
-  name: 🛫 71|363ms|4Mbps
-- server: 82.22.99.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 72|401ms|27Mbps
-- type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-  name: 🛫 73|411ms|6Mbps
-- type: http
-  server: 185.219.159.16
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 74|1218ms|24Mbps
-- type: socks5
-  server: 103.184.113.164
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-  name: 🛫 75|1304ms|8Mbps
-- server: 192.99.151.230
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-  name: 加拿大01|114ms|858Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-  udp: true
-  name: 美国01|157ms|659Mbps|机房|纯净度98.4%
-  dialer-proxy: 🌉 前置
+  name: 🛫 72|357ms|9Mbps
 - type: vmess
-  server: 216.122.186.44
+  server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -1277,59 +1306,340 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-  name: 美国02|719ms|594Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
+  name: 🛫 73|394ms|20Mbps
+- server: 163.8.44.9
+  port: 19999
   type: ss
-  udp: true
-  name: 美国03|88ms|521Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- server: 216.122.186.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🛫 74|401ms|23Mbps
+- type: vless
+  server: 109.66.98.115
+  port: 25336
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
   udp: true
   tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 美国04|140ms|521Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- server: 154.9.249.77
-  port: 20244
-  type: vmess
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
+  servername: cdn-us.floweb.club
+  sni: cdn-us.floweb.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+    short-id: d5f229ca5b84385c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: assets
+  name: 🛫 75|432ms|4Mbps
+- password: RRWtX6XP
+  port: 62000
+  server: 203.84.138.59
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: 9tcjLp2W
+  udp: true
+  name: 🛫 76|520ms|5Mbps
+- type: ss
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
   tls: false
-  servername: 154.9.249.77
-  network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
-  name: 美国05|202ms|521Mbps|未知|纯净度99.9%
+  skip-cert-verify: false
+  name: 🛫 77|1244ms|23Mbps
+- server: 45.43.206.160
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  name: 美国01|175ms|1459Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 45.144.112.55
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  name: 美国02|878ms|1259Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大01|775ms|1202Mbps|机房|纯净度94.9%
   dialer-proxy: 🌉 前置
 - alterId: 0
   cipher: auto
   network: tcp
   port: 1270
-  server: 209.38.42.238
-  servername: none
+  server: 68.67.199.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国03|496ms|1138Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 216.122.186.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国04|875ms|1126Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 68.67.199.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国05|725ms|1093Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 68.67.199.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国06|470ms|1055Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+  name: 美国07|166ms|894Mbps|机房|纯净度98.4%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 荷兰01|370ms|514Mbps|机房|纯净度99.5%
+  name: 加拿大02|499ms|860Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国08|245ms|822Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大03|1117ms|795Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 68.67.199.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国09|1076ms|763Mbps|机房|纯净度97.7%
   dialer-proxy: 🌉 前置
 - type: vmess
-  server: 178.93.212.231
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大04|833ms|744Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国10|696ms|739Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大05|509ms|718Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 84.17.41.2
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: 84.17.41.2
+  name: 美国11|236ms|714Mbps|机房|纯净度98.4%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大06|678ms|708Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  server: 185.95.231.156
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  name: 美国12|257ms|702Mbps|机房|纯净度99.2%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大07|586ms|699Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国13|381ms|683Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 216.122.186.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国14|421ms|676Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 216.122.186.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国15|502ms|676Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -1339,26 +1649,10 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-  name: 加拿大02|620ms|481Mbps|机房|纯净度94.9%
+  name: 加拿大08|754ms|665Mbps|机房|纯净度94.9%
   dialer-proxy: 🌉 前置
-- cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.197.141.58
-  type: ss
-  udp: true
-  name: 加拿大03|329ms|479Mbps|机房|纯净度99.4%
-  dialer-proxy: 🌉 前置
-- network: tcp
-  port: 49313
-  server: 159.195.207.238
-  type: vless
-  udp: true
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  name: 德国01|322ms|476Mbps|机房|纯净度99.7%
-  dialer-proxy: 🌉 前置
-- server: 87.82.206.15
-  port: 11371
+- server: 68.67.199.116
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1367,16 +1661,22 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-  name: 德国02|381ms|468Mbps|机房|纯净度100.0%
+  name: 美国16|147ms|664Mbps|机房|纯净度97.7%
   dialer-proxy: 🌉 前置
-- type: http
-  server: 23.133.176.14
-  port: 443
+- type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
   tls: true
-  skip-cert-verify: true
-  name: 美国06|251ms|425Mbps|机房|纯净度100.0%
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大09|552ms|659Mbps|机房|纯净度94.9%
   dialer-proxy: 🌉 前置
-- client-fingerprint: safari
+- client-fingerprint: chrome
   network: tcp
   port: 2053
   reality-opts:
@@ -1388,26 +1688,462 @@ proxies:
   type: vless
   udp: true
   uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
-  name: 美国07|189ms|425Mbps|机房|纯净度99.9%
+  name: 美国17|201ms|655Mbps|机房|纯净度99.9%
   dialer-proxy: 🌉 前置
 - cipher: chacha20-ietf-poly1305
   password: G5p6ww4o67HB
   port: 443
   server: 108.181.9.202
-  sub_tag: M003-260806
   type: ss
   udp: true
-  name: 美国08|160ms|422Mbps|机房|纯净度99.9%
+  name: 美国18|273ms|647Mbps|机房|纯净度99.9%
   dialer-proxy: 🌉 前置
-- cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
+- server: 68.67.199.123
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  name: 美国19|136ms|645Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国20|556ms|643Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.132
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国21|402ms|643Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国22|245ms|634Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.108.41.71
+  type: ss
+  name: 美国23|170ms|619Mbps|机房|纯净度99.5%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大10|150ms|608Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大11|156ms|607Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大12|531ms|606Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 216.122.186.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国24|153ms|590Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国25|509ms|582Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大13|1011ms|581Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 216.122.186.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国26|840ms|567Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国27|443ms|559Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 216.122.186.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国28|147ms|557Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大14|693ms|539Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 216.122.186.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国29|449ms|527Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大15|941ms|527Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国30|338ms|525Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国31|152ms|510Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大16|1022ms|506Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 186.241.190.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 德国01|670ms|476Mbps|未知|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 188.166.81.135
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+  name: 荷兰01|664ms|469Mbps|机房|纯净度99.4%
+  dialer-proxy: 🌉 前置
+- cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+  name: 加拿大17|140ms|467Mbps|机房|纯净度98.4%
+  dialer-proxy: 🌉 前置
+- type: ss
+  server: 142.214.215.218
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  name: 美国32|477ms|466Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 68.67.199.134
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国33|789ms|461Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 158.173.198.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 德国02|1055ms|458Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 186.241.190.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 德国03|370ms|450Mbps|未知|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 87.86.208.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 德国04|673ms|441Mbps|未知|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
   port: 443
-  server: leviko-us2123.shopingggg.ir
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  server: 5.161.18.186
+  servername: www.ya.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  name: 美国34|808ms|440Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- cipher: aes-256-gcm
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B004-260618
   type: ss
   udp: true
-  name: 美国09|121ms|404Mbps|机房|纯净度100.0%
+  name: 加拿大18|136ms|437Mbps|机房|纯净度100.0%
   dialer-proxy: 🌉 前置
-- server: 186.241.190.8
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
+    short-id: b55cf7eaff554a3d
+  server: 38.76.150.25
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  name: 美国35|534ms|426Mbps|未知|纯净度99.9%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.86.208.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 德国05|704ms|423Mbps|未知|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- server: 142.214.215.218
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  name: 美国36|308ms|418Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 68.67.199.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国37|738ms|413Mbps|机房|纯净度97.7%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大19|789ms|383Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- server: 216.122.186.53
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1417,136 +2153,124 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-  name: 德国03|386ms|404Mbps|未知|纯净度100.0%
+  name: 美国38|212ms|358Mbps|机房|纯净度99.6%
   dialer-proxy: 🌉 前置
-- server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  name: 美国10|428ms|401Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- cipher: aes-128-gcm
-  password: shadowsocks
+- cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
   port: 443
-  server: 173.244.56.9
+  server: 134.195.198.163
+  sub_tag: M003-260806
   type: ss
   udp: true
-  name: 美国11|177ms|387Mbps|机房|纯净度99.9%
+  name: 加拿大20|224ms|340Mbps|机房|纯净度98.5%
   dialer-proxy: 🌉 前置
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
   port: 443
   reality-opts:
-    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
-    short-id: d1c51c91c8878dc1
-  server: 173.249.207.201
-  servername: aws.amazon.com
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  server: 23.238.110.6
+  servername: apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
-  name: 美国12|224ms|376Mbps|机房|纯净度100.0%
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  name: 美国39|296ms|334Mbps|机房|纯净度98.4%
   dialer-proxy: 🌉 前置
-- server: 108.181.88.2
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
-  udp: true
-  name: 美国13|117ms|357Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
+- type: vless
+  network: ws
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
   skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  name: MX01|559ms|345Mbps|机房|纯净度100.0%
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
+  name: 美国40|350ms|332Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.151.182.197
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+  name: 美国41|283ms|305Mbps|机房|纯净度99.6%
+  dialer-proxy: 🌉 前置
+- cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.197.141.58
+  type: ss
+  udp: true
+  name: 加拿大21|681ms|291Mbps|机房|纯净度99.4%
   dialer-proxy: 🌉 前置
 - alterId: 0
   cipher: auto
   network: tcp
   port: 11371
-  server: 95.155.131.114
+  server: 178.93.212.114
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 荷兰02|372ms|325Mbps|机房|纯净度96.9%
-  dialer-proxy: 🌉 前置
-- cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-  name: 加拿大04|120ms|314Mbps|机房|纯净度98.4%
-  dialer-proxy: 🌉 前置
-- cipher: aes-128-gcm
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.6
-  type: ss
-  udp: true
-  name: 美国14|221ms|306Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- server: 31.58.182.10
-  port: 443
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  udp: true
-  tls: true
-  servername: 31-58-182-10.sslip.io
-  reality-opts:
-    public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
-    short-id: 011cbb7196964a86
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 荷兰03|273ms|299Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- client-fingerprint: chrome
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  server: 66.70.179.198
-  servername: www.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-  name: 加拿大05|350ms|295Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.151.182.197
-  type: ss
-  udp: true
-  name: 美国15|250ms|289Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 美国16|211ms|283Mbps|机房|纯净度100.0%
+  name: 加拿大22|146ms|288Mbps|机房|纯净度94.9%
   dialer-proxy: 🌉 前置
 - password: VvUAFi2E
   port: 62000
   server: 72.57.228.87
   skip-cert-verify: true
+  sub_tag: K001-260618
   type: socks5
   username: UBXich0K
-  name: MX02|456ms|279Mbps|机房|纯净度100.0%
+  udp: true
+  name: MX01|431ms|279Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: firefox
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  name: 美国42|91ms|275Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+  name: 加拿大23|776ms|271Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+  name: MX02|553ms|271Mbps|机房|纯净度100.0%
   dialer-proxy: 🌉 前置
 - client-fingerprint: safari
   flow: xtls-rprx-vision
@@ -1561,206 +2285,158 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  name: 美国17|173ms|251Mbps|未知|纯净度100.0%
+  name: 美国43|370ms|238Mbps|未知|纯净度100.0%
   dialer-proxy: 🌉 前置
-- server: 20.94.203.228.nip.io
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  servername: www.python.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  name: 美国44|127ms|227Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- server: 66.70.179.198
+  port: 2053
+  type: vless
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  udp: true
+  tls: true
+  servername: www.google.com
+  reality-opts:
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
+  client-fingerprint: chrome
+  network: tcp
+  name: 加拿大24|352ms|226Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- server: 23.95.133.221
+  port: 56536
+  type: vmess
+  uuid: 4bedfedb-dbf4-4326-f593-ad5e6f48b18a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+  name: 美国45|250ms|186Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- server: usir.vgs.net.tr
   port: 443
   type: vless
-  uuid: 148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7
-  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
   tls: true
-  servername: 20.94.203.228.nip.io
-  network: ws
-  ws-opts:
-    path: /ray
-    headers:
-      Host: 20.94.203.228.nip.io
-  name: 美国18|986ms|249Mbps|机房|纯净度100.0%
+  alpn:
+  - h2
+  - http/1.1
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  servername: digikala.vgs.net.tr
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /requestdatasources
+    host: usir.vgs.net.tr
+    mode: auto
+    x-padding-bytes: 100-1000
+  udp: true
+  name: 美国46|412ms|123Mbps|机房|纯净度100.0%
   dialer-proxy: 🌉 前置
-- server: leviko-nl0887.shopingggg.ir
+- type: vless
+  server: 15.204.97.216
   port: 23576
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
+  client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  servername: fuck.rkn
+  network: tcp
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-  client-fingerprint: chrome
-  network: tcp
-  name: 荷兰04|383ms|240Mbps|机房|纯净度99.7%
-  dialer-proxy: 🌉 前置
-- network: tcp
-  port: 443
-  server: 66.163.113.9
-  servername: kuruish.org
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  name: 加拿大06|158ms|226Mbps|机房|纯净度99.0%
-  dialer-proxy: 🌉 前置
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  server: 15.204.97.216
   servername: fuck.rkn
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: 美国19|133ms|220Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-  name: 美国20|222ms|213Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  server: 38.76.150.25
-  servername: gateway.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-  name: 美国21|140ms|206Mbps|未知|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- network: tcp
-  port: 8585
-  server: 65.109.182.74
-  type: vless
-  udp: true
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  name: 芬兰01|369ms|198Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- server: 31.59.169.173
-  port: 443
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  udp: true
-  tls: true
-  servername: 31-59-169-173.sslip.io
-  reality-opts:
-    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-    short-id: f3893dce87b95694
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 荷兰05|238ms|191Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- server: 15b171g.nl7.h1clayd.click
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 5b79e8a94241
-  udp: true
-  name: 荷兰06|292ms|174Mbps|机房|纯净度99.2%
-  dialer-proxy: 🌉 前置
-- network: tcp
-  port: 443
-  server: 45.80.215.8
-  servername: kuruish.org
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  name: 法国01|379ms|155Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- type: vless
-  server: 148.113.196.75
-  port: 8443
-  network: ws
-  servername: 148.113.196.75
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  uuid: 08f96221-9b7b-4e6f-8ffe-aee8b9c9b504
-  ws-opts:
-    path: /vless/
-  name: 加拿大07|113ms|137Mbps|机房|纯净度99.4%
-  dialer-proxy: 🌉 前置
-- server: 165.231.104.218
-  port: 8443
-  type: vless
-  uuid: 6ce3e17c-4be9-4932-8941-78c72fc6061a
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: admin.adhara.gripe
-  client-fingerprint: firefox
-  network: tcp
-  name: 荷兰07|368ms|112Mbps|机房|纯净度99.6%
-  dialer-proxy: 🌉 前置
-- server: 62.210.91.2
-  port: 23576
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  client-fingerprint: chrome
-  network: tcp
-  name: 法国02|458ms|107Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- flow: xtls-rprx-vision
-  network: tcp
-  port: 8443
-  server: 196.240.125.197
-  servername: api-v2.adhara.gripe
   skip-cert-verify: false
   tls: true
-  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  name: 美国47|277ms|96Mbps|机房|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  name: 荷兰08|370ms|97Mbps|机房|纯净度99.6%
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 加拿大25|660ms|91Mbps|机房|纯净度94.9%
+  dialer-proxy: 🌉 前置
+- server: 67.159.56.5
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ~4HT,}bC@heiRai
+  udp: true
+  name: 英国01|618ms|88Mbps|机房|纯净度99.9%
   dialer-proxy: 🌉 前置
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
   network: tcp
-  port: 23576
+  port: 8443
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  server: 15.204.97.219
-  servername: fuck.rkn
+    public-key: tpkG9f00gC7PB6wsxkFobYtbEN3bUpR5PQSxEUiTsgE
+    short-id: 304a7877c2a41265
+  server: 38.80.191.149
+  servername: www.tesla.com
   tls: true
   type: vless
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: 美国22|301ms|50Mbps|机房|纯净度100.0%
+  uuid: f448f3c8-65c9-47eb-acbb-b4ab47efd5f3
+  name: 美国48|349ms|81Mbps|未知|纯净度99.9%
   dialer-proxy: 🌉 前置
-- client-fingerprint: chrome
+- password: GangUs2026Tr0jan
+  port: 8444
+  server: 38.80.191.149
+  skip-cert-verify: true
+  sni: www.tesla.com
+  type: trojan
+  udp: true
+  name: 美国49|179ms|73Mbps|未知|纯净度99.9%
+  dialer-proxy: 🌉 前置
+- cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+  name: 美国50|468ms|67Mbps|机房|纯净度98.4%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: ws
+  port: 20244
+  server: 154.9.249.77
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  ws-opts:
+    headers:
+      Host: 154.9.249.77
+    path: /b085d8e6
+  xudp: true
+  packet-encoding: xudp
+  servername: 154.9.249.77
+  name: 美国51|380ms|55Mbps|未知|纯净度100.0%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
   port: 443
@@ -1773,58 +2449,38 @@ proxies:
   type: vless
   udp: true
   uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  name: 日本01|557ms|24Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- network: tcp
-  port: 443
-  server: 85.234.83.253
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  name: 日本02|590ms|23Mbps|机房|纯净度99.9%
+  name: 日本01|663ms|33Mbps|机房|纯净度99.9%
   dialer-proxy: 🌉 前置
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: raw
+  password: UX82473651
   port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  name: 日本03|601ms|22Mbps|机房|纯净度100.0%
-  dialer-proxy: 🌉 前置
-- password: UX82473651
-  port: 443
-  server: 94.177.131.173
+  server: logical-kodiak.otter826.click
   skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
+  sub_tag: M003-260806
   type: trojan
   udp: true
-  name: 日本04|647ms|20Mbps|机房|纯净度96.9%
+  network: tcp
+  sni: logical-kodiak.otter826.click
+  name: 日本02|539ms|33Mbps|机房|纯净度96.9%
   dialer-proxy: 🌉 前置
-- server: 161.33.20.255
-  port: 8880
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
+- client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  sub_tag: A004-260618
+  type: trojan
   udp: true
-  tls: false
-  servername: 161.33.20.255
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-  name: 日本05|676ms|18Mbps|机房|纯净度100.0%
+  name: 日本03|624ms|28Mbps|机房|纯净度96.9%
+  dialer-proxy: 🌉 前置
+- type: socks5
+  server: 103.248.150.166
+  port: 42000
+  username: x0dM1dTw
+  password: ZWCdC3C1
+  name: 日本04|1127ms|26Mbps|机房|纯净度98.8%
   dialer-proxy: 🌉 前置
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -1839,43 +2495,62 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  name: 日本06|652ms|17Mbps|机房|纯净度97.3%
+  name: 日本05|634ms|24Mbps|机房|纯净度97.3%
   dialer-proxy: 🌉 前置
-- server: 141.164.34.105
-  port: 8443
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: adfstat.yandex.ru
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  network: tcp
-  name: 韩国01|1335ms|15Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- server: 141.164.34.105
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 韩国02|854ms|15Mbps|机房|纯净度99.9%
-  dialer-proxy: 🌉 前置
-- password: UX82473651
+  network: raw
   port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  type: trojan
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  name: 日本07|554ms|4Mbps|机房|纯净度96.9%
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  name: 日本06|754ms|20Mbps|机房|纯净度99.9%
+  dialer-proxy: 🌉 前置
+- network: tcp
+  port: 443
+  server: 85.234.83.253
+  servername: 85.234.83.253
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  name: 日本07|778ms|17Mbps|机房|纯净度99.9%
+  dialer-proxy: 🌉 前置
+- client-fingerprint: edge
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  server: 46.250.250.149
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  name: 日本08|679ms|16Mbps|机房|纯净度99.7%
+  dialer-proxy: 🌉 前置
+- alterId: 0
+  cipher: auto
+  network: raw
+  port: 800
+  server: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+  packet-encoding: xudp
+  name: 韩国01|602ms|9Mbps|机房|纯净度100.0%
   dialer-proxy: 🌉 前置
 - name: 土耳其01|ProxyIP|201.50.115.20|CF站点出口|纯净度未知
   type: vless
@@ -1932,81 +2607,83 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|116ms|?Mbps
-  - 🛫 02|143ms|38Mbps
-  - 🛫 03|198ms|12Mbps
-  - 🛫 04|271ms|18Mbps
-  - 🛫 05|1216ms|?Mbps
-  - 🛫 06|1362ms|53Mbps
-  - 🛫 07|2247ms|60Mbps
-  - 🛫 08|92ms|13Mbps
-  - 🛫 09|98ms|11Mbps
-  - 🛫 10|118ms|12Mbps
-  - 🛫 11|120ms|14Mbps
-  - 🛫 12|162ms|29Mbps
-  - 🛫 13|164ms|33Mbps
-  - 🛫 14|164ms|22Mbps
-  - 🛫 15|166ms|54Mbps
-  - 🛫 16|168ms|27Mbps
-  - 🛫 17|168ms|27Mbps
-  - 🛫 18|169ms|33Mbps
-  - 🛫 19|169ms|29Mbps
-  - 🛫 20|169ms|25Mbps
-  - 🛫 21|170ms|27Mbps
-  - 🛫 22|172ms|18Mbps
-  - 🛫 23|173ms|6Mbps
-  - 🛫 24|176ms|31Mbps
-  - 🛫 25|179ms|28Mbps
-  - 🛫 26|190ms|64Mbps
-  - 🛫 27|196ms|115Mbps
-  - 🛫 28|201ms|23Mbps
-  - 🛫 29|202ms|54Mbps
-  - 🛫 30|204ms|59Mbps
-  - 🛫 31|205ms|?Mbps
-  - 🛫 32|209ms|15Mbps
-  - 🛫 33|212ms|118Mbps
-  - 🛫 34|215ms|13Mbps
-  - 🛫 35|219ms|21Mbps
-  - 🛫 36|237ms|41Mbps
-  - 🛫 37|237ms|12Mbps
-  - 🛫 38|245ms|31Mbps
-  - 🛫 39|246ms|37Mbps
-  - 🛫 40|246ms|24Mbps
-  - 🛫 41|247ms|5Mbps
-  - 🛫 42|248ms|26Mbps
-  - 🛫 43|251ms|18Mbps
-  - 🛫 44|253ms|11Mbps
-  - 🛫 45|256ms|2Mbps
-  - 🛫 46|260ms|22Mbps
-  - 🛫 47|260ms|18Mbps
-  - 🛫 48|262ms|14Mbps
-  - 🛫 49|264ms|24Mbps
-  - 🛫 50|265ms|16Mbps
-  - 🛫 51|267ms|23Mbps
-  - 🛫 52|267ms|21Mbps
-  - 🛫 53|268ms|43Mbps
-  - 🛫 54|274ms|50Mbps
-  - 🛫 55|274ms|22Mbps
-  - 🛫 56|276ms|23Mbps
-  - 🛫 57|279ms|28Mbps
-  - 🛫 58|281ms|40Mbps
-  - 🛫 59|284ms|18Mbps
-  - 🛫 60|286ms|12Mbps
-  - 🛫 61|291ms|14Mbps
-  - 🛫 62|293ms|28Mbps
-  - 🛫 63|295ms|58Mbps
-  - 🛫 64|299ms|11Mbps
-  - 🛫 65|301ms|26Mbps
-  - 🛫 66|306ms|51Mbps
-  - 🛫 67|306ms|23Mbps
-  - 🛫 68|344ms|11Mbps
-  - 🛫 69|354ms|15Mbps
-  - 🛫 70|358ms|9Mbps
-  - 🛫 71|363ms|4Mbps
-  - 🛫 72|401ms|27Mbps
-  - 🛫 73|411ms|6Mbps
-  - 🛫 74|1218ms|24Mbps
-  - 🛫 75|1304ms|8Mbps
+  - 🛫 01|114ms|4Mbps
+  - 🛫 02|261ms|15Mbps
+  - 🛫 03|315ms|39Mbps
+  - 🛫 04|378ms|13Mbps
+  - 🛫 05|1164ms|11Mbps
+  - 🛫 06|2244ms|30Mbps
+  - 🛫 07|89ms|13Mbps
+  - 🛫 08|147ms|13Mbps
+  - 🛫 09|159ms|2Mbps
+  - 🛫 10|173ms|1Mbps
+  - 🛫 11|198ms|21Mbps
+  - 🛫 12|202ms|22Mbps
+  - 🛫 13|205ms|13Mbps
+  - 🛫 14|205ms|8Mbps
+  - 🛫 15|207ms|13Mbps
+  - 🛫 16|213ms|256Mbps
+  - 🛫 17|214ms|21Mbps
+  - 🛫 18|216ms|32Mbps
+  - 🛫 19|217ms|10Mbps
+  - 🛫 20|232ms|43Mbps
+  - 🛫 21|233ms|11Mbps
+  - 🛫 22|234ms|129Mbps
+  - 🛫 23|237ms|62Mbps
+  - 🛫 24|237ms|52Mbps
+  - 🛫 25|237ms|28Mbps
+  - 🛫 26|239ms|34Mbps
+  - 🛫 27|239ms|18Mbps
+  - 🛫 28|240ms|17Mbps
+  - 🛫 29|241ms|109Mbps
+  - 🛫 30|242ms|119Mbps
+  - 🛫 31|242ms|41Mbps
+  - 🛫 32|242ms|11Mbps
+  - 🛫 33|243ms|66Mbps
+  - 🛫 34|243ms|37Mbps
+  - 🛫 35|243ms|11Mbps
+  - 🛫 36|247ms|94Mbps
+  - 🛫 37|247ms|69Mbps
+  - 🛫 38|247ms|46Mbps
+  - 🛫 39|247ms|18Mbps
+  - 🛫 40|247ms|15Mbps
+  - 🛫 41|248ms|21Mbps
+  - 🛫 42|253ms|45Mbps
+  - 🛫 43|253ms|20Mbps
+  - 🛫 44|254ms|40Mbps
+  - 🛫 45|254ms|14Mbps
+  - 🛫 46|256ms|39Mbps
+  - 🛫 47|259ms|27Mbps
+  - 🛫 48|259ms|13Mbps
+  - 🛫 49|260ms|79Mbps
+  - 🛫 50|261ms|23Mbps
+  - 🛫 51|263ms|15Mbps
+  - 🛫 52|263ms|9Mbps
+  - 🛫 53|264ms|31Mbps
+  - 🛫 54|265ms|14Mbps
+  - 🛫 55|268ms|28Mbps
+  - 🛫 56|269ms|41Mbps
+  - 🛫 57|270ms|43Mbps
+  - 🛫 58|274ms|30Mbps
+  - 🛫 59|274ms|19Mbps
+  - 🛫 60|275ms|19Mbps
+  - 🛫 61|278ms|20Mbps
+  - 🛫 62|289ms|5Mbps
+  - 🛫 63|291ms|29Mbps
+  - 🛫 64|291ms|18Mbps
+  - 🛫 65|303ms|13Mbps
+  - 🛫 66|319ms|3Mbps
+  - 🛫 67|334ms|22Mbps
+  - 🛫 68|337ms|40Mbps
+  - 🛫 69|349ms|37Mbps
+  - 🛫 70|350ms|18Mbps
+  - 🛫 71|350ms|6Mbps
+  - 🛫 72|357ms|9Mbps
+  - 🛫 73|394ms|20Mbps
+  - 🛫 74|401ms|23Mbps
+  - 🛫 75|432ms|4Mbps
+  - 🛫 76|520ms|5Mbps
+  - 🛫 77|1244ms|23Mbps
 - name: 🇺🇸 美国节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2016,28 +2693,57 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 美国01|157ms|659Mbps|机房|纯净度98.4%
-  - 美国02|719ms|594Mbps|机房|纯净度99.6%
-  - 美国03|88ms|521Mbps|机房|纯净度99.9%
-  - 美国04|140ms|521Mbps|机房|纯净度99.6%
-  - 美国05|202ms|521Mbps|未知|纯净度99.9%
-  - 美国06|251ms|425Mbps|机房|纯净度100.0%
-  - 美国07|189ms|425Mbps|机房|纯净度99.9%
-  - 美国08|160ms|422Mbps|机房|纯净度99.9%
-  - 美国09|121ms|404Mbps|机房|纯净度100.0%
-  - 美国10|428ms|401Mbps|机房|纯净度100.0%
-  - 美国11|177ms|387Mbps|机房|纯净度99.9%
-  - 美国12|224ms|376Mbps|机房|纯净度100.0%
-  - 美国13|117ms|357Mbps|机房|纯净度100.0%
-  - 美国14|221ms|306Mbps|机房|纯净度99.9%
-  - 美国15|250ms|289Mbps|机房|纯净度99.6%
-  - 美国16|211ms|283Mbps|机房|纯净度100.0%
-  - 美国17|173ms|251Mbps|未知|纯净度100.0%
-  - 美国18|986ms|249Mbps|机房|纯净度100.0%
-  - 美国19|133ms|220Mbps|机房|纯净度100.0%
-  - 美国20|222ms|213Mbps|机房|纯净度99.6%
-  - 美国21|140ms|206Mbps|未知|纯净度99.9%
-  - 美国22|301ms|50Mbps|机房|纯净度100.0%
+  - 美国01|175ms|1459Mbps|机房|纯净度100.0%
+  - 美国02|878ms|1259Mbps|机房|纯净度99.6%
+  - 美国03|496ms|1138Mbps|机房|纯净度97.7%
+  - 美国04|875ms|1126Mbps|机房|纯净度99.6%
+  - 美国05|725ms|1093Mbps|机房|纯净度97.7%
+  - 美国06|470ms|1055Mbps|机房|纯净度97.7%
+  - 美国07|166ms|894Mbps|机房|纯净度98.4%
+  - 美国08|245ms|822Mbps|机房|纯净度97.7%
+  - 美国09|1076ms|763Mbps|机房|纯净度97.7%
+  - 美国10|696ms|739Mbps|机房|纯净度97.7%
+  - 美国11|236ms|714Mbps|机房|纯净度98.4%
+  - 美国12|257ms|702Mbps|机房|纯净度99.2%
+  - 美国13|381ms|683Mbps|机房|纯净度97.7%
+  - 美国14|421ms|676Mbps|机房|纯净度99.6%
+  - 美国15|502ms|676Mbps|机房|纯净度99.6%
+  - 美国16|147ms|664Mbps|机房|纯净度97.7%
+  - 美国17|201ms|655Mbps|机房|纯净度99.9%
+  - 美国18|273ms|647Mbps|机房|纯净度99.9%
+  - 美国19|136ms|645Mbps|机房|纯净度97.7%
+  - 美国20|556ms|643Mbps|机房|纯净度97.7%
+  - 美国21|402ms|643Mbps|机房|纯净度97.7%
+  - 美国22|245ms|634Mbps|机房|纯净度97.7%
+  - 美国23|170ms|619Mbps|机房|纯净度99.5%
+  - 美国24|153ms|590Mbps|机房|纯净度99.6%
+  - 美国25|509ms|582Mbps|机房|纯净度97.7%
+  - 美国26|840ms|567Mbps|机房|纯净度99.6%
+  - 美国27|443ms|559Mbps|机房|纯净度97.7%
+  - 美国28|147ms|557Mbps|机房|纯净度99.6%
+  - 美国29|449ms|527Mbps|机房|纯净度99.6%
+  - 美国30|338ms|525Mbps|机房|纯净度97.7%
+  - 美国31|152ms|510Mbps|机房|纯净度97.7%
+  - 美国32|477ms|466Mbps|机房|纯净度100.0%
+  - 美国33|789ms|461Mbps|机房|纯净度97.7%
+  - 美国34|808ms|440Mbps|机房|纯净度100.0%
+  - 美国35|534ms|426Mbps|未知|纯净度99.9%
+  - 美国36|308ms|418Mbps|机房|纯净度100.0%
+  - 美国37|738ms|413Mbps|机房|纯净度97.7%
+  - 美国38|212ms|358Mbps|机房|纯净度99.6%
+  - 美国39|296ms|334Mbps|机房|纯净度98.4%
+  - 美国40|350ms|332Mbps|机房|纯净度100.0%
+  - 美国41|283ms|305Mbps|机房|纯净度99.6%
+  - 美国42|91ms|275Mbps|机房|纯净度100.0%
+  - 美国43|370ms|238Mbps|未知|纯净度100.0%
+  - 美国44|127ms|227Mbps|机房|纯净度100.0%
+  - 美国45|250ms|186Mbps|机房|纯净度100.0%
+  - 美国46|412ms|123Mbps|机房|纯净度100.0%
+  - 美国47|277ms|96Mbps|机房|纯净度100.0%
+  - 美国48|349ms|81Mbps|未知|纯净度99.9%
+  - 美国49|179ms|73Mbps|未知|纯净度99.9%
+  - 美国50|468ms|67Mbps|机房|纯净度98.4%
+  - 美国51|380ms|55Mbps|未知|纯净度100.0%
 - name: 🏢 美国机房
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2047,25 +2753,52 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 美国01|157ms|659Mbps|机房|纯净度98.4%
-  - 美国02|719ms|594Mbps|机房|纯净度99.6%
-  - 美国03|88ms|521Mbps|机房|纯净度99.9%
-  - 美国04|140ms|521Mbps|机房|纯净度99.6%
-  - 美国06|251ms|425Mbps|机房|纯净度100.0%
-  - 美国07|189ms|425Mbps|机房|纯净度99.9%
-  - 美国08|160ms|422Mbps|机房|纯净度99.9%
-  - 美国09|121ms|404Mbps|机房|纯净度100.0%
-  - 美国10|428ms|401Mbps|机房|纯净度100.0%
-  - 美国11|177ms|387Mbps|机房|纯净度99.9%
-  - 美国12|224ms|376Mbps|机房|纯净度100.0%
-  - 美国13|117ms|357Mbps|机房|纯净度100.0%
-  - 美国14|221ms|306Mbps|机房|纯净度99.9%
-  - 美国15|250ms|289Mbps|机房|纯净度99.6%
-  - 美国16|211ms|283Mbps|机房|纯净度100.0%
-  - 美国18|986ms|249Mbps|机房|纯净度100.0%
-  - 美国19|133ms|220Mbps|机房|纯净度100.0%
-  - 美国20|222ms|213Mbps|机房|纯净度99.6%
-  - 美国22|301ms|50Mbps|机房|纯净度100.0%
+  - 美国01|175ms|1459Mbps|机房|纯净度100.0%
+  - 美国02|878ms|1259Mbps|机房|纯净度99.6%
+  - 美国03|496ms|1138Mbps|机房|纯净度97.7%
+  - 美国04|875ms|1126Mbps|机房|纯净度99.6%
+  - 美国05|725ms|1093Mbps|机房|纯净度97.7%
+  - 美国06|470ms|1055Mbps|机房|纯净度97.7%
+  - 美国07|166ms|894Mbps|机房|纯净度98.4%
+  - 美国08|245ms|822Mbps|机房|纯净度97.7%
+  - 美国09|1076ms|763Mbps|机房|纯净度97.7%
+  - 美国10|696ms|739Mbps|机房|纯净度97.7%
+  - 美国11|236ms|714Mbps|机房|纯净度98.4%
+  - 美国12|257ms|702Mbps|机房|纯净度99.2%
+  - 美国13|381ms|683Mbps|机房|纯净度97.7%
+  - 美国14|421ms|676Mbps|机房|纯净度99.6%
+  - 美国15|502ms|676Mbps|机房|纯净度99.6%
+  - 美国16|147ms|664Mbps|机房|纯净度97.7%
+  - 美国17|201ms|655Mbps|机房|纯净度99.9%
+  - 美国18|273ms|647Mbps|机房|纯净度99.9%
+  - 美国19|136ms|645Mbps|机房|纯净度97.7%
+  - 美国20|556ms|643Mbps|机房|纯净度97.7%
+  - 美国21|402ms|643Mbps|机房|纯净度97.7%
+  - 美国22|245ms|634Mbps|机房|纯净度97.7%
+  - 美国23|170ms|619Mbps|机房|纯净度99.5%
+  - 美国24|153ms|590Mbps|机房|纯净度99.6%
+  - 美国25|509ms|582Mbps|机房|纯净度97.7%
+  - 美国26|840ms|567Mbps|机房|纯净度99.6%
+  - 美国27|443ms|559Mbps|机房|纯净度97.7%
+  - 美国28|147ms|557Mbps|机房|纯净度99.6%
+  - 美国29|449ms|527Mbps|机房|纯净度99.6%
+  - 美国30|338ms|525Mbps|机房|纯净度97.7%
+  - 美国31|152ms|510Mbps|机房|纯净度97.7%
+  - 美国32|477ms|466Mbps|机房|纯净度100.0%
+  - 美国33|789ms|461Mbps|机房|纯净度97.7%
+  - 美国34|808ms|440Mbps|机房|纯净度100.0%
+  - 美国36|308ms|418Mbps|机房|纯净度100.0%
+  - 美国37|738ms|413Mbps|机房|纯净度97.7%
+  - 美国38|212ms|358Mbps|机房|纯净度99.6%
+  - 美国39|296ms|334Mbps|机房|纯净度98.4%
+  - 美国40|350ms|332Mbps|机房|纯净度100.0%
+  - 美国41|283ms|305Mbps|机房|纯净度99.6%
+  - 美国42|91ms|275Mbps|机房|纯净度100.0%
+  - 美国44|127ms|227Mbps|机房|纯净度100.0%
+  - 美国45|250ms|186Mbps|机房|纯净度100.0%
+  - 美国46|412ms|123Mbps|机房|纯净度100.0%
+  - 美国47|277ms|96Mbps|机房|纯净度100.0%
+  - 美国50|468ms|67Mbps|机房|纯净度98.4%
 - name: 🇯🇵 日本
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2075,13 +2808,14 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 日本01|557ms|24Mbps|机房|纯净度99.9%
-  - 日本02|590ms|23Mbps|机房|纯净度99.9%
-  - 日本03|601ms|22Mbps|机房|纯净度100.0%
-  - 日本04|647ms|20Mbps|机房|纯净度96.9%
-  - 日本05|676ms|18Mbps|机房|纯净度100.0%
-  - 日本06|652ms|17Mbps|机房|纯净度97.3%
-  - 日本07|554ms|4Mbps|机房|纯净度96.9%
+  - 日本01|663ms|33Mbps|机房|纯净度99.9%
+  - 日本02|539ms|33Mbps|机房|纯净度96.9%
+  - 日本03|624ms|28Mbps|机房|纯净度96.9%
+  - 日本04|1127ms|26Mbps|机房|纯净度98.8%
+  - 日本05|634ms|24Mbps|机房|纯净度97.3%
+  - 日本06|754ms|20Mbps|机房|纯净度99.9%
+  - 日本07|778ms|17Mbps|机房|纯净度99.9%
+  - 日本08|679ms|16Mbps|机房|纯净度99.7%
 - name: 🇰🇷 韩国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2091,8 +2825,7 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 韩国01|1335ms|15Mbps|机房|纯净度99.9%
-  - 韩国02|854ms|15Mbps|机房|纯净度99.9%
+  - 韩国01|602ms|9Mbps|机房|纯净度100.0%
 - name: 🇹🇷 土耳其
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2113,20 +2846,13 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 荷兰01|370ms|514Mbps|机房|纯净度99.5%
-  - 德国01|322ms|476Mbps|机房|纯净度99.7%
-  - 德国02|381ms|468Mbps|机房|纯净度100.0%
-  - 德国03|386ms|404Mbps|未知|纯净度100.0%
-  - 荷兰02|372ms|325Mbps|机房|纯净度96.9%
-  - 荷兰03|273ms|299Mbps|机房|纯净度100.0%
-  - 荷兰04|383ms|240Mbps|机房|纯净度99.7%
-  - 芬兰01|369ms|198Mbps|机房|纯净度100.0%
-  - 荷兰05|238ms|191Mbps|机房|纯净度100.0%
-  - 荷兰06|292ms|174Mbps|机房|纯净度99.2%
-  - 法国01|379ms|155Mbps|机房|纯净度99.6%
-  - 荷兰07|368ms|112Mbps|机房|纯净度99.6%
-  - 法国02|458ms|107Mbps|机房|纯净度99.9%
-  - 荷兰08|370ms|97Mbps|机房|纯净度99.6%
+  - 德国01|670ms|476Mbps|未知|纯净度100.0%
+  - 荷兰01|664ms|469Mbps|机房|纯净度99.4%
+  - 德国02|1055ms|458Mbps|机房|纯净度100.0%
+  - 德国03|370ms|450Mbps|未知|纯净度100.0%
+  - 德国04|673ms|441Mbps|未知|纯净度100.0%
+  - 德国05|704ms|423Mbps|未知|纯净度100.0%
+  - 英国01|618ms|88Mbps|机房|纯净度99.9%
 - name: 🌐 全部节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2136,59 +2862,99 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 加拿大01|114ms|858Mbps|机房|纯净度100.0%
-  - 美国01|157ms|659Mbps|机房|纯净度98.4%
-  - 美国02|719ms|594Mbps|机房|纯净度99.6%
-  - 美国03|88ms|521Mbps|机房|纯净度99.9%
-  - 美国04|140ms|521Mbps|机房|纯净度99.6%
-  - 美国05|202ms|521Mbps|未知|纯净度99.9%
-  - 荷兰01|370ms|514Mbps|机房|纯净度99.5%
-  - 加拿大02|620ms|481Mbps|机房|纯净度94.9%
-  - 加拿大03|329ms|479Mbps|机房|纯净度99.4%
-  - 德国01|322ms|476Mbps|机房|纯净度99.7%
-  - 德国02|381ms|468Mbps|机房|纯净度100.0%
-  - 美国06|251ms|425Mbps|机房|纯净度100.0%
-  - 美国07|189ms|425Mbps|机房|纯净度99.9%
-  - 美国08|160ms|422Mbps|机房|纯净度99.9%
-  - 美国09|121ms|404Mbps|机房|纯净度100.0%
-  - 德国03|386ms|404Mbps|未知|纯净度100.0%
-  - 美国10|428ms|401Mbps|机房|纯净度100.0%
-  - 美国11|177ms|387Mbps|机房|纯净度99.9%
-  - 美国12|224ms|376Mbps|机房|纯净度100.0%
-  - 美国13|117ms|357Mbps|机房|纯净度100.0%
-  - MX01|559ms|345Mbps|机房|纯净度100.0%
-  - 荷兰02|372ms|325Mbps|机房|纯净度96.9%
-  - 加拿大04|120ms|314Mbps|机房|纯净度98.4%
-  - 美国14|221ms|306Mbps|机房|纯净度99.9%
-  - 荷兰03|273ms|299Mbps|机房|纯净度100.0%
-  - 加拿大05|350ms|295Mbps|机房|纯净度100.0%
-  - 美国15|250ms|289Mbps|机房|纯净度99.6%
-  - 美国16|211ms|283Mbps|机房|纯净度100.0%
-  - MX02|456ms|279Mbps|机房|纯净度100.0%
-  - 美国17|173ms|251Mbps|未知|纯净度100.0%
-  - 美国18|986ms|249Mbps|机房|纯净度100.0%
-  - 荷兰04|383ms|240Mbps|机房|纯净度99.7%
-  - 加拿大06|158ms|226Mbps|机房|纯净度99.0%
-  - 美国19|133ms|220Mbps|机房|纯净度100.0%
-  - 美国20|222ms|213Mbps|机房|纯净度99.6%
-  - 美国21|140ms|206Mbps|未知|纯净度99.9%
-  - 芬兰01|369ms|198Mbps|机房|纯净度100.0%
-  - 荷兰05|238ms|191Mbps|机房|纯净度100.0%
-  - 荷兰06|292ms|174Mbps|机房|纯净度99.2%
-  - 法国01|379ms|155Mbps|机房|纯净度99.6%
-  - 加拿大07|113ms|137Mbps|机房|纯净度99.4%
-  - 荷兰07|368ms|112Mbps|机房|纯净度99.6%
-  - 法国02|458ms|107Mbps|机房|纯净度99.9%
-  - 荷兰08|370ms|97Mbps|机房|纯净度99.6%
-  - 美国22|301ms|50Mbps|机房|纯净度100.0%
-  - 日本01|557ms|24Mbps|机房|纯净度99.9%
-  - 日本02|590ms|23Mbps|机房|纯净度99.9%
-  - 日本03|601ms|22Mbps|机房|纯净度100.0%
-  - 日本04|647ms|20Mbps|机房|纯净度96.9%
-  - 日本05|676ms|18Mbps|机房|纯净度100.0%
-  - 日本06|652ms|17Mbps|机房|纯净度97.3%
-  - 韩国01|1335ms|15Mbps|机房|纯净度99.9%
-  - 韩国02|854ms|15Mbps|机房|纯净度99.9%
-  - 日本07|554ms|4Mbps|机房|纯净度96.9%
+  - 美国01|175ms|1459Mbps|机房|纯净度100.0%
+  - 美国02|878ms|1259Mbps|机房|纯净度99.6%
+  - 加拿大01|775ms|1202Mbps|机房|纯净度94.9%
+  - 美国03|496ms|1138Mbps|机房|纯净度97.7%
+  - 美国04|875ms|1126Mbps|机房|纯净度99.6%
+  - 美国05|725ms|1093Mbps|机房|纯净度97.7%
+  - 美国06|470ms|1055Mbps|机房|纯净度97.7%
+  - 美国07|166ms|894Mbps|机房|纯净度98.4%
+  - 加拿大02|499ms|860Mbps|机房|纯净度94.9%
+  - 美国08|245ms|822Mbps|机房|纯净度97.7%
+  - 加拿大03|1117ms|795Mbps|机房|纯净度94.9%
+  - 美国09|1076ms|763Mbps|机房|纯净度97.7%
+  - 加拿大04|833ms|744Mbps|机房|纯净度94.9%
+  - 美国10|696ms|739Mbps|机房|纯净度97.7%
+  - 加拿大05|509ms|718Mbps|机房|纯净度94.9%
+  - 美国11|236ms|714Mbps|机房|纯净度98.4%
+  - 加拿大06|678ms|708Mbps|机房|纯净度94.9%
+  - 美国12|257ms|702Mbps|机房|纯净度99.2%
+  - 加拿大07|586ms|699Mbps|机房|纯净度94.9%
+  - 美国13|381ms|683Mbps|机房|纯净度97.7%
+  - 美国14|421ms|676Mbps|机房|纯净度99.6%
+  - 美国15|502ms|676Mbps|机房|纯净度99.6%
+  - 加拿大08|754ms|665Mbps|机房|纯净度94.9%
+  - 美国16|147ms|664Mbps|机房|纯净度97.7%
+  - 加拿大09|552ms|659Mbps|机房|纯净度94.9%
+  - 美国17|201ms|655Mbps|机房|纯净度99.9%
+  - 美国18|273ms|647Mbps|机房|纯净度99.9%
+  - 美国19|136ms|645Mbps|机房|纯净度97.7%
+  - 美国20|556ms|643Mbps|机房|纯净度97.7%
+  - 美国21|402ms|643Mbps|机房|纯净度97.7%
+  - 美国22|245ms|634Mbps|机房|纯净度97.7%
+  - 美国23|170ms|619Mbps|机房|纯净度99.5%
+  - 加拿大10|150ms|608Mbps|机房|纯净度94.9%
+  - 加拿大11|156ms|607Mbps|机房|纯净度94.9%
+  - 加拿大12|531ms|606Mbps|机房|纯净度94.9%
+  - 美国24|153ms|590Mbps|机房|纯净度99.6%
+  - 美国25|509ms|582Mbps|机房|纯净度97.7%
+  - 加拿大13|1011ms|581Mbps|机房|纯净度94.9%
+  - 美国26|840ms|567Mbps|机房|纯净度99.6%
+  - 美国27|443ms|559Mbps|机房|纯净度97.7%
+  - 美国28|147ms|557Mbps|机房|纯净度99.6%
+  - 加拿大14|693ms|539Mbps|机房|纯净度94.9%
+  - 美国29|449ms|527Mbps|机房|纯净度99.6%
+  - 加拿大15|941ms|527Mbps|机房|纯净度94.9%
+  - 美国30|338ms|525Mbps|机房|纯净度97.7%
+  - 美国31|152ms|510Mbps|机房|纯净度97.7%
+  - 加拿大16|1022ms|506Mbps|机房|纯净度94.9%
+  - 德国01|670ms|476Mbps|未知|纯净度100.0%
+  - 荷兰01|664ms|469Mbps|机房|纯净度99.4%
+  - 加拿大17|140ms|467Mbps|机房|纯净度98.4%
+  - 美国32|477ms|466Mbps|机房|纯净度100.0%
+  - 美国33|789ms|461Mbps|机房|纯净度97.7%
+  - 德国02|1055ms|458Mbps|机房|纯净度100.0%
+  - 德国03|370ms|450Mbps|未知|纯净度100.0%
+  - 德国04|673ms|441Mbps|未知|纯净度100.0%
+  - 美国34|808ms|440Mbps|机房|纯净度100.0%
+  - 加拿大18|136ms|437Mbps|机房|纯净度100.0%
+  - 美国35|534ms|426Mbps|未知|纯净度99.9%
+  - 德国05|704ms|423Mbps|未知|纯净度100.0%
+  - 美国36|308ms|418Mbps|机房|纯净度100.0%
+  - 美国37|738ms|413Mbps|机房|纯净度97.7%
+  - 加拿大19|789ms|383Mbps|机房|纯净度94.9%
+  - 美国38|212ms|358Mbps|机房|纯净度99.6%
+  - 加拿大20|224ms|340Mbps|机房|纯净度98.5%
+  - 美国39|296ms|334Mbps|机房|纯净度98.4%
+  - 美国40|350ms|332Mbps|机房|纯净度100.0%
+  - 美国41|283ms|305Mbps|机房|纯净度99.6%
+  - 加拿大21|681ms|291Mbps|机房|纯净度99.4%
+  - 加拿大22|146ms|288Mbps|机房|纯净度94.9%
+  - MX01|431ms|279Mbps|机房|纯净度100.0%
+  - 美国42|91ms|275Mbps|机房|纯净度100.0%
+  - 加拿大23|776ms|271Mbps|机房|纯净度94.9%
+  - MX02|553ms|271Mbps|机房|纯净度100.0%
+  - 美国43|370ms|238Mbps|未知|纯净度100.0%
+  - 美国44|127ms|227Mbps|机房|纯净度100.0%
+  - 加拿大24|352ms|226Mbps|机房|纯净度100.0%
+  - 美国45|250ms|186Mbps|机房|纯净度100.0%
+  - 美国46|412ms|123Mbps|机房|纯净度100.0%
+  - 美国47|277ms|96Mbps|机房|纯净度100.0%
+  - 加拿大25|660ms|91Mbps|机房|纯净度94.9%
+  - 英国01|618ms|88Mbps|机房|纯净度99.9%
+  - 美国48|349ms|81Mbps|未知|纯净度99.9%
+  - 美国49|179ms|73Mbps|未知|纯净度99.9%
+  - 美国50|468ms|67Mbps|机房|纯净度98.4%
+  - 美国51|380ms|55Mbps|未知|纯净度100.0%
+  - 日本01|663ms|33Mbps|机房|纯净度99.9%
+  - 日本02|539ms|33Mbps|机房|纯净度96.9%
+  - 日本03|624ms|28Mbps|机房|纯净度96.9%
+  - 日本04|1127ms|26Mbps|机房|纯净度98.8%
+  - 日本05|634ms|24Mbps|机房|纯净度97.3%
+  - 日本06|754ms|20Mbps|机房|纯净度99.9%
+  - 日本07|778ms|17Mbps|机房|纯净度99.9%
+  - 日本08|679ms|16Mbps|机房|纯净度99.7%
+  - 韩国01|602ms|9Mbps|机房|纯净度100.0%
   - 土耳其01|ProxyIP|201.50.115.20|CF站点出口|纯净度未知
   - 土耳其02|ProxyIP|84.51.54.101:2053|CF站点出口|纯净度未知
