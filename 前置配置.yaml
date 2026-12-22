@@ -1,4 +1,4 @@
-# 前置配置；2026-12-22T18:41:27+08:00；19 个
+# 前置配置；2026-12-23T05:28:08+08:00；67 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -552,6 +552,29 @@ sniffer:
   - Mijia Cloud
   - +.push.apple.com
 proxies:
+- client-fingerprint: chrome
+  password: 2902c46c8493
+  port: 443
+  server: 56481.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+  name: 🛫 01|58ms|13Mbps
+- server: inch.crossnet.ir
+  port: 443
+  type: vless
+  uuid: 0c611872-b684-00a2-98b7-19ac69585e77
+  udp: true
+  tls: true
+  servername: djweh9i8ltdsj.cloudfront.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /login
+    headers:
+      Host: djweh9i8ltdsj.cloudfront.net
+  name: 🛫 02|89ms|28Mbps
 - server: dh4vwwgmsx80v.cloudfront.net
   port: 443
   type: vless
@@ -565,24 +588,91 @@ proxies:
     path: /Cpanel/logs/api/key65456454564
     headers:
       Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 01|89ms|34Mbps
+  name: 🛫 03|91ms|35Mbps
+- client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  name: 🛫 04|92ms|?Mbps
+- server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+  udp: true
+  name: 🛫 05|111ms|13Mbps
+- type: anytls
+  server: noded14.gykisjdcth.top
+  port: 10022
+  password: c04f2d81-255f-454f-a27e-d5e671b9a807
+  udp: true
+  sni: noded14.gykisjdcth.top
+  name: 🛫 06|188ms|43Mbps
 - network: ws
   port: 80
   server: aisplay.ais.co.th
-  sub_tag: A004-260618
+  servername: aisplay.ais.co.th
+  tls: false
   type: vless
-  udp: true
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   ws-opts:
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /yay
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+  name: 🛫 07|211ms|12Mbps
+- client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
   xudp: true
   packet-encoding: xudp
-  servername: aisplay.ais.co.th
-  name: 🛫 02|216ms|13Mbps
+  servername: es1.efv.me
+  name: 🛫 08|256ms|37Mbps
+- server: leviko-de3481.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+  name: 🛫 09|263ms|?Mbps
+- type: http
+  server: 154.26.138.157
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 10|116ms|13Mbps
+- password: 'null'
+  port: 443
+  server: 185.140.209.235
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  name: 🛫 11|157ms|6Mbps
 - alterId: 0
   cipher: auto
   port: 1270
@@ -593,7 +683,46 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 03|158ms|19Mbps
+  name: 🛫 12|159ms|18Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 185.122.130.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 13|185ms|62Mbps
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.9
+  type: ss
+  udp: true
+  name: 🛫 14|189ms|50Mbps
+- server: 104.17.70.206
+  port: 8443
+  type: vless
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: '360'
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+  name: 🛫 15|194ms|1Mbps
+- port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 16|198ms|89Mbps
 - server: 188.114.98.0
   port: 443
   type: vless
@@ -607,14 +736,169 @@ proxies:
     path: /
     host: usa.fortunate.de5.net
     mode: packet-up
-  name: 🛫 04|186ms|9Mbps
+  name: 🛫 17|199ms|46Mbps
+- password: None
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+  name: 🛫 18|199ms|23Mbps
+- type: socks5
+  server: 23.230.200.136
+  port: 62000
+  username: uqywawrz
+  password: tta09q3b
+  name: 🛫 19|201ms|9Mbps
 - port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🛫 05|187ms|138Mbps
-- server: 176.116.34.6
+  name: 🛫 20|206ms|59Mbps
+- server: 188.191.111.59
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🛫 21|214ms|27Mbps
+- password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.51
+  sub_tag: R002-260618
+  type: socks5
+  username: KUs4xRXd
+  udp: true
+  name: 🛫 22|221ms|12Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 173.232.182.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 23|223ms|108Mbps
+- server: 195.123.227.30
+  port: 4443
+  type: vless
+  uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.chatgpt.com
+  reality-opts:
+    public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
+    short-id: c12684306c7cd4ec
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 24|224ms|19Mbps
+- type: http
+  server: 3.224.225.34
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 25|228ms|53Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 176.126.194.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 26|230ms|47Mbps
+- password: KzL82W3E
+  port: 62000
+  server: 198.87.102.86
+  type: socks5
+  username: Q7rN4d2S
+  name: 🛫 27|234ms|10Mbps
+- server: 178.93.212.178
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  network: tcp
+  name: 🛫 28|235ms|74Mbps
+- server: 151.242.20.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+  name: 🛫 29|235ms|43Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 40.27.216.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 30|236ms|60Mbps
+- server: 151.242.31.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+  name: 🛫 31|242ms|33Mbps
+- password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+  name: 🛫 32|242ms|19Mbps
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.108
+  type: ss
+  name: 🛫 33|243ms|24Mbps
+- password: KsIJdV2U
+  port: 42000
+  server: 87.81.71.89
+  sub_tag: R002-260618
+  type: socks5
+  username: user9353
+  udp: true
+  name: 🛫 34|243ms|12Mbps
+- password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.30
+  type: socks5
+  username: route164JIa2CBPxfy
+  name: 🛫 35|243ms|11Mbps
+- server: 151.242.20.24
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -624,78 +908,41 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-  name: 🛫 06|193ms|72Mbps
-- port: 443
-  server: 172.64.69.89
+  name: 🛫 36|244ms|35Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 178.93.212.206
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: vmess
   udp: true
-  name: 🛫 07|195ms|104Mbps
-- server: 160.21.150.180
-  port: 2083
-  type: vless
-  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 37|247ms|70Mbps
+- server: 64.204.147.42
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-26a089e89452
-  name: 🛫 08|209ms|7Mbps
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  name: 🛫 38|247ms|19Mbps
+- password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  type: socks5
+  username: UBXich0K
+  name: 🛫 39|248ms|51Mbps
 - type: http
-  server: 3.224.225.34
+  server: 154.26.138.249
   port: 443
   tls: true
   skip-cert-verify: true
-  name: 🛫 09|230ms|37Mbps
-- password: KsPAxZGn
-  port: 42000
-  server: 94.194.166.52
-  skip-cert-verify: true
-  sub_tag: B007-260618
-  type: socks5
-  username: userLRgK
-  udp: true
-  name: 🛫 10|238ms|20Mbps
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 185.230.230.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 11|243ms|94Mbps
-- password: DJy1T0dt
-  port: 42000
-  server: 144.225.47.161
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: Tek2x6av
-  udp: true
-  name: 🛫 12|246ms|8Mbps
-- password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.106
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: DJy1T0dt
-  udp: true
-  name: 🛫 13|251ms|10Mbps
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 151.247.78.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 14|262ms|28Mbps
+  name: 🛫 40|248ms|5Mbps
 - alterId: 0
   cipher: auto
   port: 1270
@@ -705,28 +952,16 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 15|276ms|21Mbps
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 64.204.147.42
-  servername: xmfhlpy.com
+  name: 🛫 41|249ms|34Mbps
+- port: 443
+  server: 154.26.138.253
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 16|278ms|28Mbps
-- alterId: 0
-  cipher: auto
-  port: 1270
-  server: 82.110.60.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 17|282ms|20Mbps
-- server: 170.62.194.103
+  type: http
+  udp: true
+  name: 🛫 42|249ms|11Mbps
+- server: 170.62.194.104
   port: 443
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
@@ -739,22 +974,213 @@ proxies:
     short-id: eb3f70d5c2adb308
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 18|360ms|1Mbps
-- alpn:
-  - h2
-  client-fingerprint: ios
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 3e99d50d5740985d
-  network: grpc
+  name: 🛫 43|250ms|21Mbps
+- server: 170.62.194.103
   port: 443
-  server: 189.74.114.126
-  servername: portal.noordeno.space
-  tls: true
   type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 44|251ms|9Mbps
+- server: 160.21.150.180
+  port: 2083
+  type: vless
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
   udp: true
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  name: 🛫 19|377ms|34Mbps
+  tls: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-26a089e89452
+  name: 🛫 45|251ms|7Mbps
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 151.242.20.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 46|253ms|51Mbps
+- password: None
+  port: 443
+  server: 185.219.159.16
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+  name: 🛫 47|253ms|20Mbps
+- type: http
+  server: 154.26.138.236
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 48|253ms|13Mbps
+- password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: y2stTQnf
+  udp: true
+  name: 🛫 49|253ms|11Mbps
+- server: 178.93.212.153
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🛫 50|257ms|81Mbps
+- password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+  name: 🛫 51|257ms|18Mbps
+- password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
+  sub_tag: R002-260618
+  type: socks5
+  username: ks878449260d
+  udp: true
+  name: 🛫 52|260ms|12Mbps
+- server: 202.50.253.38
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🛫 53|263ms|25Mbps
+- type: socks5
+  server: 87.83.236.228
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  name: 🛫 54|263ms|8Mbps
+- type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 55|267ms|22Mbps
+- server: 64.204.147.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 56|269ms|26Mbps
+- server: 170.62.194.102
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 57|270ms|?Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 82.47.142.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 58|273ms|29Mbps
+- type: socks5
+  server: 103.14.164.202
+  port: 42000
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  name: 🛫 59|282ms|10Mbps
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 206.189.118.214
+  sni: cebd76d6.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+  name: 🛫 60|285ms|25Mbps
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+  name: 🛫 61|287ms|22Mbps
+- password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+  name: 🛫 62|289ms|15Mbps
+- password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+  name: 🛫 63|300ms|16Mbps
+- password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+  name: 🛫 64|309ms|17Mbps
+- type: http
+  server: 188.214.107.108
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 65|347ms|21Mbps
+- password: zku3Z7LD
+  port: 42000
+  server: 151.246.90.253
+  sub_tag: R002-260618
+  type: socks5
+  username: q0LB0jjF
+  udp: true
+  name: 🛫 66|354ms|12Mbps
+- type: http
+  server: 176.94.74.21
+  port: 443
+  tls: true
+  sni: 176.94.74.21
+  skip-cert-verify: true
+  name: 🛫 67|368ms|8Mbps
 proxy-groups:
 - name: 🚀 全局选择
   type: select
@@ -770,22 +1196,70 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|89ms|34Mbps
-  - 🛫 02|216ms|13Mbps
-  - 🛫 03|158ms|19Mbps
-  - 🛫 04|186ms|9Mbps
-  - 🛫 05|187ms|138Mbps
-  - 🛫 06|193ms|72Mbps
-  - 🛫 07|195ms|104Mbps
-  - 🛫 08|209ms|7Mbps
-  - 🛫 09|230ms|37Mbps
-  - 🛫 10|238ms|20Mbps
-  - 🛫 11|243ms|94Mbps
-  - 🛫 12|246ms|8Mbps
-  - 🛫 13|251ms|10Mbps
-  - 🛫 14|262ms|28Mbps
-  - 🛫 15|276ms|21Mbps
-  - 🛫 16|278ms|28Mbps
-  - 🛫 17|282ms|20Mbps
-  - 🛫 18|360ms|1Mbps
-  - 🛫 19|377ms|34Mbps
+  - 🛫 01|58ms|13Mbps
+  - 🛫 02|89ms|28Mbps
+  - 🛫 03|91ms|35Mbps
+  - 🛫 04|92ms|?Mbps
+  - 🛫 05|111ms|13Mbps
+  - 🛫 06|188ms|43Mbps
+  - 🛫 07|211ms|12Mbps
+  - 🛫 08|256ms|37Mbps
+  - 🛫 09|263ms|?Mbps
+  - 🛫 10|116ms|13Mbps
+  - 🛫 11|157ms|6Mbps
+  - 🛫 12|159ms|18Mbps
+  - 🛫 13|185ms|62Mbps
+  - 🛫 14|189ms|50Mbps
+  - 🛫 15|194ms|1Mbps
+  - 🛫 16|198ms|89Mbps
+  - 🛫 17|199ms|46Mbps
+  - 🛫 18|199ms|23Mbps
+  - 🛫 19|201ms|9Mbps
+  - 🛫 20|206ms|59Mbps
+  - 🛫 21|214ms|27Mbps
+  - 🛫 22|221ms|12Mbps
+  - 🛫 23|223ms|108Mbps
+  - 🛫 24|224ms|19Mbps
+  - 🛫 25|228ms|53Mbps
+  - 🛫 26|230ms|47Mbps
+  - 🛫 27|234ms|10Mbps
+  - 🛫 28|235ms|74Mbps
+  - 🛫 29|235ms|43Mbps
+  - 🛫 30|236ms|60Mbps
+  - 🛫 31|242ms|33Mbps
+  - 🛫 32|242ms|19Mbps
+  - 🛫 33|243ms|24Mbps
+  - 🛫 34|243ms|12Mbps
+  - 🛫 35|243ms|11Mbps
+  - 🛫 36|244ms|35Mbps
+  - 🛫 37|247ms|70Mbps
+  - 🛫 38|247ms|19Mbps
+  - 🛫 39|248ms|51Mbps
+  - 🛫 40|248ms|5Mbps
+  - 🛫 41|249ms|34Mbps
+  - 🛫 42|249ms|11Mbps
+  - 🛫 43|250ms|21Mbps
+  - 🛫 44|251ms|9Mbps
+  - 🛫 45|251ms|7Mbps
+  - 🛫 46|253ms|51Mbps
+  - 🛫 47|253ms|20Mbps
+  - 🛫 48|253ms|13Mbps
+  - 🛫 49|253ms|11Mbps
+  - 🛫 50|257ms|81Mbps
+  - 🛫 51|257ms|18Mbps
+  - 🛫 52|260ms|12Mbps
+  - 🛫 53|263ms|25Mbps
+  - 🛫 54|263ms|8Mbps
+  - 🛫 55|267ms|22Mbps
+  - 🛫 56|269ms|26Mbps
+  - 🛫 57|270ms|?Mbps
+  - 🛫 58|273ms|29Mbps
+  - 🛫 59|282ms|10Mbps
+  - 🛫 60|285ms|25Mbps
+  - 🛫 61|287ms|22Mbps
+  - 🛫 62|289ms|15Mbps
+  - 🛫 63|300ms|16Mbps
+  - 🛫 64|309ms|17Mbps
+  - 🛫 65|347ms|21Mbps
+  - 🛫 66|354ms|12Mbps
+  - 🛫 67|368ms|8Mbps
