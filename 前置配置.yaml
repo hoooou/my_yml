@@ -1,4 +1,4 @@
-# 前置配置；2026-12-24T18:45:32+08:00；65 个
+# 前置配置；2026-12-25T10:08:59+08:00；127 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -552,184 +552,327 @@ sniffer:
   - Mijia Cloud
   - +.push.apple.com
 proxies:
-- server: dh4vwwgmsx80v.cloudfront.net
+- server: www.musinsa.com
   port: 443
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/logs/api/key65456454564
+    path: /
     headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 01|87ms|31Mbps
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 01|59ms|14Mbps
+- password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  name: 🛫 02|100ms|13Mbps
 - client-fingerprint: chrome
-  password: 2902c46c8493
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+  name: 🛫 03|115ms|10Mbps
+- type: anytls
+  server: a54ge.df6h451rh.xin
   port: 443
-  server: ibsdsf.df6h451rh.xin
+  password: 0324fbc29561
+  udp: true
   skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  name: 🛫 02|136ms|15Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: de1.relaysurf.icu
-  servername: de1.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: de1.relaysurf.icu
-    mode: packet-up
-    path: /connect
-  name: 🛫 03|167ms|27Mbps
-- server: ee3.relayhub.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  udp: true
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: ee3.relayhub.icu
-    mode: packet-up
-  name: 🛫 04|180ms|23Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: de3.relaysurf.icu
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: de3.relaysurf.icu
-    mode: packet-up
-    path: /connect
-  name: 🛫 05|181ms|32Mbps
-- server: openai.com
+  name: 🛫 04|116ms|2Mbps
+- client-fingerprint: chrome
+  network: ws
   port: 443
-  type: vmess
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  cipher: aes-128-gcm
-  udp: true
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
   tls: true
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 05|196ms|19Mbps
+- server: bestcf.030101.xyz
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /
     headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-  name: 🛫 06|207ms|?Mbps
-- server: 2cdc04635bd73d472cdc04635bd73d472cdc04635bd73d47.poeq.ir
-  port: 8080
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 06|198ms|20Mbps
+- server: www.pcmag.com
+  port: 443
   type: vless
-  uuid: f22caf15-29f0-48d6-8e2e-f46bec47f682
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 07|198ms|3Mbps
+- server: www.hltv.org
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
-  servername: aparat.com
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 08|203ms|57Mbps
+- server: news.zoom.us
+  port: 2096
+  type: vless
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  servername: specialforces.asia
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: specialforces.asia
+  name: 🛫 09|203ms|4Mbps
+- server: www.wto.org
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 10|205ms|86Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: quasarzone.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 11|206ms|35Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 12|208ms|15Mbps
+- server: www.fiverr.com
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 13|211ms|31Mbps
+- network: ws
+  port: 443
+  server: xx.jimobenpao.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  name: 🛫 14|211ms|7Mbps
+- network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+  name: 🛫 15|216ms|12Mbps
+- server: b4a5cag.al1.safetunn.shop
+  port: 443
+  type: vless
+  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
+  udp: true
+  tls: true
+  servername: b4a5cag.al1.safetunn.shop
   reality-opts:
-    public-key: ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA
-    short-id: 4cc7250e6e133f94
+    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
+    short-id: f1b47d22af96fe55
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 03fb56bb7dc2
+  name: 🛫 16|230ms|41Mbps
+- server: ip5.934618.xyz
+  port: 45550
+  type: anytls
+  password: dongtaiwang.com
+  udp: true
+  sni: ip5.934618.xyz
+  skip-cert-verify: true
+  name: 🛫 17|230ms|29Mbps
+- server: prsv.space.done.s-keno.ru
+  port: 443
+  type: vless
+  uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: prsv.space.done.s-keno.ru
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 18|237ms|29Mbps
+- server: cu.877774.xyz
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 19|238ms|18Mbps
+- server: 5852aax.pl7.fernpath.top
+  port: 443
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+  name: 🛫 20|242ms|30Mbps
+- server: r8.pythonmakemigreat.wiki
+  port: 443
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
   client-fingerprint: edge
   network: xhttp
   xhttp-opts:
-    path: /b4920d9c064cfe38c0021723
-    host: aparat.com
-    mode: auto
-  name: 🛫 07|218ms|3Mbps
-- server: pl1.relayhub.icu
-  port: 8443
+    path: /
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  name: 🛫 21|242ms|15Mbps
+- server: de-tube-03.wl-hub.stre4m.net
+  port: 443
   type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
   udp: true
   tls: true
-  servername: pl1.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: pl1.relayhub.icu
-    mode: packet-up
-  name: 🛫 08|235ms|26Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: pl2.relaysurf.icu
-  servername: pl2.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: pl2.relaysurf.icu
-    mode: packet-up
-    path: /connect
-  name: 🛫 09|237ms|15Mbps
-- server: ee1.relayhub.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  udp: true
-  tls: true
-  servername: ee1.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: ee1.relayhub.icu
-    mode: packet-up
-  name: 🛫 10|246ms|28Mbps
-- server: aisplay.ais.co.th
-  port: 80
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  servername: aisplay.ais.co.th
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-  name: 🛫 11|248ms|3Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: fi2.relayhub.icu
-  servername: fi2.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: fi2.relayhub.icu
-    mode: packet-up
-    path: /connect
-  name: 🛫 12|263ms|30Mbps
+  flow: xtls-rprx-vision
+  servername: mother-earth.fyi
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 22|257ms|19Mbps
+- server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
+  port: 41000
+  type: mieru
+  password: f90461e2-72e5-475c-8271-0b87d98697ae
+  username: f90461e2-72e5-475c-8271-0b87d98697ae
+  multiplexing: MULTIPLEXING_LOW
+  transport: TCP
+  name: 🛫 23|258ms|16Mbps
+- server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
+  port: 41027
+  type: mieru
+  password: f90461e2-72e5-475c-8271-0b87d98697ae
+  username: f90461e2-72e5-475c-8271-0b87d98697ae
+  multiplexing: MULTIPLEXING_LOW
+  transport: TCP
+  name: 🛫 24|265ms|16Mbps
+- server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
+  port: 41018
+  type: mieru
+  password: f90461e2-72e5-475c-8271-0b87d98697ae
+  username: f90461e2-72e5-475c-8271-0b87d98697ae
+  multiplexing: MULTIPLEXING_LOW
+  transport: TCP
+  name: 🛫 25|268ms|13Mbps
 - server: us1.relaysurf.icu
   port: 8443
   type: vless
@@ -743,182 +886,368 @@ proxies:
     path: /connect
     host: us1.relaysurf.icu
     mode: packet-up
-  name: 🛫 13|280ms|56Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: fi1.relaysurf.icu
-  servername: fi1.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    host: fi1.relaysurf.icu
-    mode: packet-up
-    path: /connect
-  name: 🛫 14|288ms|28Mbps
-- server: ee2.relaysurf.icu
+  name: 🛫 26|271ms|63Mbps
+- server: fi2.relayhub.icu
   port: 8443
   type: vless
   uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
   udp: true
   tls: true
-  servername: ee2.relaysurf.icu
+  servername: fi2.relayhub.icu
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /connect
-    host: ee2.relaysurf.icu
+    host: fi2.relayhub.icu
     mode: packet-up
-  name: 🛫 15|293ms|20Mbps
-- server: 5852aax.pl7.fernpath.top
-  port: 443
-  type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-  name: 🛫 16|343ms|27Mbps
-- server: b668cag.nl26.kettlemoor.icu
-  port: 443
-  type: vless
-  uuid: db454a20-48b6-4003-8d7a-9990507a23ec
-  udp: true
-  tls: true
-  servername: b668cag.nl26.kettlemoor.icu
-  reality-opts:
-    public-key: 8H28co0SYxzVaS-mCGXF0MsNUWktak0b3LV5E9XsmD8
-    short-id: 171b9d812e93e16a
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 9b0e0f920da9
-  name: 🛫 17|355ms|19Mbps
-- server: nl2.relaysurf.icu
+  name: 🛫 27|274ms|24Mbps
+- server: api-mcp-pol.kaneki.cfd
   port: 8443
   type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  udp: true
-  tls: true
-  servername: nl2.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: nl2.relaysurf.icu
-    mode: packet-up
-  name: 🛫 18|395ms|27Mbps
-- server: 56c361x.fi12.velloran.shop
-  port: 443
-  type: vless
-  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
-  udp: true
-  tls: true
-  servername: 56c361x.fi12.velloran.shop
-  reality-opts:
-    public-key: pA20tKqqFLbsyjUanxZhk_bjyStVGl8QMuf76lcmolg
-    short-id: e258ba96b1ccf8cf
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /4acca3c7aa92
-    host: 56c361x.fi12.velloran.shop
-    mode: auto
-  name: 🛫 19|453ms|6Mbps
-- type: http
-  server: 154.26.138.157
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 20|115ms|10Mbps
-- type: socks5
-  server: 202.155.99.119
-  port: 62000
-  username: gebHTLF6
-  password: APJ7RmY9
-  name: 🛫 21|126ms|15Mbps
-- server: 57.131.151.126
-  port: 4443
-  type: vmess
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-  name: 🛫 22|145ms|32Mbps
-- server: 93.115.24.245
-  port: 443
-  type: vless
-  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: lt.caminoso.com
-  reality-opts:
-    public-key: jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE
-    short-id: ''
+  servername: api-mcp-pol.kaneki.cfd
   client-fingerprint: firefox
   network: tcp
-  name: 🛫 23|158ms|15Mbps
-- server: 108.138.245.49
-  port: 443
+  name: 🛫 28|439ms|24Mbps
+- server: kx7.pythonmakemigreat.wiki
+  port: 8443
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  client-fingerprint: '360'
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  name: 🛫 29|468ms|13Mbps
+- server: www.price.com.hk
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/logs/api/key65456454564
+    path: /
     headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 24|169ms|20Mbps
-- server: 150.40.126.63
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 30|1081ms|16Mbps
+- server: 172.67.74.177
   port: 443
   type: vless
-  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 31|44ms|19Mbps
+- server: 162.159.152.81
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 32|45ms|18Mbps
+- port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🛫 33|102ms|17Mbps
+- server: 103.27.157.226
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: de3.relaysurf.icu
+    mode: packet-up
+  name: 🛫 34|145ms|31Mbps
+- server: 54.195.132.67
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
+  udp: true
+  name: 🛫 35|150ms|23Mbps
+- server: 3.69.231.117
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🛫 36|151ms|22Mbps
+- type: ss
+  server: 3.127.220.86
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🛫 37|152ms|26Mbps
+- server: 132.243.65.220
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: ee3.relayhub.icu
+    mode: packet-up
+  name: 🛫 38|163ms|25Mbps
+- server: 18.196.46.76
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🛫 39|164ms|27Mbps
+- server: 88.216.193.165
+  port: 443
+  type: vless
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: rs01.importmsk.org
+  servername: jp.bvps.cloud
   reality-opts:
-    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-    short-id: ''
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
   client-fingerprint: firefox
   network: tcp
-  name: 🛫 25|174ms|27Mbps
-- server: 65.109.214.14
-  port: 3036
+  name: 🛫 40|164ms|26Mbps
+- server: 34.242.86.74
+  port: 443
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+  cipher: 2022-blake3-chacha20-poly1305
+  password: y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs=
   udp: true
-  name: 🛫 26|185ms|19Mbps
-- server: 45.43.206.168
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: 🛫 41|165ms|35Mbps
+- server: 104.17.139.169
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 27|188ms|61Mbps
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 42|166ms|34Mbps
+- server: 104.17.139.125
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 43|166ms|16Mbps
+- server: 108.130.109.144
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
+  udp: true
+  name: 🛫 44|167ms|36Mbps
+- server: 18.203.110.60
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: HFI4+MfpEMhkp0YNkmHDVuwnG+3bg8rgeitMYQavvdM=
+  udp: true
+  name: 🛫 45|169ms|22Mbps
+- server: 18.170.86.246
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+  name: 🛫 46|173ms|22Mbps
+- server: 34.251.126.76
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 3bsV59QTwZK03Yg+MQ88kUSbDboy2meYEUfcfSprm8g=
+  udp: true
+  name: 🛫 47|173ms|22Mbps
+- server: 104.17.136.107
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 48|173ms|5Mbps
+- server: 104.17.157.168
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 49|189ms|20Mbps
+- server: 104.18.94.238
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 50|189ms|18Mbps
+- server: 173.245.49.24
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 51|190ms|30Mbps
+- server: 172.66.214.132
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 52|190ms|18Mbps
+- server: 141.0.187.166
+  port: 2053
+  type: vless
+  uuid: 68edf96c-83d8-4af6-a2bd-b9a09366551f
+  udp: true
+  tls: true
+  servername: 179.254.130.154
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: stream.grandcdn.com
+    mode: auto
+  name: 🛫 53|190ms|9Mbps
+- server: 188.114.99.0
+  port: 443
+  type: vless
+  uuid: b1671405-ffaa-4aed-811b-40855d3be66a
+  udp: true
+  tls: true
+  servername: usa.fortunate.de5.net
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: usa.fortunate.de5.net
+    mode: packet-up
+  name: 🛫 54|191ms|98Mbps
+- server: 3.70.235.6
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🛫 55|191ms|23Mbps
+- server: 172.64.151.178
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 56|191ms|18Mbps
+- server: 144.31.172.78
+  port: 2053
+  type: vless
+  uuid: 556e2606-da67-46eb-9eef-d484a71b46bd
+  udp: true
+  tls: true
+  servername: 179.254.130.147
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: stream.grandcdn.com
+    mode: auto
+  name: 🛫 57|192ms|5Mbps
 - server: 188.114.98.0
   port: 443
   type: vless
@@ -932,78 +1261,206 @@ proxies:
     path: /
     host: usa.fortunate.de5.net
     mode: packet-up
-  name: 🛫 28|190ms|129Mbps
+  name: 🛫 58|193ms|42Mbps
+- server: 104.19.34.37
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 59|193ms|12Mbps
 - port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 29|194ms|257Mbps
-- client-fingerprint: firefox
-  network: xhttp
-  port: 8443
-  server: 31.77.56.142
-  servername: pl1.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  name: 🛫 30|196ms|18Mbps
-- server: 188.114.99.0
+  name: 🛫 60|194ms|18Mbps
+- client-fingerprint: chrome
+  network: ws
   port: 443
-  type: vless
-  uuid: b1671405-ffaa-4aed-811b-40855d3be66a
-  udp: true
+  server: 104.18.40.199
+  servername: xx.jimobenpao.com
   tls: true
-  servername: usa.fortunate.de5.net
-  network: xhttp
-  xhttp-opts:
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
     path: /
-    host: usa.fortunate.de5.net
-    mode: packet-up
-  name: 🛫 31|197ms|79Mbps
-- server: 108.138.245.120
+  name: 🛫 61|195ms|42Mbps
+- server: 172.64.152.138
   port: 443
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 62|195ms|?Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 63|197ms|4Mbps
+- server: 104.18.94.107
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 64|198ms|84Mbps
+- server: 104.21.83.94
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 65|198ms|32Mbps
+- server: 172.64.150.43
+  port: 2052
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  servername: eu02.123450908.xyz
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+  name: 🛫 66|198ms|29Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 67|198ms|17Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.25.245.106
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 68|199ms|21Mbps
+- server: 172.66.40.229
+  port: 2096
+  type: vless
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+  name: 🛫 69|199ms|18Mbps
+- type: vless
+  server: 104.17.187.57
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  name: 🛫 70|201ms|19Mbps
+- server: 104.17.70.206
+  port: 8443
+  type: vless
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
   client-fingerprint: '360'
   network: ws
   ws-opts:
-    path: /Cpanel/logs/api/key65456454564
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 32|198ms|19Mbps
-- password: ''
+      Host: freenettunneling.sahanwickraramasinghe.tech
+  name: 🛫 71|201ms|18Mbps
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  server: 188.164.248.143
+  servername: xx.jimobenpao.com
   tls: true
-  type: http
-  username: ''
-  udp: true
-  name: 🛫 33|200ms|176Mbps
-- server: 178.107.58.7
-  port: 443
   type: vless
-  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
   udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: gb01.importmsk.org
-  reality-opts:
-    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
-    short-id: ''
-  client-fingerprint: firefox
-  network: tcp
-  name: 🛫 34|203ms|22Mbps
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  name: 🛫 72|202ms|54Mbps
 - password: None
   port: 443
   server: 82.66.235.221
@@ -1013,27 +1470,165 @@ proxies:
   type: http
   username: ''
   udp: true
-  name: 🛫 35|204ms|21Mbps
-- server: 31.77.56.141
-  port: 8443
+  name: 🛫 73|202ms|18Mbps
+- server: 104.17.31.117
+  port: 443
   type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 74|205ms|21Mbps
+- server: 104.18.99.69
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 75|206ms|47Mbps
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.119.143.9
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🛫 76|206ms|19Mbps
+- password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+  name: 🛫 77|207ms|126Mbps
+- server: 172.67.217.240
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
-  servername: pl2.relaysurf.icu
-  client-fingerprint: firefox
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  name: 🛫 78|207ms|5Mbps
+- server: 104.21.70.21
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  name: 🛫 79|208ms|3Mbps
+- server: 188.164.248.18
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 80|210ms|19Mbps
+- server: 104.25.240.209
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+  name: 🛫 81|210ms|18Mbps
+- server: 132.243.65.36
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee1.relayhub.icu
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /connect
-    host: pl2.relaysurf.icu
+    host: ee1.relayhub.icu
     mode: packet-up
-  name: 🛫 36|210ms|21Mbps
+  name: 🛫 82|217ms|27Mbps
+- server: 13.143.197.5
+  port: 443
+  type: vless
+  uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: prsv.space.done.s-keno.ru
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 83|217ms|20Mbps
+- server: 47.254.142.167
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🛫 84|218ms|22Mbps
+- server: 34.244.181.74
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8=
+  udp: true
+  name: 🛫 85|219ms|22Mbps
 - type: socks5
   server: 23.230.200.136
   port: 62000
   username: uqywawrz
   password: tta09q3b
-  name: 🛫 37|210ms|16Mbps
+  name: 🛫 86|221ms|7Mbps
 - server: 79.182.72.100
   port: 443
   type: vless
@@ -1050,55 +1645,50 @@ proxies:
     path: /6f05d6ead046
     host: 5852aax.pl7.fernpath.top
     mode: auto
-  name: 🛫 38|220ms|13Mbps
-- server: 52.85.97.201
-  port: 443
+  name: 🛫 87|223ms|18Mbps
+- server: 132.243.212.124
+  port: 8443
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   udp: true
   tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
+  servername: pl2.relaysurf.icu
   client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: pl2.relaysurf.icu
+    mode: packet-up
+  name: 🛫 88|225ms|14Mbps
+- server: 2.27.171.13
+  port: 443
+  type: vless
+  uuid: a560ae32-a2f9-4bcd-b1fc-e8b145c208fe
+  udp: true
+  tls: true
+  servername: sweetshop.freeprovider.online
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /Cpanel/logs/api/key65456454564
+    path: /api/track/visits
     headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 39|238ms|16Mbps
-- type: http
-  server: 3.224.225.34
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 40|239ms|212Mbps
-- server: 195.123.227.30
-  port: 4443
-  type: vless
-  uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
+      Host: sweetshop.freeprovider.online
+  name: 🛫 89|226ms|26Mbps
+- password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.51
+  sub_tag: R002-260618
+  type: socks5
+  username: KUs4xRXd
   udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.chatgpt.com
-  reality-opts:
-    public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
-    short-id: c12684306c7cd4ec
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 41|240ms|17Mbps
-- server: 52.85.97.122
+  name: 🛫 90|227ms|12Mbps
+- server: 54.247.210.198
   port: 443
-  type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 1D5X8ualiJ/ce/3+wgcKASZlj+OC7zIoHYUUkTuQ3N8=
   udp: true
-  tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 42|240ms|16Mbps
+  name: 🛫 91|229ms|29Mbps
 - server: 160.21.150.180
   port: 2083
   type: vless
@@ -1108,43 +1698,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: service-26a089e89452
-  name: 🛫 43|244ms|7Mbps
-- type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 🛫 44|246ms|14Mbps
-- server: 52.85.97.211
-  port: 443
-  type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 45|247ms|13Mbps
-- password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  sub_tag: B007-260618
-  type: socks5
-  username: JzufiJ62
-  udp: true
-  name: 🛫 46|250ms|57Mbps
-- type: http
-  server: 176.94.74.21
-  port: 443
-  tls: true
-  sni: 176.94.74.21
-  skip-cert-verify: true
-  name: 🛫 47|253ms|15Mbps
+  name: 🛫 92|229ms|7Mbps
 - server: 144.31.174.188
   port: 17443
   type: vless
@@ -1161,108 +1715,35 @@ proxies:
     path: /
     host: www.samsung.com
     mode: auto
-  name: 🛫 48|255ms|23Mbps
-- password: ''
-  port: 44499
-  server: 45.61.188.134
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: ''
-  udp: true
-  name: 🛫 49|266ms|5Mbps
-- server: 2.26.191.54
-  port: 443
+  name: 🛫 93|231ms|19Mbps
+- server: 146.19.24.188
+  port: 8443
   type: vless
-  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: nl.duvalio.com
-  reality-opts:
-    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
-    short-id: ''
+  servername: api-mcp-pol.kaneki.cfd
   client-fingerprint: firefox
   network: tcp
-  name: 🛫 50|271ms|19Mbps
-- port: 443
-  server: 154.26.138.236
+  name: 🛫 94|232ms|20Mbps
+- server: 188.208.49.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
+  servername: xmfhlpy.com
   udp: true
-  name: 🛫 51|275ms|3Mbps
-- password: e4b72b531a2d10900519
+  name: 🛫 95|234ms|88Mbps
+- type: http
+  server: 3.224.225.34
   port: 443
-  server: 206.189.118.214
-  sni: cebd76d6.acsnet.co
-  sub_tag: R002-260618
   tls: true
-  type: http
-  username: testuser1
-  udp: true
-  name: 🛫 52|283ms|22Mbps
-- password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  sni: 52c40907.acsnet.co
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: testuser1
-  udp: true
-  name: 🛫 53|284ms|10Mbps
-- server: 194.102.105.69
-  port: 443
-  type: vless
-  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: md01.importmsk.org
-  reality-opts:
-    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-    short-id: ''
-  client-fingerprint: firefox
-  network: tcp
-  name: 🛫 54|286ms|23Mbps
-- server: 13.249.26.106
-  port: 443
-  type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  client-fingerprint: '360'
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 55|317ms|30Mbps
-- server: 13.249.26.186
-  port: 443
-  type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 56|318ms|31Mbps
-- password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  sub_tag: R002-260618
-  type: socks5
-  username: KUs4xRXd
-  udp: true
-  name: 🛫 57|332ms|13Mbps
+  skip-cert-verify: true
+  name: 🛫 96|234ms|85Mbps
 - server: 82.24.154.215
   port: 443
   type: vless
@@ -1279,7 +1760,76 @@ proxies:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
     mode: auto
-  name: 🛫 58|342ms|7Mbps
+  name: 🛫 97|234ms|19Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 68.67.199.44
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 98|235ms|34Mbps
+- type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  sni: 142.44.210.129
+  skip-cert-verify: true
+  name: 🛫 99|241ms|30Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 100|241ms|22Mbps
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 101|245ms|20Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 188.208.48.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 102|246ms|30Mbps
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🛫 103|246ms|19Mbps
+- server: 188.208.48.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🛫 104|247ms|36Mbps
 - alterId: 0
   cipher: auto
   port: 11371
@@ -1290,19 +1840,153 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: 🛫 59|344ms|22Mbps
-- password: KzL82W3E
-  port: 62000
-  server: 198.87.102.86
-  type: socks5
-  username: Q7rN4d2S
-  name: 🛫 60|344ms|6Mbps
+  name: 🛫 105|247ms|19Mbps
+- type: socks5
+  server: 103.14.164.126
+  port: 42000
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  name: 🛫 106|249ms|11Mbps
+- server: 138.124.245.12
+  port: 443
+  type: vless
+  uuid: 91a4cc43-7cf6-40cc-8756-0b796394b14c
+  udp: true
+  tls: true
+  servername: gw-nl.bruhvpn.ru
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /bruh-vpn-pl
+    headers:
+      Host: gw-nl.bruhvpn.ru
+  name: 🛫 107|251ms|24Mbps
+- server: 132.243.221.139
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: nl2.relaysurf.icu
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: nl2.relaysurf.icu
+    mode: packet-up
+  name: 🛫 108|252ms|34Mbps
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 206.189.118.214
+  sni: cebd76d6.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+  name: 🛫 109|255ms|24Mbps
+- server: 79.182.72.14
+  port: 443
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs
+    short-id: ae8143e4b336a2cf
+  servername: db55a1t.ch3.dunmore.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🛫 110|255ms|15Mbps
 - password: VvUAFi2E
   port: 62000
   server: 72.57.228.87
   type: socks5
   username: UBXich0K
-  name: 🛫 61|360ms|51Mbps
+  name: 🛫 111|258ms|32Mbps
+- port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 112|258ms|14Mbps
+- type: http
+  server: 154.26.138.157
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 113|259ms|11Mbps
+- server: 31.77.248.223
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: fi1.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: fi1.relaysurf.icu
+    mode: packet-up
+  name: 🛫 114|262ms|19Mbps
+- type: http
+  server: 154.26.138.249
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 🛫 115|262ms|11Mbps
+- password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: y2stTQnf
+  udp: true
+  name: 🛫 116|264ms|13Mbps
+- server: 83.141.92.243
+  port: 17443
+  type: vless
+  uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
+  udp: true
+  tls: true
+  servername: 83-141-92-243.sslip.io
+  network: ws
+  ws-opts:
+    path: /smf-blank-nl-7827cb86c47846?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+    headers:
+      Host: 83-141-92-243.sslip.io
+  name: 🛫 117|273ms|17Mbps
+- server: 2.26.191.54
+  port: 443
+  type: vless
+  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: nl.duvalio.com
+  reality-opts:
+    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
+    short-id: ''
+  client-fingerprint: firefox
+  network: tcp
+  name: 🛫 118|274ms|20Mbps
+- server: 83.141.92.243
+  port: 443
+  type: vless
+  uuid: 9667894e-7719-4a15-887a-2f16e257892d
+  udp: true
+  tls: true
+  servername: 83-141-92-243.sslip.io
+  network: ws
+  ws-opts:
+    path: /smf-moscow-nl-own-20261211?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+    headers:
+      Host: 83-141-92-243.sslip.io
+  name: 🛫 119|277ms|16Mbps
 - server: 82.41.162.158
   port: 443
   type: vless
@@ -1319,36 +2003,71 @@ proxies:
     path: /6f05d6ead046
     host: 5852aax.pl7.fernpath.top
     mode: auto
-  name: 🛫 62|366ms|20Mbps
-- type: socks5
-  server: 151.246.90.253
+  name: 🛫 120|287ms|16Mbps
+- type: http
+  server: 176.94.74.21
+  port: 443
+  tls: true
+  sni: 176.94.74.21
+  skip-cert-verify: true
+  name: 🛫 121|306ms|15Mbps
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+  name: 🛫 122|332ms|25Mbps
+- password: zku3Z7LD
   port: 42000
+  server: 151.246.90.253
+  sub_tag: R002-260618
+  type: socks5
   username: q0LB0jjF
-  password: zku3Z7LD
-  name: 🛫 63|366ms|14Mbps
-- server: 52.85.97.4
+  udp: true
+  name: 🛫 123|351ms|13Mbps
+- password: KzL82W3E
+  port: 62000
+  server: 198.87.102.86
+  type: socks5
+  username: Q7rN4d2S
+  name: 🛫 124|364ms|12Mbps
+- type: socks5
+  server: 151.246.108.99
+  port: 42000
+  username: h87527jJ
+  password: fAgE2jqK
+  name: 🛫 125|370ms|8Mbps
+- server: 45.129.8.204
   port: 443
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
-  servername: dh4vwwgmsx80v.cloudfront.net
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  name: 🛫 126|1089ms|4Mbps
+- server: 162.159.152.69
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/logs/api/key65456454564
+    path: /
     headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-  name: 🛫 64|1475ms|16Mbps
-- password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: UBXich0K
-  udp: true
-  name: 🛫 65|1541ms|70Mbps
+      Host: xx.jimobenpao.com
+  name: 🛫 127|2081ms|14Mbps
 proxy-groups:
 - name: 🚀 全局选择
   type: select
@@ -1364,68 +2083,130 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|87ms|31Mbps
-  - 🛫 02|136ms|15Mbps
-  - 🛫 03|167ms|27Mbps
-  - 🛫 04|180ms|23Mbps
-  - 🛫 05|181ms|32Mbps
-  - 🛫 06|207ms|?Mbps
-  - 🛫 07|218ms|3Mbps
-  - 🛫 08|235ms|26Mbps
-  - 🛫 09|237ms|15Mbps
-  - 🛫 10|246ms|28Mbps
-  - 🛫 11|248ms|3Mbps
-  - 🛫 12|263ms|30Mbps
-  - 🛫 13|280ms|56Mbps
-  - 🛫 14|288ms|28Mbps
-  - 🛫 15|293ms|20Mbps
-  - 🛫 16|343ms|27Mbps
-  - 🛫 17|355ms|19Mbps
-  - 🛫 18|395ms|27Mbps
-  - 🛫 19|453ms|6Mbps
-  - 🛫 20|115ms|10Mbps
-  - 🛫 21|126ms|15Mbps
-  - 🛫 22|145ms|32Mbps
-  - 🛫 23|158ms|15Mbps
-  - 🛫 24|169ms|20Mbps
-  - 🛫 25|174ms|27Mbps
-  - 🛫 26|185ms|19Mbps
-  - 🛫 27|188ms|61Mbps
-  - 🛫 28|190ms|129Mbps
-  - 🛫 29|194ms|257Mbps
-  - 🛫 30|196ms|18Mbps
-  - 🛫 31|197ms|79Mbps
-  - 🛫 32|198ms|19Mbps
-  - 🛫 33|200ms|176Mbps
-  - 🛫 34|203ms|22Mbps
-  - 🛫 35|204ms|21Mbps
-  - 🛫 36|210ms|21Mbps
-  - 🛫 37|210ms|16Mbps
-  - 🛫 38|220ms|13Mbps
-  - 🛫 39|238ms|16Mbps
-  - 🛫 40|239ms|212Mbps
-  - 🛫 41|240ms|17Mbps
-  - 🛫 42|240ms|16Mbps
-  - 🛫 43|244ms|7Mbps
-  - 🛫 44|246ms|14Mbps
-  - 🛫 45|247ms|13Mbps
-  - 🛫 46|250ms|57Mbps
-  - 🛫 47|253ms|15Mbps
-  - 🛫 48|255ms|23Mbps
-  - 🛫 49|266ms|5Mbps
-  - 🛫 50|271ms|19Mbps
-  - 🛫 51|275ms|3Mbps
-  - 🛫 52|283ms|22Mbps
-  - 🛫 53|284ms|10Mbps
-  - 🛫 54|286ms|23Mbps
-  - 🛫 55|317ms|30Mbps
-  - 🛫 56|318ms|31Mbps
-  - 🛫 57|332ms|13Mbps
-  - 🛫 58|342ms|7Mbps
-  - 🛫 59|344ms|22Mbps
-  - 🛫 60|344ms|6Mbps
-  - 🛫 61|360ms|51Mbps
-  - 🛫 62|366ms|20Mbps
-  - 🛫 63|366ms|14Mbps
-  - 🛫 64|1475ms|16Mbps
-  - 🛫 65|1541ms|70Mbps
+  - 🛫 01|59ms|14Mbps
+  - 🛫 02|100ms|13Mbps
+  - 🛫 03|115ms|10Mbps
+  - 🛫 04|116ms|2Mbps
+  - 🛫 05|196ms|19Mbps
+  - 🛫 06|198ms|20Mbps
+  - 🛫 07|198ms|3Mbps
+  - 🛫 08|203ms|57Mbps
+  - 🛫 09|203ms|4Mbps
+  - 🛫 10|205ms|86Mbps
+  - 🛫 11|206ms|35Mbps
+  - 🛫 12|208ms|15Mbps
+  - 🛫 13|211ms|31Mbps
+  - 🛫 14|211ms|7Mbps
+  - 🛫 15|216ms|12Mbps
+  - 🛫 16|230ms|41Mbps
+  - 🛫 17|230ms|29Mbps
+  - 🛫 18|237ms|29Mbps
+  - 🛫 19|238ms|18Mbps
+  - 🛫 20|242ms|30Mbps
+  - 🛫 21|242ms|15Mbps
+  - 🛫 22|257ms|19Mbps
+  - 🛫 23|258ms|16Mbps
+  - 🛫 24|265ms|16Mbps
+  - 🛫 25|268ms|13Mbps
+  - 🛫 26|271ms|63Mbps
+  - 🛫 27|274ms|24Mbps
+  - 🛫 28|439ms|24Mbps
+  - 🛫 29|468ms|13Mbps
+  - 🛫 30|1081ms|16Mbps
+  - 🛫 31|44ms|19Mbps
+  - 🛫 32|45ms|18Mbps
+  - 🛫 33|102ms|17Mbps
+  - 🛫 34|145ms|31Mbps
+  - 🛫 35|150ms|23Mbps
+  - 🛫 36|151ms|22Mbps
+  - 🛫 37|152ms|26Mbps
+  - 🛫 38|163ms|25Mbps
+  - 🛫 39|164ms|27Mbps
+  - 🛫 40|164ms|26Mbps
+  - 🛫 41|165ms|35Mbps
+  - 🛫 42|166ms|34Mbps
+  - 🛫 43|166ms|16Mbps
+  - 🛫 44|167ms|36Mbps
+  - 🛫 45|169ms|22Mbps
+  - 🛫 46|173ms|22Mbps
+  - 🛫 47|173ms|22Mbps
+  - 🛫 48|173ms|5Mbps
+  - 🛫 49|189ms|20Mbps
+  - 🛫 50|189ms|18Mbps
+  - 🛫 51|190ms|30Mbps
+  - 🛫 52|190ms|18Mbps
+  - 🛫 53|190ms|9Mbps
+  - 🛫 54|191ms|98Mbps
+  - 🛫 55|191ms|23Mbps
+  - 🛫 56|191ms|18Mbps
+  - 🛫 57|192ms|5Mbps
+  - 🛫 58|193ms|42Mbps
+  - 🛫 59|193ms|12Mbps
+  - 🛫 60|194ms|18Mbps
+  - 🛫 61|195ms|42Mbps
+  - 🛫 62|195ms|?Mbps
+  - 🛫 63|197ms|4Mbps
+  - 🛫 64|198ms|84Mbps
+  - 🛫 65|198ms|32Mbps
+  - 🛫 66|198ms|29Mbps
+  - 🛫 67|198ms|17Mbps
+  - 🛫 68|199ms|21Mbps
+  - 🛫 69|199ms|18Mbps
+  - 🛫 70|201ms|19Mbps
+  - 🛫 71|201ms|18Mbps
+  - 🛫 72|202ms|54Mbps
+  - 🛫 73|202ms|18Mbps
+  - 🛫 74|205ms|21Mbps
+  - 🛫 75|206ms|47Mbps
+  - 🛫 76|206ms|19Mbps
+  - 🛫 77|207ms|126Mbps
+  - 🛫 78|207ms|5Mbps
+  - 🛫 79|208ms|3Mbps
+  - 🛫 80|210ms|19Mbps
+  - 🛫 81|210ms|18Mbps
+  - 🛫 82|217ms|27Mbps
+  - 🛫 83|217ms|20Mbps
+  - 🛫 84|218ms|22Mbps
+  - 🛫 85|219ms|22Mbps
+  - 🛫 86|221ms|7Mbps
+  - 🛫 87|223ms|18Mbps
+  - 🛫 88|225ms|14Mbps
+  - 🛫 89|226ms|26Mbps
+  - 🛫 90|227ms|12Mbps
+  - 🛫 91|229ms|29Mbps
+  - 🛫 92|229ms|7Mbps
+  - 🛫 93|231ms|19Mbps
+  - 🛫 94|232ms|20Mbps
+  - 🛫 95|234ms|88Mbps
+  - 🛫 96|234ms|85Mbps
+  - 🛫 97|234ms|19Mbps
+  - 🛫 98|235ms|34Mbps
+  - 🛫 99|241ms|30Mbps
+  - 🛫 100|241ms|22Mbps
+  - 🛫 101|245ms|20Mbps
+  - 🛫 102|246ms|30Mbps
+  - 🛫 103|246ms|19Mbps
+  - 🛫 104|247ms|36Mbps
+  - 🛫 105|247ms|19Mbps
+  - 🛫 106|249ms|11Mbps
+  - 🛫 107|251ms|24Mbps
+  - 🛫 108|252ms|34Mbps
+  - 🛫 109|255ms|24Mbps
+  - 🛫 110|255ms|15Mbps
+  - 🛫 111|258ms|32Mbps
+  - 🛫 112|258ms|14Mbps
+  - 🛫 113|259ms|11Mbps
+  - 🛫 114|262ms|19Mbps
+  - 🛫 115|262ms|11Mbps
+  - 🛫 116|264ms|13Mbps
+  - 🛫 117|273ms|17Mbps
+  - 🛫 118|274ms|20Mbps
+  - 🛫 119|277ms|16Mbps
+  - 🛫 120|287ms|16Mbps
+  - 🛫 121|306ms|15Mbps
+  - 🛫 122|332ms|25Mbps
+  - 🛫 123|351ms|13Mbps
+  - 🛫 124|364ms|12Mbps
+  - 🛫 125|370ms|8Mbps
+  - 🛫 126|1089ms|4Mbps
+  - 🛫 127|2081ms|14Mbps
