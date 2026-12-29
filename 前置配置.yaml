@@ -1,4 +1,4 @@
-# 前置配置；2026-12-29T08:43:51+08:00；46 个
+# 前置配置；2026-12-30T06:22:33+08:00；23 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -552,52 +552,46 @@ sniffer:
   - Mijia Cloud
   - +.push.apple.com
 proxies:
-- server: japan.447503467.xyz
-  port: 20000
-  type: vless
-  uuid: 094fc5a0-dfbd-4327-917e-3d0b50efb662
-  udp: true
+- type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  servername: www.intel.com
-  reality-opts:
-    public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
-    short-id: 37a9409c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 01|86ms|22Mbps
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+  name: 🛫 01|78ms|3Mbps
 - network: ws
   port: 80
   server: aisplay.ais.co.th
-  servername: aisplay.ais.co.th
   tls: false
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-  name: 🛫 02|89ms|13Mbps
-- password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  name: 🛫 03|119ms|4Mbps
-- server: eu02.123450908.xyz
-  port: 2052
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: false
-  servername: eu02.123450908.xyz
-  network: ws
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   ws-opts:
-    path: /rain1226
     headers:
-      Host: eu02.123450908.xyz
-  name: 🛫 04|209ms|27Mbps
+      Host: d37bawnvqx75hf.cloudfront.net
+    path: /yay
+  name: 🛫 02|91ms|4Mbps
+- server: uk.soonteam.online
+  port: 443
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+    x-padding-bytes: 100-1000
+  name: 🛫 03|173ms|14Mbps
 - server: speedtest.velaroorts.ir
   port: 443
   type: vless
@@ -615,70 +609,7 @@ proxies:
     no-grpc-header: true
     x-padding-bytes: 100-1000
   udp: true
-  name: 🛫 05|212ms|29Mbps
-- type: vless
-  network: ws
-  server: news.zoom.us
-  port: 2096
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  servername: specialforces.asia
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-  name: 🛫 06|217ms|11Mbps
-- server: neth.bloody-vpn.fun
-  port: 443
-  type: vless
-  uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
-  udp: true
-  tls: true
-  servername: neth.bloody-vpn.fun
-  network: ws
-  ws-opts:
-    path: /vpn
-    headers:
-      Host: neth.bloody-vpn.fun
-  name: 🛫 07|221ms|24Mbps
-- server: sawyers-debrief.sports-streams.org
-  port: 443
-  type: vless
-  uuid: 66840070-92a1-42f5-9fef-9661a7c9dd68
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: play.google.com
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 08|234ms|14Mbps
-- server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 🛫 09|257ms|16Mbps
+  name: 🛫 04|187ms|25Mbps
 - server: us.soonteam.online
   port: 443
   type: vless
@@ -697,202 +628,136 @@ proxies:
     host: www.speedtest.net
     mode: auto
     x-padding-bytes: 100-1000
-  name: 🛫 10|263ms|7Mbps
-- server: fi-300-gs0s.tunel-to-russia.site
-  port: 443
-  type: vless
-  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fi-300-gs0s.tunel-to-russia.site
-  reality-opts:
-    public-key: G54tKxqxW4uvSFFplxMPM7DuSr_7hZVjiUmyeeeDMwM
-    short-id: b6d63a32f319e10c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 11|299ms|16Mbps
-- server: fi-300-gs0s.tunel-to-russia.site
-  port: 8444
-  type: vless
-  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
-  udp: true
-  tls: true
-  servername: fi-300-gs0s.tunel-to-russia.site
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /xh
-    host: fi-300-gs0s.tunel-to-russia.site
-    mode: auto
-  name: 🛫 12|429ms|23Mbps
-- server: de-02-01.kibosub.com
-  port: 443
-  type: vless
-  uuid: 7dabe588-c387-48ff-a131-07781ff9305f
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: de-02-01.kibosub.com
-  reality-opts:
-    public-key: d2QXVNMTOQId1hkH2QjgwSmmiAmV1VzuTGqKx60JLUs
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 13|620ms|17Mbps
-- server: wallweb-europe1-feri.orkant.dev
-  port: 443
-  type: vless
-  uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
-  udp: true
-  tls: true
-  servername: wallweb-europe1-feri.orkant.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /alf-ws-17b2
-    headers:
-      Host: wallweb-europe1-feri.orkant.dev
-  name: 🛫 14|814ms|21Mbps
-- server: 162.159.147.77
-  port: 443
-  type: vless
-  uuid: adfbb4be-575a-4bd9-b245-d5861c722052
-  udp: true
-  tls: true
-  servername: ai.filibo.info
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /asonet
-    headers:
-      Host: ai.filibo.info
-  name: 🛫 15|51ms|13Mbps
-- server: 129.225.187.42
-  port: 20000
-  type: vless
-  uuid: 094fc5a0-dfbd-4327-917e-3d0b50efb662
-  udp: true
-  tls: true
-  servername: www.intel.com
-  reality-opts:
-    public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
-    short-id: 37a9409c
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 16|80ms|15Mbps
+  name: 🛫 05|245ms|7Mbps
 - port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🛫 17|95ms|15Mbps
-- server: 82.153.62.171
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🛫 18|169ms|19Mbps
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  name: 🛫 19|173ms|18Mbps
-- server: 78.40.209.238
+  name: 🛫 06|125ms|16Mbps
+- password: 'null'
   port: 443
-  type: vless
-  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
-  udp: true
-  tls: true
-  servername: sempre.moscow
-  reality-opts:
-    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
-    short-id: 6789f9d3
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: sempre.moscow
-    mode: auto
-  name: 🛫 20|181ms|23Mbps
-- port: 443
-  server: 172.64.69.89
+  server: 185.140.209.235
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 21|188ms|172Mbps
+  username: 'null'
+  name: 🛫 07|156ms|19Mbps
+- server: 178.83.46.80
+  port: 8080
+  type: vless
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  udp: true
+  tls: false
+  servername: newde2.setmedia.ir
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /digikala
+    headers:
+      Host:
+      - newde2.setmedia.ir
+  name: 🛫 08|161ms|22Mbps
+- server: 85.190.233.247
+  port: 443
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+  name: 🛫 09|163ms|16Mbps
+- server: 132.243.65.220
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: ee3.relayhub.icu
+    mode: packet-up
+  name: 🛫 10|181ms|24Mbps
 - port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 22|189ms|111Mbps
-- type: vless
-  network: ws
-  server: 141.193.213.21
-  port: 2096
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  servername: specialforces.asia
-  skip-cert-verify: false
+  name: 🛫 11|197ms|96Mbps
+- password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
   tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-  name: 🛫 23|194ms|14Mbps
-- server: 179.253.95.183
-  port: 2053
-  type: vless
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
+  type: http
+  username: 'null'
+  name: 🛫 12|197ms|42Mbps
+- client-fingerprint: chrome
   network: xhttp
+  port: 443
+  server: 52.84.150.167
+  servername: sh.zyrpaketsalam.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
   xhttp-opts:
-    path: /assets/stream-7e92c4/
+    host: sh.zyrpaketsalam.online
+    mode: packet-up
+    path: /api/sync/v3
+  xudp: true
+  name: 🛫 13|207ms|22Mbps
+- client-fingerprint: chrome
+  network: xhttp
+  port: 2053
+  server: 179.253.95.160
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
+  xhttp-opts:
     host: streamlive.portal-guard.com
     mode: auto
-  name: 🛫 24|201ms|20Mbps
-- server: 188.114.97.1
+    path: /assets/stream-7e92c4/
+  name: 🛫 14|214ms|28Mbps
+- port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 15|229ms|?Mbps
+- server: 62.146.230.40
   port: 443
   type: vless
-  uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
+  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
   udp: true
   tls: true
-  servername: wallweb-europe1-feri.orkant.dev
+  flow: xtls-rprx-vision
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
+    short-id: 3da6a1221cab7b2f
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /alf-ws-17b2
-    headers:
-      Host: wallweb-europe1-feri.orkant.dev
-  name: 🛫 25|201ms|19Mbps
+  network: tcp
+  name: 🛫 16|233ms|9Mbps
 - server: 143.246.195.157
   port: 8448
   type: vless
@@ -907,254 +772,57 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 26|205ms|21Mbps
-- server: 89.125.33.40
-  port: 443
-  type: vless
-  uuid: de1a5304-526f-4707-a9bc-c17b0f0df2a3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.google.com
-  reality-opts:
-    public-key: YeiIB_72U8FbFN5hxgJsPMMQNL4y7SXlHQavUW8jTi4
-    short-id: e39809c7d243939d
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 27|207ms|26Mbps
-- server: 179.253.95.172
-  port: 2053
-  type: vless
-  uuid: f1e1ac72-7611-4438-acd3-e33454773620
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  name: 🛫 28|207ms|20Mbps
-- server: 141.193.213.20
-  port: 2096
-  type: vless
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  udp: true
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-  name: 🛫 29|207ms|?Mbps
-- server: 81.90.24.240
-  port: 443
-  type: vless
-  uuid: 1070a7a0-7437-4965-9052-db8796a749b6
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.ardmediathek.de
-  reality-opts:
-    public-key: vZWyJswGtaQqW8onqNvuygSCeo03a_TgffqtHNbIVgY
-    short-id: d88a1600f440e142
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 30|208ms|27Mbps
-- server: 172.64.154.211
-  port: 443
-  type: vmess
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
-    headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-  name: 🛫 31|210ms|4Mbps
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  port: 2053
-  server: 179.253.95.137
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
-  name: 🛫 32|211ms|22Mbps
-- server: 179.253.95.188
-  port: 2053
-  type: vless
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  name: 🛫 33|226ms|26Mbps
-- server: 179.253.95.106
-  port: 2053
-  type: vless
-  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  name: 🛫 34|230ms|20Mbps
-- server: 129.101.124.132
-  port: 443
-  type: vless
-  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: pro.fizdoc.ru
-  reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 35|236ms|20Mbps
-- server: 169.128.68.66
-  port: 443
-  type: vless
-  uuid: 1cdcaf44-f98e-4f60-9937-f76417b3f35e
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: wcloudneth.bumba.icu
-  reality-opts:
-    public-key: pDUu9LNOijDyJqy0NV_N0n4FSpi84Dtw0sI5OqykkRo
-    short-id: da43ab784f7101cd
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 36|241ms|31Mbps
-- server: 193.233.23.187
+  name: 🛫 17|275ms|16Mbps
+- server: 13.143.171.36
   port: 8443
+  type: trojan
+  password: hgjkkjk66-vpnjantit.com
+  udp: true
+  sni: be1.vpnjantit.com
+  network: tcp
+  name: 🛫 18|280ms|18Mbps
+- server: 196.240.6.129
+  port: 443
   type: vless
-  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
   udp: true
   tls: true
-  servername: www.wikipedia.org
-  reality-opts:
-    public-key: dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk
-    short-id: 8c2a1950542261ee
-    support-x25519mlkem768: true
+  servername: bc28780a.ferrin.uk
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: www_grpc
-  name: 🛫 37|244ms|11Mbps
-- server: 217.60.32.26
-  port: 443
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: bc28780a.ferrin.uk
+  name: 🛫 19|292ms|8Mbps
+- server: 81.180.93.162
+  port: 858
   type: vless
-  uuid: 96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f
-  udp: true
-  tls: true
-  servername: api.weatherdesk.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: api.ve348
-  name: 🛫 38|257ms|28Mbps
-- server: 193.233.23.187
-  port: 443
-  type: vless
-  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.wikipedia.org
+  servername: mobile.telekom.ro
   reality-opts:
-    public-key: dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk
-    short-id: 8c2a1950542261ee
+    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
+    short-id: b25fad35f7a026d8
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 39|267ms|10Mbps
-- server: 108.165.184.137
+  name: 🛫 20|306ms|14Mbps
+- server: 151.243.137.69
   port: 443
   type: vless
-  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-  udp: true
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
   tls: true
   flow: xtls-rprx-vision
-  servername: usa.bunakov.site
   reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
-    support-x25519mlkem768: true
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  servername: www.ubuntu.com
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 40|270ms|11Mbps
-- server: 194.195.95.247
-  port: 24527
-  type: vless
-  uuid: 5ab66aba-6f8a-44d7-add2-f96f2f13b83d
   udp: true
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.lU6SmxQZTw39Bp8Laj64S57IaSBr_PUNyYQ7ZBmh518
-  network: tcp
-  name: 🛫 41|276ms|18Mbps
-- server: 45.88.177.50
-  port: 8181
-  type: vless
-  uuid: cb50f6c1-4425-479d-85ee-fa6c027c66c6
-  udp: true
-  tls: true
-  servername: simpsons-springfield.mult-universe.ru
-  reality-opts:
-    public-key: Iu1pjP6sBtOMgzhyflXOb9Gb6GM4yzttdkqwXPnbtQ0
-    short-id: facabd93fe5b9f41
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 🛫 42|280ms|40Mbps
-- server: 178.83.209.97
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 43|299ms|27Mbps
+  name: 🛫 21|355ms|12Mbps
 - server: 193.233.23.187
   port: 4443
   type: vless
@@ -1172,35 +840,21 @@ proxies:
     path: /
     host: 193.233.23.187
     mode: auto
-  name: 🛫 44|317ms|12Mbps
-- server: 41.73.0.100
-  port: 30002
+  name: 🛫 22|1270ms|17Mbps
+- server: 104.21.46.87
+  port: 443
   type: vless
-  uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
-    short-id: aa54ec35c3f0edd3
-    support-x25519mlkem768: true
+  servername: lunex.zonexbest.xyz
   client-fingerprint: chrome
-  network: tcp
-  name: 🛫 45|317ms|10Mbps
-- server: 104.26.0.1
-  port: 2052
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  servername: eu02.123450908.xyz
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /Lunex
     headers:
-      Host: eu02.123450908.xyz
-  name: 🛫 46|2082ms|18Mbps
+      Host: lunex.zonexbest.xyz
+  name: 🛫 23|2071ms|11Mbps
 proxy-groups:
 - name: 🚀 全局选择
   type: select
@@ -1216,49 +870,26 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|86ms|22Mbps
-  - 🛫 02|89ms|13Mbps
-  - 🛫 03|119ms|4Mbps
-  - 🛫 04|209ms|27Mbps
-  - 🛫 05|212ms|29Mbps
-  - 🛫 06|217ms|11Mbps
-  - 🛫 07|221ms|24Mbps
-  - 🛫 08|234ms|14Mbps
-  - 🛫 09|257ms|16Mbps
-  - 🛫 10|263ms|7Mbps
-  - 🛫 11|299ms|16Mbps
-  - 🛫 12|429ms|23Mbps
-  - 🛫 13|620ms|17Mbps
-  - 🛫 14|814ms|21Mbps
-  - 🛫 15|51ms|13Mbps
-  - 🛫 16|80ms|15Mbps
-  - 🛫 17|95ms|15Mbps
-  - 🛫 18|169ms|19Mbps
-  - 🛫 19|173ms|18Mbps
-  - 🛫 20|181ms|23Mbps
-  - 🛫 21|188ms|172Mbps
-  - 🛫 22|189ms|111Mbps
-  - 🛫 23|194ms|14Mbps
-  - 🛫 24|201ms|20Mbps
-  - 🛫 25|201ms|19Mbps
-  - 🛫 26|205ms|21Mbps
-  - 🛫 27|207ms|26Mbps
-  - 🛫 28|207ms|20Mbps
-  - 🛫 29|207ms|?Mbps
-  - 🛫 30|208ms|27Mbps
-  - 🛫 31|210ms|4Mbps
-  - 🛫 32|211ms|22Mbps
-  - 🛫 33|226ms|26Mbps
-  - 🛫 34|230ms|20Mbps
-  - 🛫 35|236ms|20Mbps
-  - 🛫 36|241ms|31Mbps
-  - 🛫 37|244ms|11Mbps
-  - 🛫 38|257ms|28Mbps
-  - 🛫 39|267ms|10Mbps
-  - 🛫 40|270ms|11Mbps
-  - 🛫 41|276ms|18Mbps
-  - 🛫 42|280ms|40Mbps
-  - 🛫 43|299ms|27Mbps
-  - 🛫 44|317ms|12Mbps
-  - 🛫 45|317ms|10Mbps
-  - 🛫 46|2082ms|18Mbps
+  - 🛫 01|78ms|3Mbps
+  - 🛫 02|91ms|4Mbps
+  - 🛫 03|173ms|14Mbps
+  - 🛫 04|187ms|25Mbps
+  - 🛫 05|245ms|7Mbps
+  - 🛫 06|125ms|16Mbps
+  - 🛫 07|156ms|19Mbps
+  - 🛫 08|161ms|22Mbps
+  - 🛫 09|163ms|16Mbps
+  - 🛫 10|181ms|24Mbps
+  - 🛫 11|197ms|96Mbps
+  - 🛫 12|197ms|42Mbps
+  - 🛫 13|207ms|22Mbps
+  - 🛫 14|214ms|28Mbps
+  - 🛫 15|229ms|?Mbps
+  - 🛫 16|233ms|9Mbps
+  - 🛫 17|275ms|16Mbps
+  - 🛫 18|280ms|18Mbps
+  - 🛫 19|292ms|8Mbps
+  - 🛫 20|306ms|14Mbps
+  - 🛫 21|355ms|12Mbps
+  - 🛫 22|1270ms|17Mbps
+  - 🛫 23|2071ms|11Mbps
