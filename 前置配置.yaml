@@ -1,4 +1,4 @@
-# 前置配置；2026-12-30T06:22:33+08:00；23 个
+# 前置配置；2026-12-30T19:01:41+08:00；45 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -552,27 +552,35 @@ sniffer:
   - Mijia Cloud
   - +.push.apple.com
 proxies:
-- type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-  name: 🛫 01|78ms|3Mbps
-- network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  tls: false
+- server: de1.seliora.ru
+  port: 8443
   type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
   udp: true
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  ws-opts:
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-    path: /yay
-  name: 🛫 02|91ms|4Mbps
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de1.seliora.ru
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 01|159ms|35Mbps
+- server: pnldir.connectads.ir
+  port: 2089
+  type: vless
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 02|175ms|29Mbps
 - server: uk.soonteam.online
   port: 443
   type: vless
@@ -591,50 +599,176 @@ proxies:
     host: www.speedtest.net
     mode: auto
     x-padding-bytes: 100-1000
-  name: 🛫 03|173ms|14Mbps
-- server: speedtest.velaroorts.ir
-  port: 443
+  name: 🛫 03|219ms|13Mbps
+- server: de3.seliora.ru
+  port: 8443
   type: vless
-  uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
-  tls: true
-  alpn:
-  - h2
-  servername: speedtest.velaroorts.ir
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /tulip
-    host: speedtest.velaroorts.ir
-    mode: stream-one
-    no-grpc-header: true
-    x-padding-bytes: 100-1000
-  udp: true
-  name: 🛫 04|187ms|25Mbps
-- server: us.soonteam.online
-  port: 443
-  type: vless
-  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
   udp: true
   tls: true
-  servername: mongodb.com
+  flow: xtls-rprx-vision
+  servername: de3.seliora.ru
   reality-opts:
-    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
-    short-id: db
+    public-key: M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs
+    short-id: 692d332656c3a86f
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 04|220ms|3Mbps
+- server: pola.amanservice.online
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: pola.amanservice.online
+  reality-opts:
+    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 05|225ms|29Mbps
+- server: anycast-download.msemse.ru
+  port: 9443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: anycast-download.msemse.ru
+  reality-opts:
+    public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
+    short-id: 089727d3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 06|237ms|15Mbps
+- server: fina.amanservice.online
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fina.amanservice.online
+  reality-opts:
+    public-key: k16dvNMhghjEQUOxqFhNctjGuk3U6vM_0crE5SyiAkw
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 07|245ms|25Mbps
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  network: xhttp
+  port: 443
+  server: media.lumenassets.top
+  servername: media.lumenassets.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  xhttp-opts:
+    mode: auto
+    path: /assets/2d7fabfa0608cc00
+  xudp: true
+  name: 🛫 08|280ms|27Mbps
+- server: clayfield.hobbybroken.com
+  port: 443
+  type: vless
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: clayfield.hobbybroken.com
+  reality-opts:
+    public-key: ax9OgLrrD7SRhhyxefrlasDLYCvAOK3NzsYvTBHb0nE
+    short-id: 95da9ade6dd928e7
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 09|346ms|20Mbps
+- server: aisplay.ais.co.th
+  port: 80
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  servername: ds6fb3q8fg3nh.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+  name: 🛫 10|349ms|3Mbps
+- server: de4.seliora.ru
+  port: 8443
+  type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de4.seliora.ru
+  reality-opts:
+    public-key: M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs
+    short-id: 692d332656c3a86f
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 11|537ms|20Mbps
+- server: snaked.puffixhosting.com
+  port: 443
+  type: vless
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: snaked.puffixhosting.com
+  reality-opts:
+    public-key: qRpy9J2wZb2OVN2pvQjb9msI7_1QlxlJjNspevRA_TE
+    short-id: 79280fb0f1a968a3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 12|650ms|33Mbps
+- server: 179.43.176.213
+  port: 20457
+  type: vless
+  uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+  udp: true
+  tls: true
+  servername: www.tecno2.it
+  reality-opts:
+    public-key: QIuyw9c1asHUmRifG-GA18qPpAJv8cYN3gybffkt0z0
+    short-id: ce3f59b1ba784979
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /e@SoonTeam
-    host: www.speedtest.net
+    path: /f2d4ce5dd8f8
+    host: www.tecno2.it
     mode: auto
-    x-padding-bytes: 100-1000
-  name: 🛫 05|245ms|7Mbps
-- port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
+  name: 🛫 13|147ms|12Mbps
+- server: 57.128.159.177
+  port: 443
+  type: vless
+  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+  udp: true
   tls: true
-  type: http
-  name: 🛫 06|125ms|16Mbps
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
+    short-id: 91caff7495c0
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 14|160ms|38Mbps
 - password: 'null'
   port: 443
   server: 185.140.209.235
@@ -643,23 +777,40 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  name: 🛫 07|156ms|19Mbps
-- server: 178.83.46.80
-  port: 8080
+  name: 🛫 15|163ms|12Mbps
+- server: 178.214.109.32
+  port: 443
   type: vless
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
   udp: true
-  tls: false
-  servername: newde2.setmedia.ir
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /digikala
-    headers:
-      Host:
-      - newde2.setmedia.ir
-  name: 🛫 08|161ms|22Mbps
+  tls: true
+  flow: xtls-rprx-vision
+  servername: s4z21lap4a.mail.ru
+  reality-opts:
+    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
+    short-id: 0ed870f4132c246b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 16|167ms|21Mbps
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+  name: 🛫 17|167ms|21Mbps
 - server: 85.190.233.247
   port: 443
   type: vless
@@ -677,28 +828,45 @@ proxies:
     path: /e@SoonTeam
     host: www.speedtest.net
     mode: auto
-  name: 🛫 09|163ms|16Mbps
-- server: 132.243.65.220
-  port: 8443
+  name: 🛫 18|177ms|22Mbps
+- server: 185.185.143.40
+  port: 443
   type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
   udp: true
   tls: true
-  servername: ee3.relayhub.icu
+  flow: xtls-rprx-vision
+  servername: lavender.antiviruses.cc
+  reality-opts:
+    public-key: oN30KUkTGLDT8VGe7KvrBGjjXm-ZUU8RuIBr1tAlXzQ
+    short-id: 37b0722b579baa51
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: ee3.relayhub.icu
-    mode: packet-up
-  name: 🛫 10|181ms|24Mbps
+  network: tcp
+  name: 🛫 19|177ms|16Mbps
+- server: 91.92.49.181
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: pola.amanservice.online
+  reality-opts:
+    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 20|185ms|19Mbps
 - port: 443
-  server: 172.64.68.89
+  server: 185.216.35.66
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 11|197ms|96Mbps
+  x-toolall-mihomo: true
+  name: 🛫 21|195ms|?Mbps
 - password: 'null'
   port: 443
   server: 172.64.69.89
@@ -706,73 +874,205 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🛫 12|197ms|42Mbps
-- client-fingerprint: chrome
-  network: xhttp
-  port: 443
-  server: 52.84.150.167
-  servername: sh.zyrpaketsalam.online
-  tls: true
+  name: 🛫 22|200ms|61Mbps
+- server: 31.59.178.140
+  port: 8443
   type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
   udp: true
-  uuid: 65e817bd-d972-489d-865c-1a165dee79df
-  xhttp-opts:
-    host: sh.zyrpaketsalam.online
-    mode: packet-up
-    path: /api/sync/v3
-  xudp: true
-  name: 🛫 13|207ms|22Mbps
-- client-fingerprint: chrome
-  network: xhttp
-  port: 2053
-  server: 179.253.95.160
-  servername: streamlive.portal-guard.com
   tls: true
-  type: vless
-  udp: true
-  uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  name: 🛫 14|214ms|28Mbps
+  flow: xtls-rprx-vision
+  servername: de4.seliora.ru
+  reality-opts:
+    public-key: M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs
+    short-id: 692d332656c3a86f
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 23|200ms|21Mbps
 - port: 443
-  server: 3.224.225.34
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 🛫 15|229ms|?Mbps
-- server: 62.146.230.40
+  name: 🛫 24|202ms|80Mbps
+- server: 31.59.179.99
+  port: 8443
+  type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de1.seliora.ru
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 25|210ms|21Mbps
+- server: 212.109.218.189
   port: 443
   type: vless
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
+  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.ubuntu.com
+  servername: www.lenovo.com
   reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
+    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
+    short-id: 0c203e78519eb899
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 16|233ms|9Mbps
-- server: 143.246.195.157
-  port: 8448
+  name: 🛫 26|225ms|19Mbps
+- server: 135.126.72.14
+  port: 443
   type: vless
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.loopia.se
+  servername: www.wikipedia.org
   reality-opts:
-    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
-    short-id: 497b9fa9b6050f45
+    public-key: dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk
+    short-id: 8c2a1950542261ea
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🛫 17|275ms|16Mbps
+  name: 🛫 27|231ms|11Mbps
+- server: 157.22.192.234
+  port: 443
+  type: vless
+  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.lamoda.ru
+  reality-opts:
+    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
+    short-id: 14b06766e0c1d3b2
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 28|233ms|22Mbps
+- server: 96.62.103.78
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fina.amanservice.online
+  reality-opts:
+    public-key: k16dvNMhghjEQUOxqFhNctjGuk3U6vM_0crE5SyiAkw
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 29|239ms|15Mbps
+- server: 31.77.248.237
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: fi1.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: fi1.relaysurf.icu
+    mode: packet-up
+  name: 🛫 30|244ms|20Mbps
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 202.50.253.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  name: 🛫 31|247ms|19Mbps
+- server: 178.83.209.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 32|249ms|19Mbps
+- server: 31.76.249.4
+  port: 8443
+  type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: de3.seliora.ru
+  reality-opts:
+    public-key: M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs
+    short-id: 692d332656c3a86f
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 33|252ms|18Mbps
+- server: 95.181.173.109
+  port: 443
+  type: vless
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /manifest/app
+    host: cloudflare.com
+  name: 🛫 34|255ms|66Mbps
+- server: 193.233.23.187
+  port: 8443
+  type: vless
+  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+  udp: true
+  tls: true
+  servername: www.wikipedia.org
+  reality-opts:
+    public-key: dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk
+    short-id: 8c2a1950542261ee
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: www_grpc
+  name: 🛫 35|276ms|33Mbps
+- server: 185.164.175.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  name: 🛫 36|278ms|?Mbps
 - server: 13.143.171.36
   port: 8443
   type: trojan
@@ -780,49 +1080,7 @@ proxies:
   udp: true
   sni: be1.vpnjantit.com
   network: tcp
-  name: 🛫 18|280ms|18Mbps
-- server: 196.240.6.129
-  port: 443
-  type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  udp: true
-  tls: true
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: bc28780a.ferrin.uk
-  name: 🛫 19|292ms|8Mbps
-- server: 81.180.93.162
-  port: 858
-  type: vless
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: mobile.telekom.ro
-  reality-opts:
-    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
-    short-id: b25fad35f7a026d8
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🛫 20|306ms|14Mbps
-- server: 151.243.137.69
-  port: 443
-  type: vless
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-  name: 🛫 21|355ms|12Mbps
+  name: 🛫 37|283ms|23Mbps
 - server: 193.233.23.187
   port: 4443
   type: vless
@@ -840,21 +1098,107 @@ proxies:
     path: /
     host: 193.233.23.187
     mode: auto
-  name: 🛫 22|1270ms|17Mbps
-- server: 104.21.46.87
-  port: 443
+  name: 🛫 38|289ms|5Mbps
+- port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 🛫 39|303ms|141Mbps
+- server: 31.76.111.61
+  port: 9443
   type: vless
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
   udp: true
   tls: true
-  servername: lunex.zonexbest.xyz
+  flow: xtls-rprx-vision
+  servername: swe.jokervpn.space
+  reality-opts:
+    public-key: 3LOpRe4FwieMkEZ_iblrJIboXVj2ZcvV-vidRTYasQo
+    short-id: 2dffd2be7e9456f7
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 40|321ms|?Mbps
+- server: 50.7.244.133
+  port: 443
+  type: vless
+  uuid: 94cfa5da-dd29-4e9c-8c6d-6fe187448bce
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: vetmo.sywl5.ink
+  reality-opts:
+    public-key: iLtI3MZq_yv800TdWhYDV-33NUq6teuSQPE4utHpZl0
+    short-id: 36733490cb
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 41|331ms|20Mbps
+- server: 45.94.36.172
+  port: 443
+  type: vless
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: mapleloom.hobbybroken.com
+  reality-opts:
+    public-key: eHbmVR1a7PBEAB9W56Jq3h2nbepIOgywLtaOjr5jFTo
+    short-id: 7169f50d8f4671fa
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🛫 42|360ms|?Mbps
+- server: 188.241.54.146
+  port: 20456
+  type: vless
+  uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+  udp: true
+  tls: true
+  servername: wagner-system.de
+  reality-opts:
+    public-key: XpLGYdnTsetVfD8POkBkhcaH6SztjEYrBVEEh92ZFWo
+    short-id: bcf8470dcb59fbd4
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /b1f72081d434
+    host: wagner-system.de
+    mode: auto
+  name: 🛫 43|389ms|10Mbps
+- alpn:
+  - h3
   client-fingerprint: chrome
   network: ws
+  port: 443
+  server: 104.21.46.87
+  servername: lunex.zonexbest.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
   ws-opts:
-    path: /Lunex
     headers:
       Host: lunex.zonexbest.xyz
-  name: 🛫 23|2071ms|11Mbps
+    path: /Lunex
+  name: 🛫 44|1061ms|23Mbps
+- server: 196.240.4.36
+  port: 443
+  type: vless
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  udp: true
+  tls: true
+  servername: 267ace9f.ferrin.uk
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: 267ace9f.ferrin.uk
+    mode: auto
+  name: 🛫 45|1392ms|?Mbps
 proxy-groups:
 - name: 🚀 全局选择
   type: select
@@ -870,26 +1214,48 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - 🛫 01|78ms|3Mbps
-  - 🛫 02|91ms|4Mbps
-  - 🛫 03|173ms|14Mbps
-  - 🛫 04|187ms|25Mbps
-  - 🛫 05|245ms|7Mbps
-  - 🛫 06|125ms|16Mbps
-  - 🛫 07|156ms|19Mbps
-  - 🛫 08|161ms|22Mbps
-  - 🛫 09|163ms|16Mbps
-  - 🛫 10|181ms|24Mbps
-  - 🛫 11|197ms|96Mbps
-  - 🛫 12|197ms|42Mbps
-  - 🛫 13|207ms|22Mbps
-  - 🛫 14|214ms|28Mbps
-  - 🛫 15|229ms|?Mbps
-  - 🛫 16|233ms|9Mbps
-  - 🛫 17|275ms|16Mbps
-  - 🛫 18|280ms|18Mbps
-  - 🛫 19|292ms|8Mbps
-  - 🛫 20|306ms|14Mbps
-  - 🛫 21|355ms|12Mbps
-  - 🛫 22|1270ms|17Mbps
-  - 🛫 23|2071ms|11Mbps
+  - 🛫 01|159ms|35Mbps
+  - 🛫 02|175ms|29Mbps
+  - 🛫 03|219ms|13Mbps
+  - 🛫 04|220ms|3Mbps
+  - 🛫 05|225ms|29Mbps
+  - 🛫 06|237ms|15Mbps
+  - 🛫 07|245ms|25Mbps
+  - 🛫 08|280ms|27Mbps
+  - 🛫 09|346ms|20Mbps
+  - 🛫 10|349ms|3Mbps
+  - 🛫 11|537ms|20Mbps
+  - 🛫 12|650ms|33Mbps
+  - 🛫 13|147ms|12Mbps
+  - 🛫 14|160ms|38Mbps
+  - 🛫 15|163ms|12Mbps
+  - 🛫 16|167ms|21Mbps
+  - 🛫 17|167ms|21Mbps
+  - 🛫 18|177ms|22Mbps
+  - 🛫 19|177ms|16Mbps
+  - 🛫 20|185ms|19Mbps
+  - 🛫 21|195ms|?Mbps
+  - 🛫 22|200ms|61Mbps
+  - 🛫 23|200ms|21Mbps
+  - 🛫 24|202ms|80Mbps
+  - 🛫 25|210ms|21Mbps
+  - 🛫 26|225ms|19Mbps
+  - 🛫 27|231ms|11Mbps
+  - 🛫 28|233ms|22Mbps
+  - 🛫 29|239ms|15Mbps
+  - 🛫 30|244ms|20Mbps
+  - 🛫 31|247ms|19Mbps
+  - 🛫 32|249ms|19Mbps
+  - 🛫 33|252ms|18Mbps
+  - 🛫 34|255ms|66Mbps
+  - 🛫 35|276ms|33Mbps
+  - 🛫 36|278ms|?Mbps
+  - 🛫 37|283ms|23Mbps
+  - 🛫 38|289ms|5Mbps
+  - 🛫 39|303ms|141Mbps
+  - 🛫 40|321ms|?Mbps
+  - 🛫 41|331ms|20Mbps
+  - 🛫 42|360ms|?Mbps
+  - 🛫 43|389ms|10Mbps
+  - 🛫 44|1061ms|23Mbps
+  - 🛫 45|1392ms|?Mbps
